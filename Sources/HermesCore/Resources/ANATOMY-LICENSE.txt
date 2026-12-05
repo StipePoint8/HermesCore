@@ -1,0 +1,26 @@
+Hermes anatomy asset attribution
+
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International
+Original model: Kousaku Okubo / BodyParts3D, The Database Center for Life Science.
+Source: https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html
+Publisher licence: https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+Licence: https://creativecommons.org/licenses/by/4.0/
+The full CC BY 4.0 text is bundled for offline reading.
+
+Source release: BodyParts3D 4.0, IS-A OBJ, 99% reduction.
+Adaptations for Hermes: selected muscle/bone structures; converted original OBJ
+vertices, normals and faces to a compact binary format; applied a shared rigid
+rotation, centering and uniform scale; added training-target mappings, selection
+names and display materials. Source names and identifiers are retained in the
+manifest. No source surfaces were sculpted, and no substitute geometry was added.
+No Z-Anatomy model geometry or object transforms are included in these assets.
+
+The publisher's licence page, updated 27 February 2025, specifies CC BY 4.0.
+Historical notice in the original OBJ headers, retained here for provenance:
+"BodyParts3D, (c)  The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan".
+Those headers link to the same publisher licence page above. The source archive and current notice are available from the publisher.
+
+Attribution does not imply endorsement. The source is provided without warranties;
+see the full licence. This adult-male reference is not a personal body scan or a
+clinical validation. Some named muscles have no separate selectable surface in
+this release. Exercise and stretch classifications are maintained separately.

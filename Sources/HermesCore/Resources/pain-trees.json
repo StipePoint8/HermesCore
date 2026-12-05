@@ -1,0 +1,2855 @@
+[
+ {
+  "id": "knee",
+  "region": "Knee",
+  "intro": "Sort knee pain by where it sits and what sets it off, then change today's session and follow the rebuild ladder. This is a training guide, not a diagnosis; a clinician can confirm what is going on.",
+  "generalRule": "Up to 5/10 during a lift is acceptable if it settles by the next morning and is not trending up across sessions. Above 5/10, sharp or worsening: stop that lift, use the substitute, and get it assessed if it persists 2–3 weeks. Soreness that eases with the warm-up is a green light; pain that does not ease is not. No ice as treatment, no belt for pain, no complete rest for tendons.",
+  "generalRuleSources": [
+   "su-dont-ice",
+   "su-belt",
+   "su-patellar-tendon",
+   "su-achilles",
+   "msk-assessment"
+  ],
+  "classes": [
+   {
+    "id": "it-band",
+    "name": "Outer-knee pain (IT-band pattern)",
+    "signs": [
+     "Pain on the outer knee just above the joint line",
+     "The kneecap itself is not tender",
+     "Came on gradually",
+     "On a single-leg squat the hip drops or the knee drifts in"
+    ],
+    "screens": [
+     "touchdown-mirror-check",
+     "glute-med-hold-test",
+     "single-leg-squat-screen",
+     "ankle-wall-test"
+    ],
+    "today": {
+     "avoid": [
+      "Foam rolling the painful outer-knee spot or the IT band tendon itself"
+     ],
+     "modify": [
+      "Keep lifting: the plan fixes glute timing; it does not need rest",
+      "Apply the pain rule set by set and swap any lift that goes above 5/10",
+      "Cue 'knees out, big toe down' on every squat and lunge"
+     ],
+     "substitute": {},
+     "addDrills": [
+      "hip-roll",
+      "side-lying-leg-lift",
+      "lateral-band-walk"
+     ],
+     "loadCapPercent": null,
+     "loadCapBasis": "No cap: keep loading under the pain rule; the change is position, range or exercise choice, not load.",
+     "sportNote": "Running and court sessions can continue while pain stays at or below 5/10 and settles by the next morning; shorten the session before dropping it."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Wake up the side glute",
+      "drills": [
+       "hip-roll",
+       "side-lying-leg-lift",
+       "clamshell",
+       "lateral-band-walk"
+      ],
+      "exercises": [],
+      "dose": "Roll the outer thigh 60 s per tender spot, skipping the painful spot; side-lying leg lift 2 × 20 with 3-s holds; clamshell 2 × 20; band walks 4.5–6 m out and back",
+      "frequency": "Before every lower-body session",
+      "advanceWhen": "The touchdown mirror check shows level hips on the painful side",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Single-leg strength",
+      "drills": [
+       "touchdown-ladder",
+       "single-leg-rdl"
+      ],
+      "exercises": [],
+      "dose": "Touchdowns 2 × 20 per side; single-leg RDL 2 × 15 with a dumbbell",
+      "frequency": null,
+      "advanceWhen": "Touchdowns are pain-free with level hips at the current box height; then raise the box one step",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Keep it as the warm-up",
+      "drills": [
+       "lateral-band-walk",
+       "touchdown-ladder"
+      ],
+      "exercises": [],
+      "dose": "Once pain-free, keep band walks and 10 touchdowns per side as the lower-body warm-up",
+      "frequency": null,
+      "advanceWhen": "Final stage",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "No change after 2–3 weeks of the plan → get it assessed by a physiotherapist"
+    ],
+    "sources": [
+     "su-it-band",
+     "su-knee-pain-types",
+     "su-knee-stability"
+    ],
+    "videoID": "bkvHfK2bBR4"
+   },
+   {
+    "id": "patellofemoral-compression",
+    "name": "Pain around or under the kneecap (compression pattern)",
+    "signs": [
+     "Pain in, around, under or on the inner side of the kneecap",
+     "Pain climbs with load (for example 1/10 light, 5/10 heavy)",
+     "Deep squats bring it on"
+    ],
+    "screens": [
+     "bodyweight-squat-screen",
+     "single-leg-squat-screen",
+     "ankle-wall-test",
+     "single-leg-bridge-test",
+     "kneecap-glide-check",
+     "tibial-rotation-test",
+     "hip-internal-rotation",
+     "faber-test"
+    ],
+    "today": {
+     "avoid": [
+      "The seated knee-extension machine early on",
+      "Squatting deeper than the pain-free depth",
+      "Running and box jumps while it is provoked"
+     ],
+     "modify": [
+      "Squat only to a pain-free depth: start around 30° of knee bend, then 60°, then deeper as pain allows; squat to a box or chair if needed",
+      "Build strength with closed-chain work: light leg press and limited-depth squats",
+      "Use a narrower stance; toe-out up to 30° made no difference to this pain",
+      "The barbell back squat returns only after pain-free full-depth bodyweight and goblet squats"
+     ],
+     "substitute": {
+      "squat": "leg-press",
+      "front-squat": "goblet-squat",
+      "leg-extension": "leg-press",
+      "single-leg-extension": "leg-press",
+      "supported-sissy-squat": "leg-press"
+     },
+     "addDrills": [
+      "lateral-quad-ball-release",
+      "touchdown-ladder",
+      "side-plank-clamshell",
+      "hip-airplane"
+     ],
+     "loadCapPercent": 80,
+     "loadCapBasis": "Hermes deload step (load −20%) on the provoking lifts; the source says reduce without giving a number. Depth is the main change.",
+     "sportNote": "Leave running, jumping and court sport out while it is provoked; bring them back once full-depth squats are pain-free."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Load a short range",
+      "drills": [
+       "lateral-quad-ball-release",
+       "touchdown-ladder",
+       "side-plank-clamshell",
+       "hip-airplane"
+      ],
+      "exercises": [
+       "leg-press",
+       "goblet-squat"
+      ],
+      "dose": "Ball on the outer quad 1–2 min; touchdowns from a 5–10 cm (2–4 in) box, 10 per side; side-plank clamshell 10 × 5 s; hip airplane 10 per side; leg press and squats to about 30° of knee bend",
+      "frequency": "At least 4 days a week",
+      "advanceWhen": "Squats to 30° and 5–10 cm touchdowns are pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Deeper range",
+      "drills": [
+       "touchdown-ladder",
+       "hip-airplane"
+      ],
+      "exercises": [
+       "leg-press",
+       "goblet-squat"
+      ],
+      "dose": "Touchdowns from a 25 cm (10 in) box; squats and leg press to about 60° of knee bend",
+      "frequency": "At least 4 days a week",
+      "advanceWhen": "60° squats and 25 cm touchdowns are pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Full depth",
+      "drills": [
+       "touchdown-ladder"
+      ],
+      "exercises": [
+       "bodyweight-squat",
+       "goblet-squat"
+      ],
+      "dose": "Touchdowns from a 30–35 cm (12–14 in) box; bodyweight and goblet squats to full depth",
+      "frequency": null,
+      "advanceWhen": "Full-depth bodyweight and goblet squats are pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 4,
+      "name": "Barbell return",
+      "drills": [
+       "touchdown-ladder",
+       "side-plank-clamshell"
+      ],
+      "exercises": [
+       "squat"
+      ],
+      "dose": "Back squat to full depth, adding load across sessions; keep the stability drills as the warm-up",
+      "frequency": null,
+      "advanceWhen": "Final stage",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "The knee swells noticeably after training",
+     "No change after 2–3 weeks of the plan → get it assessed by a physiotherapist"
+    ],
+    "sources": [
+     "su-patellar-compression",
+     "su-knee-pain-types",
+     "su-knee-pain-steps"
+    ],
+    "videoID": "KGGUnLvVZKI"
+   },
+   {
+    "id": "patellar-tendon",
+    "name": "Pain just below or above the kneecap (tendon pattern)",
+    "signs": [
+     "Pain at one spot just below the kneecap (patellar tendon) or just above it (quad tendon)",
+     "The pain stays in that spot",
+     "Springy loads (jumps, sprints, landings) bring it on more than slow lifting",
+     "Tuck jumps raise the pain and it stays local"
+    ],
+    "screens": [
+     "tuck-jump-test",
+     "decline-squat-test",
+     "ankle-wall-test",
+     "hip-internal-rotation"
+    ],
+    "today": {
+     "avoid": [
+      "Complete rest: tendons lose tolerance without load",
+      "Jumps, sprints and depth jumps while daily pain is above 3/10",
+      "Relying on ice, pain relief or a knee strap to train through it; a strap is an add-on at most"
+     ],
+     "modify": [
+      "Change one variable at a time (frequency, load or volume), not everything at once",
+      "Do the isometric hold before lifting: Spanish squat or wall sit, 5 × 45 s",
+      "During tendon loading keep pain at or below 3/10, and it must settle"
+     ],
+     "substitute": {},
+     "addDrills": [
+      "spanish-squat-isometric",
+      "wall-sit-isometric"
+     ],
+     "loadCapPercent": 80,
+     "loadCapBasis": "Hermes deload step (load −20%) on the provoking lifts; the source says reduce without giving a number. Change only this one variable today.",
+     "sportNote": "Keep basketball jumping and sprinting out until the heavy-slow stage is pain-free and the decline-squat score holds 24 h after loading; then add plyometrics every third day."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Isometrics",
+      "drills": [
+       "spanish-squat-isometric",
+       "wall-sit-isometric"
+      ],
+      "exercises": [],
+      "dose": "5 × 45 s at about 70% effort (hard to finish), 1–2 min rest; check that pain falls by the third or fourth hold",
+      "frequency": "2–3 times a day, before lifting and on rest days",
+      "advanceWhen": "Daily pain is 3/10 or lower",
+      "stepBackWhen": "Pain does not ease across the holds → stay at this stage"
+     },
+     {
+      "stage": 2,
+      "name": "Heavy-slow",
+      "drills": [
+       "heavy-slow-box-squat",
+       "heavy-slow-split-squat",
+       "spanish-squat-isometric"
+      ],
+      "exercises": [],
+      "dose": "Tempo 3 s down, 1 s pause, 3 s up. Box squat to parallel at 50–70% of 1RM plus Bulgarian split squat. Week 1: 4 × 15; weeks 2–3: 4 × 12; then 4 × 10, 4 × 8 and 4 × 6 in 2–3-week blocks. Load so a fifth set would be impossible; pain at or below 3/10 during and after",
+      "frequency": "Every other day; isometrics on the days between",
+      "advanceWhen": "The decline-squat score 24 h after each session is the same or better",
+      "stepBackWhen": "Decline-squat score is worse 24 h later → reduce the last variable you changed"
+     },
+     {
+      "stage": 3,
+      "name": "Add speed",
+      "drills": [
+       "heavy-slow-box-squat",
+       "heavy-slow-split-squat"
+      ],
+      "exercises": [],
+      "dose": "Keep the 3-s lowering; stand up as fast as form allows",
+      "frequency": "Every other day",
+      "advanceWhen": "Strength is about equal side to side and the decline squat is pain-free",
+      "stepBackWhen": "Decline-squat score is worse 24 h later → back to stage 2"
+     },
+     {
+      "stage": 4,
+      "name": "Plyometrics",
+      "drills": [
+       "box-landing",
+       "small-double-leg-jumps"
+      ],
+      "exercises": [],
+      "dose": "Box landings from 15–20 cm (6–8 in) 2 × 20 → small double-leg jumps 3–4 × 10–20 → tuck and depth jumps → single-leg jumps; one new variable per session",
+      "frequency": "Every third day",
+      "advanceWhen": "The decline-squat score holds 24 h after each plyometric session. Olympic lifts return once heavy squatting is pain-free, 48–72 h apart",
+      "stepBackWhen": "Decline-squat score is worse 24 h later → drop the last variable you added"
+     },
+     {
+      "stage": 5,
+      "name": "Maintenance",
+      "drills": [
+       "spanish-squat-isometric",
+       "heavy-slow-split-squat"
+      ],
+      "exercises": [],
+      "dose": "Isometrics as the warm-up before knee-heavy sessions, plus one isometric and split-squat session each week",
+      "frequency": "Weekly",
+      "advanceWhen": "Final stage: keep it long term, because past tendon pain predicts a return",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "Pain keeps rising across weeks despite the 24-hour rule → get it assessed"
+    ],
+    "sources": [
+     "su-patellar-tendon",
+     "su-knee-pain-types"
+    ],
+    "videoID": "w5fXd5FCS_0"
+   }
+  ],
+  "redFlags": [
+   "The knee locks, catches or gives way",
+   "Significant swelling",
+   "Numbness or tingling in the leg or foot",
+   "Throbbing pain behind the knee",
+   "Severe pain or difficulty bearing weight after a twist or fall → urgent advice"
+  ],
+  "referral": "See a physiotherapist or doctor if any red flag appears, if the pain fits no class, or if it persists 2–3 weeks despite the plan.",
+  "sources": [
+   "su-knee-pain-types",
+   "su-knee-pain-steps",
+   "injury-warning-signs",
+   "msk-assessment"
+  ],
+  "videoIDs": [
+   "KGGUnLvVZKI",
+   "w5fXd5FCS_0",
+   "mAzpO_KogGA",
+   "bkvHfK2bBR4"
+  ]
+ },
+ {
+  "id": "low-back",
+  "region": "Low back",
+  "intro": "Run the trigger diary and the back battery, pick the class that matches, follow its spine-hygiene rules today and climb the rebuild ladder. This is a training guide, not a diagnosis; a clinician can confirm what is going on.",
+  "generalRule": "Up to 5/10 during a lift is acceptable if it settles by the next morning and is not trending up across sessions. Above 5/10, sharp or worsening: stop that lift, use the substitute, and get it assessed if it persists 2–3 weeks. Soreness that eases with the warm-up is a green light; pain that does not ease is not. No ice as treatment, no belt for pain, no complete rest for tendons.",
+  "generalRuleSources": [
+   "su-dont-ice",
+   "su-belt",
+   "su-patellar-tendon",
+   "su-achilles",
+   "msk-assessment"
+  ],
+  "classes": [
+   {
+    "id": "flexion-intolerant",
+    "name": "Rounding-triggered back pain (flexion pattern)",
+    "signs": [
+     "Sitting slumped, bending to pick things up or tying shoes brings it on",
+     "The bottom of a squat hurts when the pelvis tucks under",
+     "Lowering into a hinge hurts",
+     "Lying face down for 3 min eases it"
+    ],
+    "screens": [
+     "back-trigger-diary",
+     "squat-hold-back-test",
+     "hinge-pain-test",
+     "prone-lying-test",
+     "seated-compression-test",
+     "ankle-wall-test",
+     "hip-internal-rotation",
+     "faber-test",
+     "thoracic-rotation",
+     "single-leg-bridge-test"
+    ],
+    "today": {
+     "avoid": [
+      "Loaded spinal rounding: sit-ups, crunches, toe-touch stretches and deep squats where the pelvis tucks",
+      "Stretching the hamstrings as a back fix: tight hamstrings are a reaction to the pain, not the cause",
+      "The Big 3 or nerve glides right after waking"
+     ],
+     "modify": [
+      "Use a lumbar support when sitting",
+      "Hinge or kneel to pick things up; roll onto your side to get out of bed",
+      "Lie face down for 3 min a few times a day if it eases the pain",
+      "Squat only to the depth before the pelvis tucks; deadlift from blocks above the knee"
+     ],
+     "substitute": {
+      "squat": "goblet-squat",
+      "barbell-good-morning": "hip-thrust",
+      "barbell-rdl": "hip-thrust",
+      "barbell-row": "chest-supported-row",
+      "cable-crunch": "band-pallof-press",
+      "machine-crunch": "band-pallof-press",
+      "decline-curlup": "bird-dog",
+      "reverse-crunch": "dead-bug"
+     },
+     "addDrills": [
+      "mcgill-curl-up",
+      "mcgill-side-bridge",
+      "mcgill-bird-dog",
+      "walking-intervals",
+      "hip-dominant-squat-drill"
+     ],
+     "loadCapPercent": 80,
+     "loadCapBasis": "Hermes deload step (load −20%) on the provoking lifts; the source says reduce without giving a number. Position matters more than load here.",
+     "sportNote": "Court sport can continue within the pain rule; do the Big 3 before you play."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Remove the trigger and stabilise",
+      "drills": [
+       "cat-camel",
+       "mcgill-curl-up",
+       "mcgill-side-bridge",
+       "mcgill-bird-dog",
+       "walking-intervals"
+      ],
+      "exercises": [],
+      "dose": "Cat–camel 5–6 slow cycles, then the Big 3: 10-s holds in a 5-3-1 (or 6-4-2) pyramid with 20–30 s rest between sets. Walk briskly 2–3 × 10–15 min a day with an arm swing; if pain starts at 5 min, walk 3 min every hour",
+      "frequency": "Daily, not right after waking",
+      "advanceWhen": "Daily tasks no longer bring on the pain and every Big 3 hold is pain-free",
+      "stepBackWhen": "Pain is higher the next morning → shorten the walks and keep only the pain-free holds"
+     },
+     {
+      "stage": 2,
+      "name": "Hips and hinge pattern",
+      "drills": [
+       "hip-dominant-squat-drill",
+       "glute-bridge-hold",
+       "lunge-band-mobilisation",
+       "kb-weight-shift"
+      ],
+      "exercises": [],
+      "dose": "Hip-dominant squat drill 10–20 reps a day; glute bridge 2 × 20 with 5–10-s holds; hip mobility only for the hip screens you failed",
+      "frequency": "Daily",
+      "advanceWhen": "Every rep of the hip-dominant squat drill looks clean and is pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Reload",
+      "drills": [
+       "pallof-press",
+       "suitcase-carry",
+       "one-arm-row-anti-rotation",
+       "inverted-row-hold"
+      ],
+      "exercises": [
+       "goblet-squat",
+       "front-squat",
+       "squat"
+      ],
+      "dose": "Goblet squat with 14–18 kg (30–40 lb) for several weeks, then front squat, then back squat. Deadlift from blocks above the knee, lowering the start height one step at a time. Pallof press 2–3 × 10 × 5 s; suitcase carry from 4.5–9 kg; one-arm row 2–3 × 10 with a 2-s hold; inverted rows",
+      "frequency": null,
+      "advanceWhen": "Each step is pain-free with clean technique. Olympic lifts from blocks only after a pain-free single at 70% of your previous 1RM in both squat and deadlift",
+      "stepBackWhen": "Pain returns with a step → go back to the previous step until it is pain-free again"
+     },
+     {
+      "stage": 4,
+      "name": "Performance",
+      "drills": [
+       "paused-deadlift",
+       "zombie-front-squat",
+       "mcgill-curl-up",
+       "mcgill-side-bridge",
+       "mcgill-bird-dog"
+      ],
+      "exercises": [],
+      "dose": "Paused deadlift up to 3 reps a set with 2–5-s pauses; zombie front squat 1–3 reps a set; Big 3 once a week",
+      "frequency": null,
+      "advanceWhen": "Final stage: keep the Big 3 weekly",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "The battery points to no class → see a clinician"
+    ],
+    "sources": [
+     "su-back-pain-screen",
+     "su-back-pain-steps",
+     "su-mcgill-big3",
+     "su-core-rehab-performance",
+     "back-guidance"
+    ],
+    "videoID": "q4BV_xNYbsY"
+   },
+   {
+    "id": "extension-intolerant",
+    "name": "Arching-triggered back pain (extension pattern)",
+    "signs": [
+     "Standing for a long time, reaching overhead or arching back brings it on",
+     "Lying flat on the stomach hurts",
+     "Coming up from a hinge hurts as the lower back arches before the hips finish"
+    ],
+    "screens": [
+     "back-trigger-diary",
+     "prone-lying-test",
+     "hinge-pain-test",
+     "standing-posture-check",
+     "seated-compression-test",
+     "hip-internal-rotation",
+     "modified-thomas-test",
+     "thoracic-rotation"
+    ],
+    "today": {
+     "avoid": [
+      "Back extensions, reverse hypers, GHD and Roman-chair work",
+      "Overhead pressing that arches the lower back",
+      "Perching on the edge of a chair with the back arched"
+     ],
+     "modify": [
+      "Cue 'ribs down' and finish every hinge with the hips, not the lower back",
+      "Sleep with a pillow under the stomach (face down) or under the knees (on your back)",
+      "Brace before you stand up tall"
+     ],
+     "substitute": {
+      "back-extension-hip": "hip-thrust",
+      "back-extension-controlled": "bird-dog",
+      "reverse-hyper": "glute-bridge",
+      "ghd-hip-extension": "hip-thrust",
+      "machine-lumbar-extension": "bird-dog",
+      "prone-trunk-lift": "bird-dog",
+      "barbell-overhead-press": "landmine-press"
+     },
+     "addDrills": [
+      "mcgill-curl-up",
+      "mcgill-side-bridge",
+      "mcgill-bird-dog",
+      "walking-intervals",
+      "glute-bridge-hold"
+     ],
+     "loadCapPercent": 80,
+     "loadCapBasis": "Hermes deload step (load −20%) on the provoking lifts; the source says reduce without giving a number.",
+     "sportNote": "Court sport can continue within the pain rule; arching moves (overhead serves, reaching rebounds) are the ones to watch."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Remove the trigger and stabilise",
+      "drills": [
+       "cat-camel",
+       "mcgill-curl-up",
+       "mcgill-side-bridge",
+       "mcgill-bird-dog",
+       "walking-intervals",
+       "glute-bridge-hold"
+      ],
+      "exercises": [],
+      "dose": "Cat–camel 5–6 slow cycles, then the Big 3: 10-s holds in a 5-3-1 (or 6-4-2) pyramid with 20–30 s rest between sets. Walk briskly 2–3 × 10–15 min a day with an arm swing; if pain starts at 5 min, walk 3 min every hour",
+      "frequency": "Daily, not right after waking",
+      "advanceWhen": "Daily tasks no longer bring on the pain and every Big 3 hold is pain-free",
+      "stepBackWhen": "Pain is higher the next morning → shorten the walks and keep only the pain-free holds"
+     },
+     {
+      "stage": 2,
+      "name": "Hips and hinge pattern",
+      "drills": [
+       "hip-dominant-squat-drill",
+       "glute-bridge-hold",
+       "half-kneeling-hip-flexor-stretch"
+      ],
+      "exercises": [],
+      "dose": "Hip-dominant squat drill 10–20 reps a day; glute bridge 2 × 20 with 5–10-s holds; hip mobility only for the hip screens you failed",
+      "frequency": "Daily",
+      "advanceWhen": "Every rep of the hip-dominant squat drill looks clean and is pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Reload",
+      "drills": [
+       "pallof-press",
+       "suitcase-carry",
+       "one-arm-row-anti-rotation",
+       "inverted-row-hold"
+      ],
+      "exercises": [
+       "goblet-squat",
+       "front-squat",
+       "squat"
+      ],
+      "dose": "Goblet squat with 14–18 kg (30–40 lb) for several weeks, then front squat, then back squat. Deadlift from blocks above the knee, lowering the start height one step at a time. Pallof press 2–3 × 10 × 5 s; suitcase carry from 4.5–9 kg; one-arm row 2–3 × 10 with a 2-s hold; inverted rows",
+      "frequency": null,
+      "advanceWhen": "Each step is pain-free with clean technique. Olympic lifts from blocks only after a pain-free single at 70% of your previous 1RM in both squat and deadlift",
+      "stepBackWhen": "Pain returns with a step → go back to the previous step until it is pain-free again"
+     },
+     {
+      "stage": 4,
+      "name": "Performance",
+      "drills": [
+       "paused-deadlift",
+       "zombie-front-squat",
+       "mcgill-curl-up",
+       "mcgill-side-bridge",
+       "mcgill-bird-dog"
+      ],
+      "exercises": [],
+      "dose": "Paused deadlift up to 3 reps a set with 2–5-s pauses; zombie front squat 1–3 reps a set; Big 3 once a week",
+      "frequency": null,
+      "advanceWhen": "Final stage: keep the Big 3 weekly",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "The battery points to no class → see a clinician"
+    ],
+    "sources": [
+     "su-back-pain-screen",
+     "su-back-pain-steps",
+     "su-mcgill-big3",
+     "su-core-rehab-performance",
+     "back-guidance",
+     "su-hinge-back-extension"
+    ],
+    "videoID": "1MuKr4XicEY"
+   },
+   {
+    "id": "rotation-extension",
+    "name": "Twisting-and-arching back pain (rotation pattern)",
+    "signs": [
+     "Pain on one side when twisting combined with arching",
+     "Crossing the legs or standing with the weight on one leg makes it worse"
+    ],
+    "screens": [
+     "back-trigger-diary",
+     "thoracic-rotation",
+     "hip-internal-rotation",
+     "faber-test"
+    ],
+    "today": {
+     "avoid": [
+      "Loaded twisting: cable woodchops, Russian twists and rotation machines",
+      "Crossing the legs; standing with the weight on one leg"
+     ],
+     "modify": [
+      "Keep an even stance",
+      "Sleep with a pillow between the knees",
+      "Limit twisting: turn with the feet"
+     ],
+     "substitute": {
+      "cable-woodchop": "band-pallof-press",
+      "machine-torso-rotation": "band-pallof-press"
+     },
+     "addDrills": [
+      "mcgill-curl-up",
+      "mcgill-side-bridge",
+      "mcgill-bird-dog",
+      "walking-intervals",
+      "quadruped-rotation"
+     ],
+     "loadCapPercent": 80,
+     "loadCapBasis": "Hermes deload step (load −20%) on the provoking lifts; the source says reduce without giving a number.",
+     "sportNote": "Tennis serves and groundstrokes are loaded rotation; keep them within the pain rule and shorten the session first if pain climbs."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Remove the trigger and stabilise",
+      "drills": [
+       "cat-camel",
+       "mcgill-curl-up",
+       "mcgill-side-bridge",
+       "mcgill-bird-dog",
+       "walking-intervals"
+      ],
+      "exercises": [],
+      "dose": "Cat–camel 5–6 slow cycles, then the Big 3: 10-s holds in a 5-3-1 (or 6-4-2) pyramid with 20–30 s rest between sets. Walk briskly 2–3 × 10–15 min a day with an arm swing; if pain starts at 5 min, walk 3 min every hour",
+      "frequency": "Daily, not right after waking",
+      "advanceWhen": "Daily tasks no longer bring on the pain and every Big 3 hold is pain-free",
+      "stepBackWhen": "Pain is higher the next morning → shorten the walks and keep only the pain-free holds"
+     },
+     {
+      "stage": 2,
+      "name": "Hips and hinge pattern",
+      "drills": [
+       "hip-dominant-squat-drill",
+       "glute-bridge-hold",
+       "quadruped-rotation",
+       "lunge-band-mobilisation"
+      ],
+      "exercises": [],
+      "dose": "Hip-dominant squat drill 10–20 reps a day; glute bridge 2 × 20 with 5–10-s holds; hip mobility only for the hip screens you failed",
+      "frequency": "Daily",
+      "advanceWhen": "Every rep of the hip-dominant squat drill looks clean and is pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Reload",
+      "drills": [
+       "pallof-press",
+       "suitcase-carry",
+       "one-arm-row-anti-rotation",
+       "inverted-row-hold"
+      ],
+      "exercises": [
+       "goblet-squat",
+       "front-squat",
+       "squat"
+      ],
+      "dose": "Goblet squat with 14–18 kg (30–40 lb) for several weeks, then front squat, then back squat. Deadlift from blocks above the knee, lowering the start height one step at a time. Pallof press 2–3 × 10 × 5 s; suitcase carry from 4.5–9 kg; one-arm row 2–3 × 10 with a 2-s hold; inverted rows",
+      "frequency": null,
+      "advanceWhen": "Each step is pain-free with clean technique. Olympic lifts from blocks only after a pain-free single at 70% of your previous 1RM in both squat and deadlift",
+      "stepBackWhen": "Pain returns with a step → go back to the previous step until it is pain-free again"
+     },
+     {
+      "stage": 4,
+      "name": "Performance",
+      "drills": [
+       "paused-deadlift",
+       "zombie-front-squat",
+       "mcgill-curl-up",
+       "mcgill-side-bridge",
+       "mcgill-bird-dog"
+      ],
+      "exercises": [],
+      "dose": "Paused deadlift up to 3 reps a set with 2–5-s pauses; zombie front squat 1–3 reps a set; Big 3 once a week",
+      "frequency": null,
+      "advanceWhen": "Final stage: keep the Big 3 weekly",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "The battery points to no class → see a clinician"
+    ],
+    "sources": [
+     "su-back-pain-screen",
+     "su-back-pain-steps",
+     "su-mcgill-big3",
+     "su-core-rehab-performance",
+     "back-guidance"
+    ],
+    "videoID": null
+   },
+   {
+    "id": "load-intolerant",
+    "name": "Back pain with almost any load (load pattern)",
+    "signs": [
+     "Pain comes on with almost any lifted or carried load, whatever the position",
+     "Bracing does not change the pain in the braced front-raise test",
+     "Running and landing also bring it on"
+    ],
+    "screens": [
+     "braced-front-raise-test",
+     "heel-drop-test",
+     "back-trigger-diary"
+    ],
+    "today": {
+     "avoid": [
+      "Barbell lifting, running and jumping until it settles",
+      "Carrying loads in one hand"
+     ],
+     "modify": [
+      "Carry with both hands, close to the body",
+      "In the gym, do only the tasks that are pain-free: the Big 3, walking and bodyweight hip drills"
+     ],
+     "substitute": {
+      "squat": "glute-bridge",
+      "front-squat": "glute-bridge",
+      "barbell-rdl": "glute-bridge",
+      "trap-bar-deadlift": "glute-bridge",
+      "barbell-row": "chest-supported-machine-row",
+      "barbell-overhead-press": "machine-shoulder-press"
+     },
+     "addDrills": [
+      "mcgill-curl-up",
+      "mcgill-side-bridge",
+      "mcgill-bird-dog",
+      "walking-intervals"
+     ],
+     "loadCapPercent": 0,
+     "loadCapBasis": "Source: no lifting until it settles, pain-free tasks only; the substitutes carry the session.",
+     "sportNote": "Leave running, jumping and court sport out until loaded tasks are pain-free again."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Remove the trigger and stabilise",
+      "drills": [
+       "cat-camel",
+       "mcgill-curl-up",
+       "mcgill-side-bridge",
+       "mcgill-bird-dog",
+       "walking-intervals"
+      ],
+      "exercises": [],
+      "dose": "Cat–camel 5–6 slow cycles, then the Big 3: 10-s holds in a 5-3-1 (or 6-4-2) pyramid with 20–30 s rest between sets. Walk briskly 2–3 × 10–15 min a day with an arm swing; if pain starts at 5 min, walk 3 min every hour",
+      "frequency": "Daily, not right after waking",
+      "advanceWhen": "Daily tasks no longer bring on the pain and every Big 3 hold is pain-free",
+      "stepBackWhen": "Pain is higher the next morning → shorten the walks and keep only the pain-free holds"
+     },
+     {
+      "stage": 2,
+      "name": "Hips and hinge pattern",
+      "drills": [
+       "hip-dominant-squat-drill",
+       "glute-bridge-hold"
+      ],
+      "exercises": [],
+      "dose": "Hip-dominant squat drill 10–20 reps a day; glute bridge 2 × 20 with 5–10-s holds; hip mobility only for the hip screens you failed",
+      "frequency": "Daily",
+      "advanceWhen": "Every rep of the hip-dominant squat drill looks clean and is pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Reload",
+      "drills": [
+       "pallof-press",
+       "suitcase-carry",
+       "one-arm-row-anti-rotation",
+       "inverted-row-hold"
+      ],
+      "exercises": [
+       "goblet-squat",
+       "front-squat",
+       "squat"
+      ],
+      "dose": "Goblet squat with 14–18 kg (30–40 lb) for several weeks, then front squat, then back squat. Deadlift from blocks above the knee, lowering the start height one step at a time. Pallof press 2–3 × 10 × 5 s; suitcase carry from 4.5–9 kg; one-arm row 2–3 × 10 with a 2-s hold; inverted rows",
+      "frequency": null,
+      "advanceWhen": "Each step is pain-free with clean technique. Olympic lifts from blocks only after a pain-free single at 70% of your previous 1RM in both squat and deadlift",
+      "stepBackWhen": "Pain returns with a step → go back to the previous step until it is pain-free again"
+     },
+     {
+      "stage": 4,
+      "name": "Performance",
+      "drills": [
+       "paused-deadlift",
+       "zombie-front-squat",
+       "mcgill-curl-up",
+       "mcgill-side-bridge",
+       "mcgill-bird-dog"
+      ],
+      "exercises": [],
+      "dose": "Paused deadlift up to 3 reps a set with 2–5-s pauses; zombie front squat 1–3 reps a set; Big 3 once a week",
+      "frequency": null,
+      "advanceWhen": "Final stage: keep the Big 3 weekly",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "The battery points to no class → see a clinician",
+     "Pain at rest that does not change with any position → see a clinician"
+    ],
+    "sources": [
+     "su-back-pain-screen",
+     "su-back-pain-steps",
+     "su-mcgill-big3",
+     "su-core-rehab-performance",
+     "back-guidance"
+    ],
+    "videoID": null
+   },
+   {
+    "id": "compression-intolerant",
+    "name": "Back pain with spinal compression (compression pattern)",
+    "signs": [
+     "The seated compression test hurts even with a neutral spine",
+     "Heavy squats and carries bring it on"
+    ],
+    "screens": [
+     "seated-compression-test",
+     "heel-drop-test",
+     "braced-front-raise-test"
+    ],
+    "today": {
+     "avoid": [
+      "Heavy lifting (barbell squats, deadlifts, heavy carries, standing presses) until it settles"
+     ],
+     "modify": [
+      "Keep training with the pain-free, lightly loaded work: the Big 3, walking, bridges and supported upper-body machines"
+     ],
+     "substitute": {
+      "squat": "glute-bridge",
+      "front-squat": "glute-bridge",
+      "trap-bar-deadlift": "glute-bridge",
+      "barbell-rdl": "glute-bridge",
+      "barbell-overhead-press": "machine-shoulder-press"
+     },
+     "addDrills": [
+      "mcgill-curl-up",
+      "mcgill-side-bridge",
+      "mcgill-bird-dog",
+      "walking-intervals"
+     ],
+     "loadCapPercent": 0,
+     "loadCapBasis": "Source: stop heavy lifting until it settles; the substitutes carry the session.",
+     "sportNote": "Leave jumping and court sport out until the seated compression test is pain-free."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Remove the trigger and stabilise",
+      "drills": [
+       "cat-camel",
+       "mcgill-curl-up",
+       "mcgill-side-bridge",
+       "mcgill-bird-dog",
+       "walking-intervals"
+      ],
+      "exercises": [],
+      "dose": "Cat–camel 5–6 slow cycles, then the Big 3: 10-s holds in a 5-3-1 (or 6-4-2) pyramid with 20–30 s rest between sets. Walk briskly 2–3 × 10–15 min a day with an arm swing; if pain starts at 5 min, walk 3 min every hour",
+      "frequency": "Daily, not right after waking",
+      "advanceWhen": "Daily tasks no longer bring on the pain and every Big 3 hold is pain-free",
+      "stepBackWhen": "Pain is higher the next morning → shorten the walks and keep only the pain-free holds"
+     },
+     {
+      "stage": 2,
+      "name": "Hips and hinge pattern",
+      "drills": [
+       "hip-dominant-squat-drill",
+       "glute-bridge-hold"
+      ],
+      "exercises": [],
+      "dose": "Hip-dominant squat drill 10–20 reps a day; glute bridge 2 × 20 with 5–10-s holds; hip mobility only for the hip screens you failed",
+      "frequency": "Daily",
+      "advanceWhen": "Every rep of the hip-dominant squat drill looks clean and is pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Reload",
+      "drills": [
+       "pallof-press",
+       "suitcase-carry",
+       "one-arm-row-anti-rotation",
+       "inverted-row-hold"
+      ],
+      "exercises": [
+       "goblet-squat",
+       "front-squat",
+       "squat"
+      ],
+      "dose": "Goblet squat with 14–18 kg (30–40 lb) for several weeks, then front squat, then back squat. Deadlift from blocks above the knee, lowering the start height one step at a time. Pallof press 2–3 × 10 × 5 s; suitcase carry from 4.5–9 kg; one-arm row 2–3 × 10 with a 2-s hold; inverted rows",
+      "frequency": null,
+      "advanceWhen": "Each step is pain-free with clean technique. Olympic lifts from blocks only after a pain-free single at 70% of your previous 1RM in both squat and deadlift",
+      "stepBackWhen": "Pain returns with a step → go back to the previous step until it is pain-free again"
+     },
+     {
+      "stage": 4,
+      "name": "Performance",
+      "drills": [
+       "paused-deadlift",
+       "zombie-front-squat",
+       "mcgill-curl-up",
+       "mcgill-side-bridge",
+       "mcgill-bird-dog"
+      ],
+      "exercises": [],
+      "dose": "Paused deadlift up to 3 reps a set with 2–5-s pauses; zombie front squat 1–3 reps a set; Big 3 once a week",
+      "frequency": null,
+      "advanceWhen": "Final stage: keep the Big 3 weekly",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "The battery points to no class → see a clinician"
+    ],
+    "sources": [
+     "su-back-pain-screen",
+     "su-back-pain-steps",
+     "su-mcgill-big3",
+     "su-core-rehab-performance",
+     "back-guidance"
+    ],
+    "videoID": null
+   },
+   {
+    "id": "instability",
+    "name": "Back pain eased by bracing (instability pattern)",
+    "signs": [
+     "Bracing removes the pain in the braced front-raise or heel-drop test",
+     "Sneezing or rolling over in bed brings a sharp catch",
+     "Sudden, unexpected loads set it off"
+    ],
+    "screens": [
+     "braced-front-raise-test",
+     "heel-drop-test",
+     "core-movement-check",
+     "breathing-screen"
+    ],
+    "today": {
+     "avoid": [
+      "Spinal manipulation (cracking the back)",
+      "Unbraced sudden loads: catching, jumping, quick lifts"
+     ],
+     "modify": [
+      "Brace before every lift, every daily load and every sneeze",
+      "Log-roll to get in and out of bed",
+      "Keep lifting with a brace inside the pain rule; never a belt for pain"
+     ],
+     "substitute": {},
+     "addDrills": [
+      "supine-brace",
+      "mcgill-curl-up",
+      "mcgill-side-bridge",
+      "mcgill-bird-dog"
+     ],
+     "loadCapPercent": 80,
+     "loadCapBasis": "Hermes deload step (load −20%) on the provoking lifts; the source says reduce without giving a number.",
+     "sportNote": "Court sport is unpredictable loading; return once the one-leg heel-drop test is pain-free and the Big 3 holds are clean."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Remove the trigger and stabilise",
+      "drills": [
+       "cat-camel",
+       "mcgill-curl-up",
+       "mcgill-side-bridge",
+       "mcgill-bird-dog",
+       "walking-intervals",
+       "supine-brace",
+       "diaphragmatic-breathing-drill"
+      ],
+      "exercises": [],
+      "dose": "Cat–camel 5–6 slow cycles, then the Big 3: 10-s holds in a 5-3-1 (or 6-4-2) pyramid with 20–30 s rest between sets. Walk briskly 2–3 × 10–15 min a day with an arm swing; if pain starts at 5 min, walk 3 min every hour",
+      "frequency": "Daily, not right after waking",
+      "advanceWhen": "Daily tasks no longer bring on the pain and every Big 3 hold is pain-free",
+      "stepBackWhen": "Pain is higher the next morning → shorten the walks and keep only the pain-free holds"
+     },
+     {
+      "stage": 2,
+      "name": "Hips and hinge pattern",
+      "drills": [
+       "hip-dominant-squat-drill",
+       "glute-bridge-hold"
+      ],
+      "exercises": [],
+      "dose": "Hip-dominant squat drill 10–20 reps a day; glute bridge 2 × 20 with 5–10-s holds; hip mobility only for the hip screens you failed",
+      "frequency": "Daily",
+      "advanceWhen": "Every rep of the hip-dominant squat drill looks clean and is pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Reload",
+      "drills": [
+       "pallof-press",
+       "suitcase-carry",
+       "one-arm-row-anti-rotation",
+       "inverted-row-hold"
+      ],
+      "exercises": [
+       "goblet-squat",
+       "front-squat",
+       "squat"
+      ],
+      "dose": "Goblet squat with 14–18 kg (30–40 lb) for several weeks, then front squat, then back squat. Deadlift from blocks above the knee, lowering the start height one step at a time. Pallof press 2–3 × 10 × 5 s; suitcase carry from 4.5–9 kg; one-arm row 2–3 × 10 with a 2-s hold; inverted rows",
+      "frequency": null,
+      "advanceWhen": "Each step is pain-free with clean technique. Olympic lifts from blocks only after a pain-free single at 70% of your previous 1RM in both squat and deadlift",
+      "stepBackWhen": "Pain returns with a step → go back to the previous step until it is pain-free again"
+     },
+     {
+      "stage": 4,
+      "name": "Performance",
+      "drills": [
+       "paused-deadlift",
+       "zombie-front-squat",
+       "mcgill-curl-up",
+       "mcgill-side-bridge",
+       "mcgill-bird-dog"
+      ],
+      "exercises": [],
+      "dose": "Paused deadlift up to 3 reps a set with 2–5-s pauses; zombie front squat 1–3 reps a set; Big 3 once a week",
+      "frequency": null,
+      "advanceWhen": "Final stage: keep the Big 3 weekly",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "The battery points to no class → see a clinician"
+    ],
+    "sources": [
+     "su-back-pain-screen",
+     "su-back-pain-steps",
+     "su-mcgill-big3",
+     "su-core-rehab-performance",
+     "back-guidance",
+     "su-breathing",
+     "su-belt"
+    ],
+    "videoID": null
+   },
+   {
+    "id": "nerve-sensitive",
+    "name": "Back pain with leg symptoms (nerve-sensitive pattern)",
+    "signs": [
+     "Pain, tingling or burning running down one leg",
+     "The seated nerve screen reproduces the leg symptoms"
+    ],
+    "screens": [
+     "sciatica-slump-screen",
+     "lumbar-clearing-check",
+     "back-trigger-diary"
+    ],
+    "today": {
+     "avoid": [
+      "Stretching the hamstrings as a fix",
+      "Nerve glides right after waking"
+     ],
+     "modify": [
+      "Follow the class that matches your back trigger as well",
+      "Add nerve glides a few times a day"
+     ],
+     "substitute": {},
+     "addDrills": [
+      "sciatic-nerve-glide",
+      "walking-intervals"
+     ],
+     "loadCapPercent": null,
+     "loadCapBasis": "No separate cap: use the cap of the back class that matches your trigger.",
+     "sportNote": "Leave court sport out while symptoms run below the knee."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Calm the nerve",
+      "drills": [
+       "sciatic-nerve-glide",
+       "walking-intervals"
+      ],
+      "exercises": [],
+      "dose": "Nerve glide 10 reps, about 5 s per cycle, a few times a day; brisk walks as tolerated",
+      "frequency": "A few times a day, not right after waking",
+      "advanceWhen": "Leg symptoms retreat towards the back",
+      "stepBackWhen": "Leg symptoms spread further down the leg → stop the glides and get it assessed"
+     },
+     {
+      "stage": 2,
+      "name": "Remove the trigger and stabilise",
+      "drills": [
+       "cat-camel",
+       "mcgill-curl-up",
+       "mcgill-side-bridge",
+       "mcgill-bird-dog",
+       "walking-intervals"
+      ],
+      "exercises": [],
+      "dose": "Cat–camel 5–6 slow cycles, then the Big 3: 10-s holds in a 5-3-1 (or 6-4-2) pyramid with 20–30 s rest between sets. Walk briskly 2–3 × 10–15 min a day with an arm swing; if pain starts at 5 min, walk 3 min every hour",
+      "frequency": "Daily, not right after waking",
+      "advanceWhen": "Daily tasks no longer bring on the pain and every Big 3 hold is pain-free",
+      "stepBackWhen": "Pain is higher the next morning → shorten the walks and keep only the pain-free holds"
+     },
+     {
+      "stage": 3,
+      "name": "Hips and hinge pattern",
+      "drills": [
+       "hip-dominant-squat-drill",
+       "glute-bridge-hold"
+      ],
+      "exercises": [],
+      "dose": "Hip-dominant squat drill 10–20 reps a day; glute bridge 2 × 20 with 5–10-s holds; hip mobility only for the hip screens you failed",
+      "frequency": "Daily",
+      "advanceWhen": "Every rep of the hip-dominant squat drill looks clean and is pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 4,
+      "name": "Reload",
+      "drills": [
+       "pallof-press",
+       "suitcase-carry",
+       "one-arm-row-anti-rotation",
+       "inverted-row-hold"
+      ],
+      "exercises": [
+       "goblet-squat",
+       "front-squat",
+       "squat"
+      ],
+      "dose": "Goblet squat with 14–18 kg (30–40 lb) for several weeks, then front squat, then back squat. Deadlift from blocks above the knee, lowering the start height one step at a time. Pallof press 2–3 × 10 × 5 s; suitcase carry from 4.5–9 kg; one-arm row 2–3 × 10 with a 2-s hold; inverted rows",
+      "frequency": null,
+      "advanceWhen": "Each step is pain-free with clean technique. Olympic lifts from blocks only after a pain-free single at 70% of your previous 1RM in both squat and deadlift",
+      "stepBackWhen": "Pain returns with a step → go back to the previous step until it is pain-free again"
+     },
+     {
+      "stage": 5,
+      "name": "Performance",
+      "drills": [
+       "paused-deadlift",
+       "zombie-front-squat",
+       "mcgill-curl-up",
+       "mcgill-side-bridge",
+       "mcgill-bird-dog"
+      ],
+      "exercises": [],
+      "dose": "Paused deadlift up to 3 reps a set with 2–5-s pauses; zombie front squat 1–3 reps a set; Big 3 once a week",
+      "frequency": null,
+      "advanceWhen": "Final stage: keep the Big 3 weekly",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "Weakness in the foot or leg, or numbness that spreads → get it assessed promptly",
+     "Symptoms in both legs → urgent assessment"
+    ],
+    "sources": [
+     "su-back-pain-screen",
+     "su-back-pain-steps",
+     "su-mcgill-big3",
+     "su-core-rehab-performance",
+     "back-guidance",
+     "back-warning-signs"
+    ],
+    "videoID": null
+   }
+  ],
+  "redFlags": [
+   "New bladder or bowel changes, including incontinence, or numbness around the genitals or buttocks → emergency care",
+   "Numbness, tingling or weakness in both legs → urgent assessment",
+   "Unintentional weight loss",
+   "Abdominal or pelvic-floor pain together with the back pain",
+   "Pain that fits no class in the battery",
+   "The heel-drop test hurts more when you brace → stop barbell training and get it assessed",
+   "Chest pain, or back pain after a serious fall or accident → emergency care"
+  ],
+  "referral": "See a physiotherapist or doctor if any red flag appears, if the pain fits no class, or if it persists 2–3 weeks despite the plan.",
+  "sources": [
+   "back-warning-signs",
+   "back-guidance",
+   "su-back-pain-screen",
+   "su-back-pain-steps",
+   "su-belt"
+  ],
+  "videoIDs": [
+   "q4BV_xNYbsY",
+   "1MuKr4XicEY",
+   "PvrdEPwNWZA",
+   "2_e4I-brfqs",
+   "fAxabPIkAro",
+   "Woz8RYQnbhU"
+  ]
+ },
+ {
+  "id": "shoulder",
+  "region": "Shoulder",
+  "intro": "Film the lift, run the overhead mobility screens and the strength checks, then pick the class that matches. This is a training guide, not a diagnosis; a clinician can confirm what is going on.",
+  "generalRule": "Up to 5/10 during a lift is acceptable if it settles by the next morning and is not trending up across sessions. Above 5/10, sharp or worsening: stop that lift, use the substitute, and get it assessed if it persists 2–3 weeks. Soreness that eases with the warm-up is a green light; pain that does not ease is not. No ice as treatment, no belt for pain, no complete rest for tendons.",
+  "generalRuleSources": [
+   "su-dont-ice",
+   "su-belt",
+   "su-patellar-tendon",
+   "su-achilles",
+   "msk-assessment"
+  ],
+  "classes": [
+   {
+    "id": "mobility-restriction",
+    "name": "Stiff overhead position (mobility pattern)",
+    "signs": [
+     "Pain at the front of the shoulder when raising the arm, or at the back when the arm is raised and turned out",
+     "Fails the supine lat screen, wall angel or seated overhead reach",
+     "The bar drifts behind the head or the lower back arches to finish overhead"
+    ],
+    "screens": [
+     "supine-lat-screen",
+     "wall-angel",
+     "seated-overhead-reach",
+     "thoracic-rotation",
+     "wall-slide-test",
+     "lat-teres-partner-test"
+    ],
+    "today": {
+     "avoid": [
+      "Forcing a painful overhead or behind-the-neck position",
+      "Pressing with the bar behind the head"
+     ],
+     "modify": [
+      "Temporarily reduce deadlifts and heavy pulls, pull-ups, rope climbs, bench press and push-ups, ring dips and push presses",
+      "Stack the bar over the back of the neck and the mid-foot when you press or squat overhead",
+      "Use a wider grip for snatches and jerks if the narrow grip pinches",
+      "Swap pulls for inverted rows while the screens fail"
+     ],
+     "substitute": {
+      "pull-up": "ring-row",
+      "chin-up": "ring-row",
+      "neutral-pullup": "ring-row",
+      "barbell-overhead-press": "landmine-press",
+      "parallel-bar-dip": "db-floor-press",
+      "bench-press": "db-floor-press"
+     },
+     "addDrills": [
+      "thoracic-peanut-mobilisation",
+      "lat-pec-soft-tissue",
+      "box-lat-stretch",
+      "corner-pec-stretch",
+      "reach-roll-lift"
+     ],
+     "loadCapPercent": 80,
+     "loadCapBasis": "Hermes deload step (load −20%) on the provoking lifts; the source says reduce without giving a number.",
+     "sportNote": "Tennis serves and overhead smashes use the same range; cut serve volume while overhead pressing is reduced."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Restore range",
+      "drills": [
+       "thoracic-peanut-mobilisation",
+       "lat-pec-soft-tissue",
+       "box-lat-stretch",
+       "corner-pec-stretch",
+       "reach-roll-lift"
+      ],
+      "exercises": [],
+      "dose": "Joint first (peanut 2–3 × 15 per segment), then soft tissue (1–2 min per area), then stretches (box lat 3–5 × 5 breaths; corner pec 3 × 10–30 s), then reach-roll-lift 2 × 5–10; retest after each",
+      "frequency": "Daily",
+      "advanceWhen": "The wall angel and supine lat screen pass",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Own the range",
+      "drills": [
+       "wall-slide-drill",
+       "floor-to-wall-angel",
+       "eccentric-chin-up",
+       "inverted-row-hold"
+      ],
+      "exercises": [],
+      "dose": "Wall slide 2–3 × 10–20; floor-to-wall angel 2–3 × 10; eccentric chin-up 2–3 × 5 with a 5-s lowering; inverted row 2–3 × 10 with a 3-s hold",
+      "frequency": null,
+      "advanceWhen": "The seated overhead reach passes with straight elbows and no pain",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Reload pressing and pulling",
+      "drills": [
+       "er-press",
+       "wall-slide-drill"
+      ],
+      "exercises": [
+       "pull-up",
+       "barbell-overhead-press",
+       "bench-press"
+      ],
+      "dose": "Bring the reduced lifts back one at a time at the last working load −20%, keeping the screens passing; ER press and wall slides stay as the warm-up",
+      "frequency": null,
+      "advanceWhen": "Final stage",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "No range difference between thumb-up and thumb-away in the partner lat test → a clinician can assess the joint capsule"
+    ],
+    "sources": [
+     "su-overhead-mobility",
+     "su-lat-pec",
+     "su-thoracic",
+     "su-shoulder-screen",
+     "su-shoulder-pain-why"
+    ],
+    "videoID": "DsfWzqgVnjA"
+   },
+   {
+    "id": "laxity",
+    "name": "Loose, unstable-feeling shoulder (laxity pattern)",
+    "signs": [
+     "The shoulder feels loose or slips at end range",
+     "Sulcus gap wider than a finger, or a Beighton score of 2 or more",
+     "End-range positions hurt more than load does"
+    ],
+    "screens": [
+     "laxity-check",
+     "ty-test",
+     "cuff-strength-check"
+    ],
+    "today": {
+     "avoid": [
+      "All shoulder stretching, including pec, lat and cross-body stretches",
+      "Hanging and end-range positions such as long dead hangs and deep dips"
+     ],
+     "modify": [
+      "Keep presses and pulls short of end range",
+      "Do the stability drills as the warm-up before pressing"
+     ],
+     "substitute": {
+      "parallel-bar-dip": "db-floor-press"
+     },
+     "addDrills": [
+      "er-press",
+      "bottoms-up-kb-press",
+      "side-lying-external-rotation"
+     ],
+     "loadCapPercent": null,
+     "loadCapBasis": "No cap: keep loading under the pain rule; the change is position, range or exercise choice, not load.",
+     "sportNote": "Court sport can continue; warm up with the stability drills first."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Stability, high reps",
+      "drills": [
+       "er-press",
+       "side-lying-external-rotation",
+       "banded-w",
+       "prone-t-raise"
+      ],
+      "exercises": [],
+      "dose": "High reps with no or light load first: ER press 2–3 × 10 with 3-s pauses; side-lying external rotation, banded W and prone T 2–3 × 15–20",
+      "frequency": null,
+      "advanceWhen": "Every set finishes without significant fatigue or pain",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Loaded stability",
+      "drills": [
+       "bottoms-up-kb-press",
+       "full-can-raise",
+       "er-press"
+      ],
+      "exercises": [],
+      "dose": "Bottoms-up kettlebell press 2–3 × 10 with a 5-s hold; full-can raise building to 3–4 × 10",
+      "frequency": null,
+      "advanceWhen": "Every set finishes without significant fatigue or pain",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Full pressing",
+      "drills": [
+       "er-press",
+       "wall-slide-drill"
+      ],
+      "exercises": [
+       "bench-press",
+       "barbell-overhead-press"
+      ],
+      "dose": "Return to full pressing range one lift at a time; stability drills stay as the warm-up",
+      "frequency": null,
+      "advanceWhen": "Final stage",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "The shoulder slips out of place → get it assessed before you train it again"
+    ],
+    "sources": [
+     "su-shoulder-screen",
+     "su-shoulder-pain-why",
+     "su-scapular-stability",
+     "rotator-cuff-guideline"
+    ],
+    "videoID": "_pjMki88Qd8"
+   },
+   {
+    "id": "weakness",
+    "name": "Weak or tiring shoulder (strength pattern)",
+    "signs": [
+     "The T or Y test drops easily",
+     "Outward rotation, full-can or serratus checks are weak or painful",
+     "The shoulder blade wings or shrugs when you raise the arm"
+    ],
+    "screens": [
+     "ty-test",
+     "cuff-strength-check",
+     "wall-slide-test"
+    ],
+    "today": {
+     "avoid": [
+      "Taking presses and pulls to failure while the checks are weak"
+     ],
+     "modify": [
+      "Reduce pressing and pulling volume",
+      "Do cuff and shoulder-blade drills as the warm-up before pressing"
+     ],
+     "substitute": {},
+     "addDrills": [
+      "er-press",
+      "wall-slide-drill",
+      "side-lying-external-rotation",
+      "prone-t-raise"
+     ],
+     "loadCapPercent": 80,
+     "loadCapBasis": "Hermes deload step (load −20%) on the provoking lifts; the source says reduce without giving a number.",
+     "sportNote": "Court sport can continue within the pain rule; warm up with the cuff drills first."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "High reps, no load",
+      "drills": [
+       "er-press",
+       "wall-slide-drill",
+       "side-lying-external-rotation",
+       "prone-t-raise",
+       "banded-w"
+      ],
+      "exercises": [],
+      "dose": "2–3 × 15–20 per drill with light or no load (ER press 2–3 × 10 with 3-s pauses)",
+      "frequency": null,
+      "advanceWhen": "Sets finish without significant fatigue or pain",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Add load",
+      "drills": [
+       "full-can-raise",
+       "bottoms-up-kb-press",
+       "side-lying-external-rotation"
+      ],
+      "exercises": [],
+      "dose": "Full-can raise 3–4 × 10; bottoms-up press 2–3 × 10 with a 5-s hold; heavier external rotation",
+      "frequency": null,
+      "advanceWhen": "The cuff and T/Y checks are equal side to side",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Whole-shoulder strength",
+      "drills": [
+       "paused-pull-up",
+       "press-to-windmill",
+       "inverted-row-hold"
+      ],
+      "exercises": [
+       "pull-up",
+       "barbell-overhead-press"
+      ],
+      "dose": "Paused pull-up 2–3 × 5; press to windmill 2–3 × 3–5; inverted row 2–3 × 10",
+      "frequency": null,
+      "advanceWhen": "Final stage",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "Marked weakness lifting the arm → get it assessed promptly"
+    ],
+    "sources": [
+     "su-shoulder-screen",
+     "su-scapular-stability",
+     "su-scapular-stability-2",
+     "su-serratus",
+     "rotator-cuff-guideline"
+    ],
+    "videoID": "ztQRlsR44M8"
+   }
+  ],
+  "redFlags": [
+   "Numbness or nerve-like pain running towards the fingers",
+   "Very severe pain",
+   "Marked weakness or being unable to lift the arm",
+   "Pain after a fall or a shoulder that slipped out of place"
+  ],
+  "referral": "See a physiotherapist or doctor if any red flag appears, if the pain fits no class, or if it persists 2–3 weeks despite the plan.",
+  "sources": [
+   "su-shoulder-screen",
+   "su-shoulder-pain-why",
+   "rotator-cuff-guideline",
+   "msk-assessment"
+  ],
+  "videoIDs": [
+   "DsfWzqgVnjA",
+   "QU-_Du-Zk3I",
+   "ztQRlsR44M8",
+   "_pjMki88Qd8"
+  ]
+ },
+ {
+  "id": "hip",
+  "region": "Hip",
+  "intro": "Find where the hip hurts (front, outside, deep in the buttock) and what sets it off, then follow that class. This is a training guide, not a diagnosis; a clinician can confirm what is going on.",
+  "generalRule": "Up to 5/10 during a lift is acceptable if it settles by the next morning and is not trending up across sessions. Above 5/10, sharp or worsening: stop that lift, use the substitute, and get it assessed if it persists 2–3 weeks. Soreness that eases with the warm-up is a green light; pain that does not ease is not. No ice as treatment, no belt for pain, no complete rest for tendons.",
+  "generalRuleSources": [
+   "su-dont-ice",
+   "su-belt",
+   "su-patellar-tendon",
+   "su-achilles",
+   "msk-assessment"
+  ],
+  "classes": [
+   {
+    "id": "anterior-pinch",
+    "name": "Front-of-hip pinch (impingement pattern)",
+    "signs": [
+     "A pinch or block at the front of the hip at the bottom of a squat or when the knee comes to the chest",
+     "Worse with the toes forward and a narrow stance",
+     "You cup the side of the hip in a 'C' to show where it hurts"
+    ],
+    "screens": [
+     "knee-to-chest-pinch",
+     "modified-thomas-test",
+     "craigs-test",
+     "toe-angle-squat-test",
+     "impingement-cluster",
+     "hip-internal-rotation",
+     "faber-test"
+    ],
+    "today": {
+     "avoid": [
+      "Squatting into the pinch",
+      "Stretching into the pinch"
+     ],
+     "modify": [
+      "Squat to the depth just before the pinch",
+      "Widen the stance and turn the toes out; if Craig's test suggests a retroverted hip, more than 30° of toe-out is normal for you",
+      "Accept your anatomy: mobility work will not change bony hip shape"
+     ],
+     "substitute": {},
+     "addDrills": [
+      "hip-capsule-band-mobilisation",
+      "pigeon-bench-stretch",
+      "hip-airplane"
+     ],
+     "loadCapPercent": null,
+     "loadCapBasis": "No cap: keep loading under the pain rule; the change is position, range or exercise choice, not load.",
+     "sportNote": "Low lunges for tennis balls and deep defensive stances reach the same hip angle; stay above the pinch while it is provoked."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Find your stance",
+      "drills": [
+       "hip-capsule-band-mobilisation",
+       "pigeon-bench-stretch"
+      ],
+      "exercises": [],
+      "dose": "Capsule mobilisation 2 min per side; pigeon 3 × 30 s; then test squat stances (toes forward, toes out about 30°, wider)",
+      "frequency": null,
+      "advanceWhen": "A stance exists in which full depth is pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Hip control",
+      "drills": [
+       "hip-airplane",
+       "banded-lateral-kick",
+       "glute-bridge-hold"
+      ],
+      "exercises": [],
+      "dose": "Hip airplane 1–2 × 10–20 (rotate open only if it pinches); lateral kick-outs 2–3 × 10–15; bridges 2 × 20 × 5 s",
+      "frequency": null,
+      "advanceWhen": "The new stance stays pain-free under bodyweight",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Load the new stance",
+      "drills": [
+       "hip-capsule-band-mobilisation",
+       "hip-airplane"
+      ],
+      "exercises": [
+       "goblet-squat",
+       "squat"
+      ],
+      "dose": "Load the squat in the stance that passed; keep the capsule mobilisation and hip airplane as the warm-up",
+      "frequency": null,
+      "advanceWhen": "Final stage",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "The pinch persists despite stance and depth changes → get it assessed (a clinician can confirm impingement)"
+    ],
+    "sources": [
+     "su-hip-impingement",
+     "su-hip-mobility-2",
+     "su-hip-pain-types",
+     "su-toe-angle"
+    ],
+    "videoID": "888Fod2Fcmo"
+   },
+   {
+    "id": "hip-flexor",
+    "name": "Front-of-hip ache from overuse (hip-flexor pattern)",
+    "signs": [
+     "An ache at the front of the hip that built up slowly with sprinting, kicking or high-knee work",
+     "Lifting the knee against resistance hurts",
+     "On the Thomas test the hanging thigh lifts off the bench"
+    ],
+    "screens": [
+     "modified-thomas-test",
+     "knee-to-chest-pinch"
+    ],
+    "today": {
+     "avoid": [
+      "The activity that built it up (sprinting, kicking, high-knee drills) until isometric hip flexion is pain-free"
+     ],
+     "modify": [
+      "Rest the provoking activity and find the root cause (Thomas test, pelvic position)",
+      "Keep lower-body lifting inside the pain rule"
+     ],
+     "substitute": {
+      "seated-knee-raise": "dead-bug",
+      "multi-hip-flexion": "dead-bug",
+      "cable-hip-flexion": "dead-bug",
+      "standing-band-march": "dead-bug"
+     },
+     "addDrills": [
+      "half-kneeling-hip-flexor-stretch",
+      "hip-flexor-ball-release",
+      "isometric-hip-flexion"
+     ],
+     "loadCapPercent": null,
+     "loadCapBasis": "No cap: keep loading under the pain rule; the change is position, range or exercise choice, not load.",
+     "sportNote": "Leave sprinting and explosive first steps out until isometric hip flexion is pain-free."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Calm it and restore length",
+      "drills": [
+       "half-kneeling-hip-flexor-stretch",
+       "hip-flexor-ball-release",
+       "supine-brace"
+      ],
+      "exercises": [],
+      "dose": "Half-kneeling stretch 10 × 10–20 s; ball release 1–2 min; brace hold 2 × 20 × 10 s",
+      "frequency": null,
+      "advanceWhen": "The Thomas test improves and resisted knee lifting no longer hurts",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Load the hip flexors",
+      "drills": [
+       "isometric-hip-flexion",
+       "marching-bridge",
+       "side-plank-clamshell"
+      ],
+      "exercises": [],
+      "dose": "Isometric hip flexion 2–3 × 10 × 3–5 s; marching bridge 2–3 × 10; side-plank clamshell 2 × 15 with 2-s holds",
+      "frequency": null,
+      "advanceWhen": "All three are pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Return to speed",
+      "drills": [
+       "isometric-hip-flexion",
+       "high-knee-agility"
+      ],
+      "exercises": [],
+      "dose": "Bring back sprinting and kicking one variable at a time; high-knee agility 2–3 × 20 s first",
+      "frequency": null,
+      "advanceWhen": "Final stage",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "No change after 2–3 weeks of the plan → get it assessed by a physiotherapist"
+    ],
+    "sources": [
+     "su-hip-pain-types",
+     "su-hip-mobility-1"
+    ],
+    "videoID": "FRZXl3-TvuY"
+   },
+   {
+    "id": "lateral-hip",
+    "name": "Outer-hip pain (gluteal tendon pattern)",
+    "signs": [
+     "Pain on the outside of the hip, over the bony point, during side-to-side movement, cutting or single-leg work",
+     "Lying on that side at night hurts",
+     "Standing on that leg for 30 s brings it on",
+     "Crossing the legs or standing with the weight hung on that hip aggravates it"
+    ],
+    "screens": [
+     "single-leg-stance-30s",
+     "resisted-external-rotation",
+     "single-leg-squat-screen",
+     "touchdown-mirror-check",
+     "bodyweight-squat-screen"
+    ],
+    "today": {
+     "avoid": [
+      "Stretches that pull the thigh across the midline (figure-4, knee across the body, cross-legged glute stretches)",
+      "Lying on the painful side",
+      "Crossing the legs and standing with the weight hung on one hip",
+      "Deep single-leg squats early on",
+      "Heavy compressive squats and deadlifts: pause them until night pain has gone and the 30-s single-leg stance is pain-free"
+     ],
+     "modify": [
+      "Fix the hip shift and knee cave in every squat: film from the front and from behind",
+      "Do the outer-hip isometrics before training and on sport days",
+      "Keep upper-body and pain-free lower-body work inside the pain rule",
+      "Worse night pain means the plan is too much: drop back one stage"
+     ],
+     "substitute": {
+      "squat": "goblet-squat",
+      "front-squat": "goblet-squat",
+      "trap-bar-deadlift": "hip-thrust",
+      "barbell-rdl": "hip-thrust",
+      "single-leg-rdl": "db-rdl",
+      "rear-foot-elevated-split-squat": "split-squat",
+      "reverse-lunge": "split-squat",
+      "db-stepup": "split-squat"
+     },
+     "addDrills": [
+      "lateral-hip-isometrics",
+      "lateral-band-walk-long",
+      "rnt-split-squat"
+     ],
+     "loadCapPercent": 0,
+     "loadCapBasis": "Source: reduce or pause heavy compressive squats and deadlifts; the substitutes carry the session.",
+     "sportNote": "Keep basketball and tennis cutting, defensive slides, lateral shuffles and wide lunges out while outer-hip pain is provoked. Bring lateral drills back one at a time after the 30-s single-leg stance and 3 × 30 ft band walks are pain-free and night pain has gone."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Calm it down: isometrics",
+      "drills": [
+       "lateral-hip-isometrics"
+      ],
+      "exercises": [],
+      "dose": "5 × 10–30 s at about 25% effort: squat-stance band hold, band wall sit or single-leg lateral wall sit",
+      "frequency": "Before training and on sport days",
+      "advanceWhen": "No night pain, and the 30-s single-leg stance is no worse the next morning",
+      "stepBackWhen": "Night pain increases → the load is too much; shorten the holds"
+     },
+     {
+      "stage": 2,
+      "name": "Side-glute strength",
+      "drills": [
+       "lateral-band-walk-long",
+       "rnt-split-squat",
+       "banded-knee-squat"
+      ],
+      "exercises": [],
+      "dose": "Lateral band walk 3 × 30 ft (9 m); RNT split squat 2 × 20 per side at bodyweight; banded squat 2 × 20 at bodyweight",
+      "frequency": null,
+      "advanceWhen": "All three are pain-free at bodyweight and night pain stays gone",
+      "stepBackWhen": "Night pain returns → back to stage 1"
+     },
+     {
+      "stage": 3,
+      "name": "Add load",
+      "drills": [
+       "rnt-split-squat",
+       "banded-knee-squat",
+       "lateral-band-walk-long"
+      ],
+      "exercises": [
+       "goblet-squat",
+       "split-squat",
+       "squat"
+      ],
+      "dose": "Add load to the RNT split squat; use the band on light barbell warm-up sets; reintroduce heavy squats and deadlifts with no hip shift or knee cave",
+      "frequency": null,
+      "advanceWhen": "The 30-s single-leg stance and the resisted external rotation test are pain-free",
+      "stepBackWhen": "Night pain returns → back to stage 2"
+     },
+     {
+      "stage": 4,
+      "name": "Heavy-slow and sport",
+      "drills": [
+       "heavy-slow-split-squat",
+       "lateral-hip-isometrics"
+      ],
+      "exercises": [],
+      "dose": "Heavy-slow split squats (3 s down, 1 s pause, 3 s up, as in the drill); bring lateral sport drills back one at a time; keep the isometrics in the sport-day warm-up",
+      "frequency": null,
+      "advanceWhen": "Final stage",
+      "stepBackWhen": "Outer-hip pain the morning after sport → remove the last lateral drill you added"
+     }
+    ],
+    "redFlags": [
+     "Night pain keeps rising despite dropping a stage → get it assessed",
+     "Pain persists 2–3 weeks despite the plan → get it assessed (a clinician can confirm a gluteal tendon problem)"
+    ],
+    "sources": [
+     "su-lateral-hip",
+     "su-hip-pain-types",
+     "su-knee-cave"
+    ],
+    "videoID": "12NGWxpDlr8"
+   },
+   {
+    "id": "piriformis-short",
+    "name": "Deep buttock pain, short piriformis pattern",
+    "signs": [
+     "Deep pain in the middle of the buttock",
+     "Spine movements do not bring it on (spine clearing check)",
+     "Long sitting makes it worse; the painful side turns inwards less"
+    ],
+    "screens": [
+     "lumbar-clearing-check",
+     "piriformis-length-test",
+     "single-leg-squat-screen",
+     "sciatica-slump-screen"
+    ],
+    "today": {
+     "avoid": [
+      "Knee cave and an over-arched lower back in squats and lunges"
+     ],
+     "modify": [
+      "Stretch the piriformis 3 × 30 s and use the ball release 1 min",
+      "Break up long sitting"
+     ],
+     "substitute": {},
+     "addDrills": [
+      "piriformis-stretch",
+      "glute-ball-release",
+      "clamshell"
+     ],
+     "loadCapPercent": null,
+     "loadCapBasis": "No cap: keep loading under the pain rule; the change is position, range or exercise choice, not load.",
+     "sportNote": null
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Release and activate",
+      "drills": [
+       "piriformis-stretch",
+       "glute-ball-release",
+       "clamshell"
+      ],
+      "exercises": [],
+      "dose": "Figure-4 stretch 3 × 30 s; ball release 1 min; clamshell 2 × 20 with 1–2-s holds",
+      "frequency": null,
+      "advanceWhen": "Sitting no longer brings it on",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Strengthen",
+      "drills": [
+       "glute-bridge-hold",
+       "hip-thrust-squeeze",
+       "touchdown-ladder"
+      ],
+      "exercises": [],
+      "dose": "Bridge 2 × 20 × 5–10 s; hip thrust 3 × 10 with a 5-s squeeze; touchdowns 2 × 20 per side with no knee cave",
+      "frequency": null,
+      "advanceWhen": "Final stage once all three are pain-free",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "Pain spreads below the knee, or the spine check reproduces it → use the low-back guide or get it assessed"
+    ],
+    "sources": [
+     "su-piriformis"
+    ],
+    "videoID": null
+   },
+   {
+    "id": "piriformis-long",
+    "name": "Deep buttock pain, long piriformis pattern",
+    "signs": [
+     "Deep pain in the middle of the buttock",
+     "Spine movements do not bring it on (spine clearing check)",
+     "Sitting eases it; the painful side turns inwards more than the other"
+    ],
+    "screens": [
+     "lumbar-clearing-check",
+     "piriformis-length-test",
+     "single-leg-squat-screen",
+     "sciatica-slump-screen"
+    ],
+    "today": {
+     "avoid": [
+      "Any piriformis or glute stretching",
+      "Knee cave and an anterior pelvic tilt in squats and lunges"
+     ],
+     "modify": [
+      "Strengthen instead of stretching",
+      "Sitting with the ankles crossed may ease it"
+     ],
+     "substitute": {},
+     "addDrills": [
+      "clamshell",
+      "glute-bridge-hold"
+     ],
+     "loadCapPercent": null,
+     "loadCapBasis": "No cap: keep loading under the pain rule; the change is position, range or exercise choice, not load.",
+     "sportNote": null
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Activate",
+      "drills": [
+       "clamshell",
+       "glute-bridge-hold"
+      ],
+      "exercises": [],
+      "dose": "Clamshell 2 × 20 with 1–2-s holds; bridge 2 × 20 × 5–10 s",
+      "frequency": null,
+      "advanceWhen": "Both are pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Strengthen and fix the pattern",
+      "drills": [
+       "hip-thrust-squeeze",
+       "touchdown-ladder",
+       "rnt-split-squat"
+      ],
+      "exercises": [],
+      "dose": "Hip thrust 3 × 10 with a 5-s squeeze; touchdowns 2 × 20 per side; RNT split squat to clean up knee cave",
+      "frequency": null,
+      "advanceWhen": "Final stage once all three are pain-free",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "Pain spreads below the knee, or the spine check reproduces it → use the low-back guide or get it assessed"
+    ],
+    "sources": [
+     "su-piriformis"
+    ],
+    "videoID": null
+   }
+  ],
+  "redFlags": [
+   "Severe pain, difficulty bearing weight or fever with hip pain → urgent advice",
+   "Numbness, or a cold or discoloured leg → emergency assessment",
+   "Pain persists 2–3 weeks despite the plan → get it assessed"
+  ],
+  "referral": "See a physiotherapist or doctor if any red flag appears, if the pain fits no class, or if it persists 2–3 weeks despite the plan.",
+  "sources": [
+   "su-hip-pain-types",
+   "injury-warning-signs",
+   "msk-assessment"
+  ],
+  "videoIDs": [
+   "12NGWxpDlr8",
+   "888Fod2Fcmo",
+   "O3dzeagyhH8",
+   "YT0KUNuY7QM",
+   "FRZXl3-TvuY",
+   "SpscICRi2jw",
+   "RWF8baFGdFI"
+  ]
+ },
+ {
+  "id": "achilles",
+  "region": "Achilles",
+  "intro": "Decide whether the pain sits where the tendon meets the heel bone or higher up in the cord, then load it through the ladder. This is a training guide, not a diagnosis; a clinician can confirm what is going on.",
+  "generalRule": "Up to 5/10 during a lift is acceptable if it settles by the next morning and is not trending up across sessions. Above 5/10, sharp or worsening: stop that lift, use the substitute, and get it assessed if it persists 2–3 weeks. Soreness that eases with the warm-up is a green light; pain that does not ease is not. No ice as treatment, no belt for pain, no complete rest for tendons.",
+  "generalRuleSources": [
+   "su-dont-ice",
+   "su-belt",
+   "su-patellar-tendon",
+   "su-achilles",
+   "msk-assessment"
+  ],
+  "classes": [
+   {
+    "id": "insertional",
+    "name": "Pain where the Achilles meets the heel (insertional pattern)",
+    "signs": [
+     "Pain at the back of the heel bone where the tendon attaches",
+     "Positions that bend the ankle up a long way (calf stretches, deep squats, uphill) bring it on"
+    ],
+    "screens": [
+     "heel-raise-test",
+     "ankle-wall-test",
+     "single-leg-hop-test"
+    ],
+    "today": {
+     "avoid": [
+      "Calf stretching, including heel drops off a step",
+      "Night splints",
+      "Complete rest",
+      "Scraping or massaging the tendon itself"
+     ],
+     "modify": [
+      "Wear a 3–4 cm heel lift (or a heeled lifting shoe) while it is provoked",
+      "Do the isometric hold before training",
+      "Foam rolling the calf muscle (not the tendon) is fine",
+      "Change one variable at a time (frequency, intensity or volume) for calf and jumping load"
+     ],
+     "substitute": {},
+     "addDrills": [
+      "achilles-isometric",
+      "calf-roll"
+     ],
+     "loadCapPercent": null,
+     "loadCapBasis": "No cap on lifting: change one variable at a time for calf and jumping load instead.",
+     "sportNote": "Keep basketball jumping and tennis sprints out until the landing and pogo stages are pain-free the next day."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Isometrics",
+      "drills": [
+       "achilles-isometric"
+      ],
+      "exercises": [],
+      "dose": "Standing partial heel-raise hold 5 × 45 s, up to 2 min rest; progress both legs → weighted → one leg → one leg weighted; 1–2 weeks at most as the only calf exercise",
+      "frequency": "2–3 times a day",
+      "advanceWhen": "Daily pain is 3/10 or lower",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Heavy-slow",
+      "drills": [
+       "calf-heavy-slow",
+       "achilles-isometric"
+      ],
+      "exercises": [],
+      "dose": "Seated soleus and standing calf raises, 3 s up and 3 s down: 4 × 15 → 4 × 12 → 4 × 10 → 4 × 8 → 4 × 6, 1–3 weeks per stage",
+      "frequency": "Every other day; isometrics on the days between",
+      "advanceWhen": "The tendon is no stiffer the next morning at 4 × 6 with a heavy load",
+      "stepBackWhen": "Next-day stiffness or pain rises → reduce the last variable you changed"
+     },
+     {
+      "stage": 3,
+      "name": "Landings",
+      "drills": [
+       "box-landing",
+       "calf-heavy-slow"
+      ],
+      "exercises": [],
+      "dose": "Box landings from 15–20 cm (6–8 in) 2 × 20",
+      "frequency": "Every third day; one new variable per session",
+      "advanceWhen": "No extra stiffness the next morning",
+      "stepBackWhen": "Next-day stiffness → back to the last landing dose"
+     },
+     {
+      "stage": 4,
+      "name": "Pogos",
+      "drills": [
+       "pogo-hops",
+       "calf-heavy-slow"
+      ],
+      "exercises": [],
+      "dose": "Pogo hops 3–4 × 30–50",
+      "frequency": "Every third day; one new variable per session",
+      "advanceWhen": "No extra stiffness the next morning, and the single-leg hop check is even",
+      "stepBackWhen": "Next-day stiffness → back to landings"
+     },
+     {
+      "stage": 5,
+      "name": "Running and jumping",
+      "drills": [
+       "jog-intervals",
+       "pogo-hops"
+      ],
+      "exercises": [],
+      "dose": "1-min jogs → squat jumps, rope skipping and distance jumps → single-leg pogos, double-unders and sprints; Olympic lift variations last",
+      "frequency": "Every third day at first; one new variable per session",
+      "advanceWhen": "Final stage; expect the whole ladder to take months",
+      "stepBackWhen": "Next-day stiffness → remove the last variable you added"
+     }
+    ],
+    "redFlags": [
+     "Pain keeps rising across weeks despite the next-day rule → get it assessed"
+    ],
+    "sources": [
+     "su-achilles"
+    ],
+    "videoID": "zw43enZOyc8"
+   },
+   {
+    "id": "mid-portion",
+    "name": "Pain in the cord of the Achilles (mid-portion pattern)",
+    "signs": [
+     "Pain in the cord of the tendon above the heel, not at the bone",
+     "Springy loads (running, jumping, hopping) bring it on"
+    ],
+    "screens": [
+     "heel-raise-test",
+     "ankle-wall-test",
+     "single-leg-hop-test"
+    ],
+    "today": {
+     "avoid": [
+      "Complete rest",
+      "Orthotics as the fix",
+      "Scraping or massaging the tendon itself"
+     ],
+     "modify": [
+      "Calf stretching is unproven here; do not rely on it as the fix",
+      "A heel lift may help while it is provoked",
+      "Do the isometric hold before training",
+      "Change one variable at a time (frequency, intensity or volume)"
+     ],
+     "substitute": {},
+     "addDrills": [
+      "achilles-isometric",
+      "calf-roll"
+     ],
+     "loadCapPercent": null,
+     "loadCapBasis": "No cap on lifting: change one variable at a time for calf and jumping load instead.",
+     "sportNote": "Keep basketball jumping and tennis sprints out until the landing and pogo stages are pain-free the next day."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Isometrics",
+      "drills": [
+       "achilles-isometric"
+      ],
+      "exercises": [],
+      "dose": "Standing partial heel-raise hold 5 × 45 s, up to 2 min rest; progress both legs → weighted → one leg → one leg weighted; 1–2 weeks at most as the only calf exercise",
+      "frequency": "2–3 times a day",
+      "advanceWhen": "Daily pain is 3/10 or lower",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Heavy-slow",
+      "drills": [
+       "calf-heavy-slow",
+       "achilles-isometric"
+      ],
+      "exercises": [],
+      "dose": "Seated soleus and standing calf raises, 3 s up and 3 s down: 4 × 15 → 4 × 12 → 4 × 10 → 4 × 8 → 4 × 6, 1–3 weeks per stage",
+      "frequency": "Every other day; isometrics on the days between",
+      "advanceWhen": "The tendon is no stiffer the next morning at 4 × 6 with a heavy load",
+      "stepBackWhen": "Next-day stiffness or pain rises → reduce the last variable you changed"
+     },
+     {
+      "stage": 3,
+      "name": "Landings",
+      "drills": [
+       "box-landing",
+       "calf-heavy-slow"
+      ],
+      "exercises": [],
+      "dose": "Box landings from 15–20 cm (6–8 in) 2 × 20",
+      "frequency": "Every third day; one new variable per session",
+      "advanceWhen": "No extra stiffness the next morning",
+      "stepBackWhen": "Next-day stiffness → back to the last landing dose"
+     },
+     {
+      "stage": 4,
+      "name": "Pogos",
+      "drills": [
+       "pogo-hops",
+       "calf-heavy-slow"
+      ],
+      "exercises": [],
+      "dose": "Pogo hops 3–4 × 30–50",
+      "frequency": "Every third day; one new variable per session",
+      "advanceWhen": "No extra stiffness the next morning, and the single-leg hop check is even",
+      "stepBackWhen": "Next-day stiffness → back to landings"
+     },
+     {
+      "stage": 5,
+      "name": "Running and jumping",
+      "drills": [
+       "jog-intervals",
+       "pogo-hops"
+      ],
+      "exercises": [],
+      "dose": "1-min jogs → squat jumps, rope skipping and distance jumps → single-leg pogos, double-unders and sprints; Olympic lift variations last",
+      "frequency": "Every third day at first; one new variable per session",
+      "advanceWhen": "Final stage; expect the whole ladder to take months",
+      "stepBackWhen": "Next-day stiffness → remove the last variable you added"
+     }
+    ],
+    "redFlags": [
+     "Pain keeps rising across weeks despite the next-day rule → get it assessed"
+    ],
+    "sources": [
+     "su-achilles"
+    ],
+    "videoID": "zw43enZOyc8"
+   }
+  ],
+  "redFlags": [
+   "A sudden pop or a kick-like pain at the back of the ankle, with difficulty pushing off → urgent assessment",
+   "Severe pain, major swelling or difficulty bearing weight → urgent advice",
+   "Numbness, or a cold or discoloured foot → emergency assessment"
+  ],
+  "referral": "See a physiotherapist or doctor if any red flag appears, if the pain fits no class, or if it persists 2–3 weeks despite the plan.",
+  "sources": [
+   "su-achilles",
+   "injury-warning-signs"
+  ],
+  "videoIDs": [
+   "zw43enZOyc8"
+  ]
+ },
+ {
+  "id": "elbow",
+  "region": "Elbow",
+  "intro": "Map where the elbow hurts and what brings it on, clear the neck, then follow that class. This is a training guide, not a diagnosis; a clinician can confirm what is going on.",
+  "generalRule": "Up to 5/10 during a lift is acceptable if it settles by the next morning and is not trending up across sessions. Above 5/10, sharp or worsening: stop that lift, use the substitute, and get it assessed if it persists 2–3 weeks. Soreness that eases with the warm-up is a green light; pain that does not ease is not. No ice as treatment, no belt for pain, no complete rest for tendons.",
+  "generalRuleSources": [
+   "su-dont-ice",
+   "su-belt",
+   "su-patellar-tendon",
+   "su-achilles",
+   "msk-assessment"
+  ],
+  "classes": [
+   {
+    "id": "lateral-elbow",
+    "name": "Outer-elbow pain (lateral tendon pattern)",
+    "signs": [
+     "Pain on the outside of the elbow",
+     "Gripping and turning the palm down bring it on",
+     "Bending the wrist back against load hurts"
+    ],
+    "screens": [
+     "elbow-pain-map",
+     "cervical-screen",
+     "prayer-wrist-test",
+     "cuff-strength-check",
+     "wall-angel"
+    ],
+    "today": {
+     "avoid": [
+      "Hard gripping to fatigue (heavy rows, pull-ups, thick-handle carries)",
+      "Squatting with low elbows and a bent-back wrist"
+     ],
+     "modify": [
+      "Use a straight-wrist squat grip: widen the grip or improve shoulder mobility (wall angel)",
+      "Reduce training frequency and volume for pulling and pressing; stop bench sets before fatigue sets in",
+      "Watch for flare-ups the next day, not just during the session"
+     ],
+     "substitute": {
+      "barbell-row": "chest-supported-machine-row",
+      "pull-up": "neutral-pulldown",
+      "reverse-curl": "hammer-curl"
+     },
+     "addDrills": [
+      "isometric-wrist-extension",
+      "forearm-soft-tissue",
+      "banded-elbow-mobilisation"
+     ],
+     "loadCapPercent": 80,
+     "loadCapBasis": "Hermes deload step (load −20%) on the provoking lifts; the source says reduce without giving a number.",
+     "sportNote": "Tennis strokes load this tendon; shorten hitting sessions first if pain climbs."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Isometrics",
+      "drills": [
+       "isometric-wrist-extension",
+       "forearm-soft-tissue",
+       "banded-elbow-mobilisation"
+      ],
+      "exercises": [],
+      "dose": "Wrist-extension hold 4–5 × 30–45 s; forearm ball release about 1 min; banded mobilisation 10–20 clenches only if it gives immediate relief",
+      "frequency": null,
+      "advanceWhen": "45-s holds are hard but pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Slow loading",
+      "drills": [
+       "wrist-curl-slow",
+       "rack-hold",
+       "suitcase-carry"
+      ],
+      "exercises": [],
+      "dose": "Wrist extension curls 3–4 × 10–15 at 3 s up, 3 s down; rack hold 10 × 10 s; straight-wrist carries",
+      "frequency": null,
+      "advanceWhen": "All three are pain-free the next day",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Whole-arm strength",
+      "drills": [
+       "paused-pull-up",
+       "press-to-windmill"
+      ],
+      "exercises": [],
+      "dose": "Paused pull-up 2–3 × 5; press to windmill 2–3 × 3–5 per side",
+      "frequency": null,
+      "advanceWhen": "Final stage: bring back full pulling and pressing volume one lift at a time",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "No change after 2–3 weeks of the plan → get it assessed by a physiotherapist"
+    ],
+    "sources": [
+     "su-elbow",
+     "su-scapular-stability"
+    ],
+    "videoID": "4Cb6JK3-co4"
+   },
+   {
+    "id": "medial-elbow",
+    "name": "Inner-elbow pain (medial tendon pattern)",
+    "signs": [
+     "Pain on the inside of the elbow",
+     "Bending the wrist forward against load hurts",
+     "Hard gripping brings it on"
+    ],
+    "screens": [
+     "elbow-pain-map",
+     "cervical-screen",
+     "prayer-wrist-test",
+     "cuff-strength-check"
+    ],
+    "today": {
+     "avoid": [
+      "Hard gripping to fatigue (heavy rows, pull-ups, thick-handle carries)"
+     ],
+     "modify": [
+      "Use a straight-wrist squat grip: widen the grip or improve shoulder mobility (wall angel)",
+      "Reduce training frequency and volume for pulling and pressing; stop bench sets before fatigue sets in",
+      "Watch for flare-ups the next day, not just during the session"
+     ],
+     "substitute": {},
+     "addDrills": [
+      "wrist-curl-slow",
+      "forearm-soft-tissue"
+     ],
+     "loadCapPercent": 80,
+     "loadCapBasis": "Hermes deload step (load −20%) on the provoking lifts; the source says reduce without giving a number.",
+     "sportNote": "Tennis forehands and serves load this tendon; shorten hitting sessions first if pain climbs."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Slow loading",
+      "drills": [
+       "wrist-curl-slow",
+       "forearm-soft-tissue"
+      ],
+      "exercises": [],
+      "dose": "Wrist flexion curls (palm up) 3–4 × 10–15 at 3 s up, 3 s down with a light dumbbell; forearm ball release about 1 min",
+      "frequency": null,
+      "advanceWhen": "The curls are pain-free the next day",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Grip and carry",
+      "drills": [
+       "rack-hold",
+       "suitcase-carry"
+      ],
+      "exercises": [],
+      "dose": "Rack hold 10 × 10 s; straight-wrist carries",
+      "frequency": null,
+      "advanceWhen": "Both are pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 3,
+      "name": "Whole-arm strength",
+      "drills": [
+       "paused-pull-up",
+       "press-to-windmill"
+      ],
+      "exercises": [],
+      "dose": "Paused pull-up 2–3 × 5; press to windmill 2–3 × 3–5 per side",
+      "frequency": null,
+      "advanceWhen": "Final stage",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "No change after 2–3 weeks of the plan → get it assessed by a physiotherapist"
+    ],
+    "sources": [
+     "su-elbow"
+    ],
+    "videoID": "0uvHiInY5IA"
+   },
+   {
+    "id": "ulnar-nerve",
+    "name": "Tingling into the ring and little fingers (ulnar nerve pattern)",
+    "signs": [
+     "Numbness or tingling in the ring and little fingers",
+     "Worse after long periods with the elbow bent (phone calls, sleeping with bent arms)",
+     "The elbow-bend hold reproduces it"
+    ],
+    "screens": [
+     "elbow-nerve-check",
+     "cervical-screen",
+     "elbow-pain-map"
+    ],
+    "today": {
+     "avoid": [
+      "Long periods with the elbow fully bent, including sleeping with bent elbows",
+      "Lots of repeated elbow bending (high-volume curls) while symptoms are present"
+     ],
+     "modify": [
+      "Keep the arm straighter during the day and at night where you can",
+      "Reduce pulling and curling volume while the fingers tingle"
+     ],
+     "substitute": {},
+     "addDrills": [
+      "arm-nerve-slider"
+     ],
+     "loadCapPercent": null,
+     "loadCapBasis": "No cap: keep loading under the pain rule; the change is position, range or exercise choice, not load.",
+     "sportNote": null
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Calm the nerve",
+      "drills": [
+       "arm-nerve-slider"
+      ],
+      "exercises": [],
+      "dose": "Nerve slider: a few slow reps every few hours, kept only if symptoms ease",
+      "frequency": null,
+      "advanceWhen": "Finger symptoms no longer appear in daily life",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Shoulder-blade and arm strength",
+      "drills": [
+       "paused-pull-up",
+       "press-to-windmill"
+      ],
+      "exercises": [],
+      "dose": "Paused pull-up 2–3 × 5; press to windmill 2–3 × 3–5 per side",
+      "frequency": null,
+      "advanceWhen": "Final stage once training does not bring the tingling back",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "Weakness in the hand, or numbness that does not ease → get it assessed"
+    ],
+    "sources": [
+     "su-elbow"
+    ],
+    "videoID": "0uvHiInY5IA"
+   },
+   {
+    "id": "radial-nerve",
+    "name": "Burning from the outer elbow to the hand (radial nerve pattern)",
+    "signs": [
+     "Burning that runs from the outer elbow towards the hand",
+     "The radial tension position reproduces it"
+    ],
+    "screens": [
+     "elbow-nerve-check",
+     "cervical-screen",
+     "elbow-pain-map"
+    ],
+    "today": {
+     "avoid": [
+      "Hard gripping with the palm turned down while symptoms are present"
+     ],
+     "modify": [
+      "Use neutral-grip pulling",
+      "Reduce gripping volume"
+     ],
+     "substitute": {
+      "barbell-row": "chest-supported-machine-row",
+      "pull-up": "neutral-pulldown"
+     },
+     "addDrills": [
+      "arm-nerve-slider"
+     ],
+     "loadCapPercent": null,
+     "loadCapBasis": "No cap: keep loading under the pain rule; the change is position, range or exercise choice, not load.",
+     "sportNote": null
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Calm the nerve",
+      "drills": [
+       "arm-nerve-slider"
+      ],
+      "exercises": [],
+      "dose": "Nerve slider: a few slow reps every few hours, kept only if symptoms ease",
+      "frequency": null,
+      "advanceWhen": "Burning no longer appears in daily life",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Shoulder-blade and arm strength",
+      "drills": [
+       "paused-pull-up",
+       "press-to-windmill"
+      ],
+      "exercises": [],
+      "dose": "Paused pull-up 2–3 × 5; press to windmill 2–3 × 3–5 per side",
+      "frequency": null,
+      "advanceWhen": "Final stage once training does not bring the burning back",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "Weakness in the wrist or hand, or numbness that does not ease → get it assessed"
+    ],
+    "sources": [
+     "su-elbow"
+    ],
+    "videoID": "0uvHiInY5IA"
+   }
+  ],
+  "redFlags": [
+   "You cannot straighten the elbow fully",
+   "The elbow sticks or locks",
+   "Painful popping",
+   "Neck pain, or neck movements reproduce the arm symptoms (neck screen) → see a clinician",
+   "Numbness or weakness in the hand that persists"
+  ],
+  "referral": "See a physiotherapist or doctor if any red flag appears, if the pain fits no class, or if it persists 2–3 weeks despite the plan.",
+  "sources": [
+   "su-elbow",
+   "msk-assessment",
+   "injury-warning-signs"
+  ],
+  "videoIDs": [
+   "0uvHiInY5IA",
+   "4Cb6JK3-co4"
+  ]
+ },
+ {
+  "id": "hamstring",
+  "region": "Hamstring",
+  "intro": "Use this when the back of the thigh was strained during sprinting, kicking or a fast hinge; it rebuilds through balance, hinging and agility rather than stretching. This is a training guide, not a diagnosis; a clinician can confirm what is going on.",
+  "generalRule": "Up to 5/10 during a lift is acceptable if it settles by the next morning and is not trending up across sessions. Above 5/10, sharp or worsening: stop that lift, use the substitute, and get it assessed if it persists 2–3 weeks. Soreness that eases with the warm-up is a green light; pain that does not ease is not. No ice as treatment, no belt for pain, no complete rest for tendons.",
+  "generalRuleSources": [
+   "su-dont-ice",
+   "su-belt",
+   "su-patellar-tendon",
+   "su-achilles",
+   "msk-assessment"
+  ],
+  "classes": [
+   {
+    "id": "hamstring-strain",
+    "name": "Back-of-thigh strain (hamstring strain pattern)",
+    "signs": [
+     "Sudden pain at the back of the thigh during sprinting, kicking or a fast hinge",
+     "Resisted knee bending hurts",
+     "The straight-leg raise is shorter on the injured side"
+    ],
+    "screens": [
+     "hamstring-strain-check",
+     "single-leg-bridge-test"
+    ],
+    "today": {
+     "avoid": [
+      "Stretching the hamstring for the first 2 days",
+      "Sprinting, Nordics and heavy hinges until the ladder reaches them",
+      "Ice as the treatment"
+     ],
+     "modify": [
+      "Walk as much as is pain-free",
+      "Keep upper-body and pain-free lower-body training going"
+     ],
+     "substitute": {
+      "barbell-rdl": "glute-bridge",
+      "db-rdl": "glute-bridge",
+      "kettlebell-rdl": "glute-bridge",
+      "trap-bar-deadlift": "glute-bridge",
+      "leg-curl": "glute-bridge",
+      "lying-leg-curl": "glute-bridge",
+      "nordic-curl": "glute-bridge",
+      "ghd-curl": "glute-bridge"
+     },
+     "addDrills": [
+      "glute-bridge-hold",
+      "single-leg-balance-hinge",
+      "lateral-band-walk"
+     ],
+     "loadCapPercent": 0,
+     "loadCapBasis": "Hinge and knee-flexion lifts are paused until stage 2; bridges carry the session.",
+     "sportNote": "Basketball and tennis sprinting return only after high-knee agility is pain-free; Nordics come last."
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Protect and activate",
+      "drills": [
+       "glute-bridge-hold",
+       "single-leg-balance-hinge",
+       "lateral-band-walk"
+      ],
+      "exercises": [],
+      "dose": "Bridges 2–3 × 20 with 5-s holds; single-leg balance hinge 2 × 10 × 10–20 s, eyes open then closed; band walks 4.5–6 m out and back",
+      "frequency": null,
+      "advanceWhen": "Walking and a high-knee march are both pain-free",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Load the hinge and add agility",
+      "drills": [
+       "single-leg-rdl",
+       "high-knee-agility",
+       "glute-bridge-hold"
+      ],
+      "exercises": [],
+      "dose": "Single-leg RDL 2–3 × 10–15 unweighted, adding a kettlebell once 15 are pain-free; high-knee agility 2–3 × 20 s",
+      "frequency": null,
+      "advanceWhen": "Loaded single-leg RDLs and agility are pain-free",
+      "stepBackWhen": "Pain during the RDL → back to unweighted"
+     },
+     {
+      "stage": 3,
+      "name": "Eccentric strength",
+      "drills": [
+       "nordic-curl-eccentric",
+       "single-leg-rdl"
+      ],
+      "exercises": [
+       "barbell-rdl",
+       "leg-curl"
+      ],
+      "dose": "Nordic curl 2–3 × 5 with a 5-s lowering; return to RDLs and leg curls",
+      "frequency": null,
+      "advanceWhen": "Final stage: agility and trunk work protect better than stretching alone",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "A large bruise, a pop when it happened, or difficulty walking → get it assessed (a clinician can grade the strain)",
+     "Severe pain",
+     "Pain at the sitting bone or nerve-like pain down the leg → get it assessed"
+    ],
+    "sources": [
+     "su-hamstring-strain",
+     "su-dont-ice"
+    ],
+    "videoID": null
+   }
+  ],
+  "redFlags": [
+   "Severe pain, major swelling or difficulty bearing weight → urgent advice",
+   "Numbness, or a cold or discoloured leg → emergency assessment"
+  ],
+  "referral": "See a physiotherapist or doctor if any red flag appears, if the pain fits no class, or if it persists 2–3 weeks despite the plan.",
+  "sources": [
+   "su-hamstring-strain",
+   "injury-warning-signs"
+  ],
+  "videoIDs": []
+ },
+ {
+  "id": "foot",
+  "region": "Foot",
+  "intro": "Use this for foot aches that show up in lifting with the arch giving way; it covers the tripod foot and footwear, not a plantar-heel plan. This is a training guide, not a diagnosis; a clinician can confirm what is going on.",
+  "generalRule": "Up to 5/10 during a lift is acceptable if it settles by the next morning and is not trending up across sessions. Above 5/10, sharp or worsening: stop that lift, use the substitute, and get it assessed if it persists 2–3 weeks. Soreness that eases with the warm-up is a green light; pain that does not ease is not. No ice as treatment, no belt for pain, no complete rest for tendons.",
+  "generalRuleSources": [
+   "su-dont-ice",
+   "su-belt",
+   "su-patellar-tendon",
+   "su-achilles",
+   "msk-assessment"
+  ],
+  "classes": [
+   {
+    "id": "arch-and-footwear",
+    "name": "Foot ache with arch collapse in lifting (foot and footwear pattern)",
+    "signs": [
+     "The arch collapses in the squat or the single-leg squat",
+     "The knee keeps caving despite hip work",
+     "The toes are cramped in the training shoe",
+     "The 5-inch wall test differs between sides"
+    ],
+    "screens": [
+     "tripod-foot-check",
+     "shoe-liner-test",
+     "ankle-wall-test",
+     "single-leg-squat-screen"
+    ],
+    "today": {
+     "avoid": [
+      "Running shoes for heavy squats or 1–3-rep maximum work"
+     ],
+     "modify": [
+      "Lift in flat, stable shoes with a toe box wide enough for the toes to spread, or a heeled lifting shoe if ankle range limits depth",
+      "Set the tripod foot before every squat set"
+     ],
+     "substitute": {},
+     "addDrills": [
+      "tripod-foot-drill",
+      "short-foot-drill",
+      "calf-roll"
+     ],
+     "loadCapPercent": null,
+     "loadCapBasis": "No cap: keep loading under the pain rule; the change is position, range or exercise choice, not load.",
+     "sportNote": null
+    },
+    "rebuild": [
+     {
+      "stage": 1,
+      "name": "Foot and ankle",
+      "drills": [
+       "tripod-foot-drill",
+       "short-foot-drill",
+       "calf-roll",
+       "banded-ankle-distraction"
+      ],
+      "exercises": [],
+      "dose": "Tripod foot on every warm-up squat; short-foot 1–2 × 8–15; ankle drills only for the wall-test result you got (joint pinch → distraction; calf pull → roll)",
+      "frequency": null,
+      "advanceWhen": "The arch holds in the double-leg squat and the wall test is even side to side",
+      "stepBackWhen": null
+     },
+     {
+      "stage": 2,
+      "name": "Single-leg",
+      "drills": [
+       "touchdown-ladder",
+       "balance-and-reach"
+      ],
+      "exercises": [],
+      "dose": "Touchdowns 10 per side; balance and reach 2–3 × 10 × 3 s",
+      "frequency": null,
+      "advanceWhen": "Final stage once the arch holds in the single-leg squat",
+      "stepBackWhen": null
+     }
+    ],
+    "redFlags": [
+     "No change after 2–3 weeks of the plan → get it assessed by a physiotherapist"
+    ],
+    "sources": [
+     "su-foot",
+     "su-foot-pain",
+     "su-shoes",
+     "foot-intrinsic-training"
+    ],
+    "videoID": null
+   }
+  ],
+  "redFlags": [
+   "Severe pain, major swelling or difficulty bearing weight → urgent advice",
+   "Numbness, or a cold or discoloured foot → emergency assessment"
+  ],
+  "referral": "See a physiotherapist or doctor if any red flag appears, if the pain fits no class, or if it persists 2–3 weeks despite the plan.",
+  "sources": [
+   "su-foot-pain",
+   "injury-warning-signs"
+  ],
+  "videoIDs": []
+ }
+]

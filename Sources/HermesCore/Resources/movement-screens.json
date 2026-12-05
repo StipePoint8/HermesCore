@@ -1,0 +1,3075 @@
+[
+ {
+  "id": "bodyweight-squat-screen",
+  "name": "Barefoot bodyweight squat",
+  "area": "global",
+  "bilateral": false,
+  "device": "Bare feet and open floor; film from the front and the side if you can",
+  "partnerNeeded": false,
+  "protocol": [
+   "Take shoes and socks off. Stand with the feet about shoulder-width apart and the toes turned out 5–7°.",
+   "Set the tripod foot: weight even across the heel, the base of the big toe and the base of the little toe.",
+   "Raise both arms straight out in front at shoulder height.",
+   "Squeeze the glutes, push the hips back first, then squat as deep as you can and hold the bottom position.",
+   "Stand up by driving the hips up while the chest rises with them."
+  ],
+  "passCriteria": [
+   "Hip crease reaches below the knee (full depth)",
+   "Arch holds and the tripod foot stays planted; heels stay down",
+   "Knees track over the toes with no inward collapse",
+   "Chest stays up and the arms stay at shoulder height",
+   "Lower back does not round at the bottom",
+   "No pain"
+  ],
+  "failOptions": [
+   {
+    "id": "depth",
+    "label": "Cannot reach full depth, or the heels lift",
+    "implication": "Something above or below the knee is limiting range. Run the joint screens before changing the squat.",
+    "drillIDs": [],
+    "nextScreens": [
+     "ankle-wall-test",
+     "modified-thomas-test",
+     "knee-to-chest-pinch",
+     "hip-internal-rotation"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "knee-cave",
+    "label": "Knees collapse inward or the arch flattens",
+    "implication": "Foot and knee stability, often driven by a stiff ankle or hip. Check the foot and the single-leg squat next.",
+    "drillIDs": [
+     "tripod-foot-drill",
+     "banded-knee-squat"
+    ],
+    "nextScreens": [
+     "tripod-foot-check",
+     "single-leg-squat-screen",
+     "ankle-wall-test"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "lumbar-round",
+    "label": "Lower back rounds at the bottom (butt wink)",
+    "implication": "Hip range or trunk stiffness runs out before depth. Check the hips and the brace.",
+    "drillIDs": [],
+    "nextScreens": [
+     "knee-to-chest-pinch",
+     "modified-thomas-test",
+     "breathing-screen"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": "GuWxLb-iYlg"
+   },
+   {
+    "id": "chest-drop",
+    "label": "Chest drops or the arms fall",
+    "implication": "Upper-back mobility or trunk stiffness. Check thoracic rotation and breathing.",
+    "drillIDs": [],
+    "nextScreens": [
+     "thoracic-rotation",
+     "breathing-screen"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "hip-shift",
+    "label": "Hips shift to one side on the way down or up",
+    "implication": "Side-to-side difference in hip or ankle range, or in outer-hip strength. Compare the joint screens left and right.",
+    "drillIDs": [
+     "banded-knee-squat"
+    ],
+    "nextScreens": [
+     "ankle-wall-test",
+     "hip-internal-rotation",
+     "single-leg-squat-screen"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": "SpscICRi2jw"
+   },
+   {
+    "id": "pain",
+    "label": "Pain during the squat",
+    "implication": "Stop the screen and rate the pain 0–10. Open the pain guide for that region to change training around it rather than push through.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": "any",
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": true,
+  "onboardingOrder": 1,
+  "battery": null,
+  "scale": null,
+  "note": "Screen with the toes nearly forward; train loaded squats with the toe-out that suits your hips (10–30°). Knees passing the toes at depth is normal.",
+  "sources": [
+   "su-bodyweight-squat",
+   "su-toe-angle",
+   "su-technique-continuum",
+   "su-knees-over-toes"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "tripod-foot-check",
+  "name": "Barefoot tripod-foot check",
+  "area": "foot",
+  "bilateral": true,
+  "device": "Bare feet",
+  "partnerNeeded": false,
+  "protocol": [
+   "Stand barefoot in your squat stance.",
+   "Feel for weight on three points: heel, base of the big toe, base of the little toe. Lift the toes once and lower them to find the arch.",
+   "Squeeze the glutes and turn the knees out while keeping the big toe down.",
+   "Squat once more, then do a single-leg squat on each side, watching the arch."
+  ],
+  "passCriteria": [
+   "Arch stays up in the double-leg squat",
+   "Arch stays up in the single-leg squat on both sides",
+   "Big toe stays on the floor when the knees turn out"
+  ],
+  "failOptions": [
+   {
+    "id": "arch-collapse",
+    "label": "Arch collapses in the squat or single-leg squat",
+    "implication": "The foot is the first link giving way. Train the tripod foot and check the ankle and footwear.",
+    "drillIDs": [
+     "tripod-foot-drill",
+     "short-foot-drill"
+    ],
+    "nextScreens": [
+     "ankle-wall-test",
+     "shoe-liner-test"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "big-toe-lifts",
+    "label": "Big toe lifts as the knees turn out",
+    "implication": "Knees are pushed too far. Cue 'big toe down' and turn the knees out only until the arch is up.",
+    "drillIDs": [
+     "tripod-foot-drill"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": true,
+  "onboardingOrder": 2,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-foot",
+   "su-bodyweight-squat"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "single-leg-squat-screen",
+  "name": "Single-leg squat, filmed from the front",
+  "area": "knee",
+  "bilateral": true,
+  "device": "Phone camera at hip height 2–3 m in front of you; a low box or step for the touchdown version",
+  "partnerNeeded": false,
+  "protocol": [
+   "Take the shoe off the standing foot. Prop the phone at hip height facing you.",
+   "Stand on one leg on a low box (touchdown) or on the floor (pistol). Push the hips back first.",
+   "Lower as deep as you can while the knee stays over the foot, then stand up.",
+   "Film the same depth on the other leg and compare the two videos side by side."
+  ],
+  "passCriteria": [
+   "Knee stays over the middle of the foot with no wobble",
+   "Hips stay level",
+   "Reaches about parallel without losing balance",
+   "Both sides look the same",
+   "No pain"
+  ],
+  "failOptions": [
+   {
+    "id": "knee-wobble",
+    "label": "Knee wobbles or caves inward",
+    "implication": "Knee stability and glute timing. Clear the ankle and hip screens first, then train it.",
+    "drillIDs": [
+     "rnt-single-leg-squat",
+     "rnt-split-squat",
+     "balance-and-reach",
+     "lateral-band-walk"
+    ],
+    "nextScreens": [
+     "ankle-wall-test",
+     "hip-internal-rotation"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "hip-drop",
+    "label": "Opposite hip drops or the trunk leans to the side",
+    "implication": "The outer hip (glute medius) switches on late.",
+    "drillIDs": [
+     "lateral-band-walk",
+     "side-plank-clamshell",
+     "hip-airplane",
+     "touchdown-ladder"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "balance",
+    "label": "Loses balance or cannot reach about parallel",
+    "implication": "Single-leg strength and range are short. Build depth with the touchdown ladder and recheck the ankle.",
+    "drillIDs": [
+     "touchdown-ladder",
+     "balance-and-reach"
+    ],
+    "nextScreens": [
+     "ankle-wall-test"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "pain",
+    "label": "Pain in the knee or hip",
+    "implication": "Stop the screen and rate the pain 0–10. Open the pain guide for that region to change training around it rather than push through.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": "knee",
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": true,
+  "onboardingOrder": 3,
+  "battery": null,
+  "scale": null,
+  "note": "Many lifters who pass the double-leg squat fail this one; it shows what bilateral lifts hide.",
+  "sources": [
+   "su-knee-cave",
+   "su-knee-stability",
+   "su-it-band",
+   "su-pistol"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "ankle-wall-test",
+  "name": "Half-kneeling 5-inch wall test",
+  "area": "ankle",
+  "bilateral": true,
+  "device": "Tape measure: big toe 12.7 cm (5 in) from the wall, or a fist plus an extended thumb",
+  "partnerNeeded": false,
+  "protocol": [
+   "Take your shoes off. Half-kneel facing a wall with the front big toe 12.7 cm (5 in) from it, or a fist plus an extended thumb.",
+   "Keep the front heel down and drive the knee forward over the middle of the foot towards the wall.",
+   "Note whether the knee touches, and what you feel at the front of the ankle or in the calf.",
+   "Switch legs, test the other side and record both."
+  ],
+  "passCriteria": [
+   "Knee touches the wall",
+   "Heel stays down",
+   "Knee tracks over the foot without caving in",
+   "No pain"
+  ],
+  "failOptions": [
+   {
+    "id": "joint",
+    "label": "Pinch or block at the front of the ankle",
+    "implication": "This pattern often fits a joint restriction. Mobilise the joint; rolling and stretching will not change it.",
+    "drillIDs": [
+     "banded-ankle-distraction"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "soft-tissue",
+    "label": "Stretch or pull in the calf or heel cord",
+    "implication": "Soft-tissue restriction. Roll, then use a short stretch.",
+    "drillIDs": [
+     "calf-roll",
+     "calf-stretch-short",
+     "goblet-ankle-stretch"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "knee-cave",
+    "label": "Knee caves inward to reach the wall",
+    "implication": "Counts as a fail: the arch is giving way. Retest with the arch held.",
+    "drillIDs": [
+     "tripod-foot-drill"
+    ],
+    "nextScreens": [
+     "tripod-foot-check"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "asymmetry",
+    "label": "One side is clearly worse than the other",
+    "implication": "When knee, foot or Achilles pain is present, the side-to-side difference matters more than the absolute score. Work the stiffer side first.",
+    "drillIDs": [
+     "banded-ankle-distraction",
+     "calf-roll"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "pain",
+    "label": "Pain at the ankle, foot or knee",
+    "implication": "Stop the screen and rate the pain 0–10. Open the pain guide for that region to change training around it rather than push through.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": "any",
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": true,
+  "onboardingOrder": 4,
+  "battery": null,
+  "scale": null,
+  "note": "Pass: keep pre-lift calf stretches under 45 s. Fail: longer holds are justified until the retest changes.",
+  "sources": [
+   "su-ankle-1",
+   "su-ankle-2",
+   "su-foot-pain",
+   "su-knee-pain-steps",
+   "stretch-warmup"
+  ],
+  "videoID": "_G6kUbc-hl4",
+  "videoNote": "Squat University ankle-screen video."
+ },
+ {
+  "id": "modified-thomas-test",
+  "name": "Modified Thomas test",
+  "area": "hip",
+  "bilateral": true,
+  "device": "Sturdy bench, bed or table edge",
+  "partnerNeeded": false,
+  "protocol": [
+   "Sit on the very edge of a bench or bed.",
+   "Pull one knee to the chest with both hands and lie back, keeping that knee hugged in.",
+   "Let the other leg hang off the edge, fully relaxed.",
+   "Look at (or film) the hanging leg: the back of the thigh, the knee bend and whether it drifts outwards.",
+   "Switch sides and compare."
+  ],
+  "passCriteria": [
+   "Hugged knee reaches the chest",
+   "Hanging thigh lies flat on the bench",
+   "Hanging knee bends freely",
+   "Hanging leg stays in line with the body, not drifting out",
+   "Both sides look the same"
+  ],
+  "failOptions": [
+   {
+    "id": "knee-short",
+    "label": "Hugged knee will not reach the chest",
+    "implication": "Tissue or the joint capsule at the back of the hip limits flexion. Run the knee-to-chest pinch check.",
+    "drillIDs": [],
+    "nextScreens": [
+     "knee-to-chest-pinch"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "thigh-lifts",
+    "label": "Hanging thigh lifts off the bench",
+    "implication": "Short hip flexors at the front of the hip (soft tissue).",
+    "drillIDs": [
+     "hip-roll",
+     "half-kneeling-hip-flexor-stretch"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "knee-straight",
+    "label": "Hanging knee will not bend",
+    "implication": "Tight front of the thigh (rectus femoris).",
+    "drillIDs": [
+     "hip-roll",
+     "half-kneeling-hip-flexor-stretch"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "falls-out",
+    "label": "Hanging leg drifts out to the side",
+    "implication": "Tight outer hip and thigh tissue.",
+    "drillIDs": [
+     "hip-roll"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "pinch",
+    "label": "Pinch at the front of the hip as you hug the knee",
+    "implication": "Joint-restriction pattern; do not stretch into it.",
+    "drillIDs": [
+     "hip-capsule-band-mobilisation"
+    ],
+    "nextScreens": [
+     "knee-to-chest-pinch",
+     "craigs-test"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "asymmetry",
+    "label": "Clear difference between sides",
+    "implication": "Side-to-side differences in this test are a warning sign. Work the stiffer side and retest every session.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": true,
+  "onboardingOrder": 5,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-hip-mobility-1",
+   "su-hip-mobility-2"
+  ],
+  "videoID": "888Fod2Fcmo",
+  "videoNote": "Squat University topic video (hip mobility for the squat); it may show the test among other content."
+ },
+ {
+  "id": "hip-internal-rotation",
+  "name": "Hip internal rotation at 60° flexion",
+  "area": "hip",
+  "bilateral": true,
+  "device": "Floor or table; a phone angle app is optional",
+  "partnerNeeded": false,
+  "protocol": [
+   "Lie on your back and bend one hip and knee to about 60°.",
+   "Keep the thigh still and let the foot swing outwards; this turns the hip inwards. Stop when the pelvis starts to move.",
+   "Swing the foot inwards for outward rotation.",
+   "Repeat on the other side and compare. Alternative: sit on a table edge, thighs supported, and swing the foot outwards without the pelvis lifting."
+  ],
+  "passCriteria": [
+   "Both sides turn inwards about the same",
+   "Pelvis stays still",
+   "No pain"
+  ],
+  "failOptions": [
+   {
+    "id": "less-ir",
+    "label": "One side turns inwards clearly less",
+    "implication": "Limited hip internal rotation. A lower-back or knee complaint on the same side often travels with it.",
+    "drillIDs": [
+     "lunge-band-mobilisation",
+     "assisted-hip-airplane",
+     "hip-capsule-band-mobilisation"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "pain",
+    "label": "Pain in the hip or groin",
+    "implication": "Stop the screen and rate the pain 0–10. Open the pain guide for that region to change training around it rather than push through.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": "hip",
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": true,
+  "onboardingOrder": 6,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-back-pain-screen",
+   "su-knee-pain-steps"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "faber-test",
+  "name": "FABER (figure-4) test",
+  "area": "hip",
+  "bilateral": true,
+  "device": "Floor; tape measure optional",
+  "partnerNeeded": false,
+  "protocol": [
+   "Lie on your back and put one ankle on the opposite knee in a figure-4.",
+   "Let the bent knee fall towards the floor with the pelvis level; the other hip must not lift.",
+   "Note the height of the knee from the floor (in cm) and where you feel it.",
+   "Switch sides and compare."
+  ],
+  "passCriteria": [
+   "Knee drops about the same on both sides",
+   "No pain in the groin, front of the hip or lower back"
+  ],
+  "failOptions": [
+   {
+    "id": "limited",
+    "label": "Painful or stiff side drops clearly less",
+    "implication": "Limited hip rotation and opening. Work the hip before loading through it.",
+    "drillIDs": [
+     "kb-weight-shift",
+     "lunge-band-mobilisation"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "groin",
+    "label": "Pain at the front of the hip or groin",
+    "implication": "Avoid deep loaded positions that recreate it, and run the pinch check.",
+    "drillIDs": [],
+    "nextScreens": [
+     "knee-to-chest-pinch",
+     "impingement-cluster"
+    ],
+    "openPainTree": "hip",
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "back",
+    "label": "Pain at the back of the pelvis or lower back",
+    "implication": "The lower back or pelvis may be involved. Use the low-back guide.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": "low-back",
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": true,
+  "onboardingOrder": 7,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-back-pain-steps",
+   "su-knee-pain-steps"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "knee-to-chest-pinch",
+  "name": "Knee-to-chest pinch check",
+  "area": "hip",
+  "bilateral": true,
+  "device": "Floor",
+  "partnerNeeded": false,
+  "protocol": [
+   "Lie on your back with both legs straight.",
+   "Pull one knee towards the same-side shoulder with both hands.",
+   "Note the point where you feel a pinch or block at the front of the hip.",
+   "Retest with the knee drawn out to the side, towards the armpit, and note whether you get deeper before the block.",
+   "Repeat on the other side."
+  ],
+  "passCriteria": [
+   "Knee reaches the chest",
+   "No pinch at the front of the hip"
+  ],
+  "failOptions": [
+   {
+    "id": "pinch",
+    "label": "Pinch or block at the front of the hip",
+    "implication": "This pattern often fits a joint restriction. Mobilise the capsule; do not stretch or squat into the pinch.",
+    "drillIDs": [
+     "hip-capsule-band-mobilisation",
+     "pigeon-bench-stretch"
+    ],
+    "nextScreens": [
+     "craigs-test",
+     "toe-angle-squat-test"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "deeper-out",
+    "label": "Goes deeper with the knee out to the side",
+    "implication": "Your hip socket prefers that line. Squat with a wider stance and more toe-out.",
+    "drillIDs": [],
+    "nextScreens": [
+     "craigs-test"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "glute-pull",
+    "label": "Pull at the back of the hip or glute, no pinch",
+    "implication": "Soft-tissue restriction. Roll and stretch the glute before squatting.",
+    "drillIDs": [
+     "hip-roll",
+     "goblet-squat-contract-relax"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": true,
+  "onboardingOrder": 8,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-hip-mobility-2",
+   "su-hip-impingement"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "craigs-test",
+  "name": "Craig's test (hip shape)",
+  "area": "hip",
+  "bilateral": true,
+  "device": "Partner; a table or firm bed",
+  "partnerNeeded": true,
+  "protocol": [
+   "Lie face down with one knee bent to 90°. A partner places their fingers on the bony point at the side of the hip.",
+   "The partner slowly turns the lower leg in and out until that bony point sticks out the most to the side.",
+   "Note the angle of the lower leg at that moment: vertical, pointing away from the other leg, or pointing towards it.",
+   "Repeat on the other side."
+  ],
+  "passCriteria": [
+   "Lower leg sits within about 15° of vertical, pointing slightly away from the other leg"
+  ],
+  "failOptions": [
+   {
+    "id": "retroverted",
+    "label": "Lower leg is vertical or points towards the other leg",
+    "implication": "This pattern often fits a retroverted hip (bony shape). Accept more than 30° of toe-out and a wider squat stance as normal for you. Mobility work will not change bony anatomy; a clinician can confirm.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": false,
+  "onboarding": true,
+  "onboardingOrder": 9,
+  "battery": null,
+  "scale": null,
+  "note": "This checks bony shape, not a fault to fix. Use the result to choose your squat stance.",
+  "sources": [
+   "su-hip-impingement"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "single-leg-bridge-test",
+  "name": "Single-leg bridge test (10 s)",
+  "area": "hip",
+  "bilateral": true,
+  "device": "Floor",
+  "partnerNeeded": false,
+  "protocol": [
+   "Lie on your back, knees bent, feet flat.",
+   "Straighten one leg and hold it in line with the other thigh.",
+   "Drive through the heel of the bent leg, lift the hips level and hold 10 s.",
+   "Note which muscle works hardest, then switch sides."
+  ],
+  "passCriteria": [
+   "Hips stay level for 10 s",
+   "Glutes do most of the work",
+   "Lower back does not arch or take over",
+   "No hamstring cramp",
+   "No pain"
+  ],
+  "failOptions": [
+   {
+    "id": "back-arch",
+    "label": "Lower back arches or does most of the work",
+    "implication": "Hip extension is coming from the back, not the glutes.",
+    "drillIDs": [
+     "glute-bridge-hold",
+     "supine-brace"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "hamstring-cramp",
+    "label": "Hamstring cramps",
+    "implication": "The glutes are under-contributing and the hamstring is doing their job.",
+    "drillIDs": [
+     "glute-bridge-hold",
+     "banded-lateral-kick"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "quads",
+    "label": "The front of the thigh does the work",
+    "implication": "The back of the hip is not engaged.",
+    "drillIDs": [
+     "glute-bridge-hold"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "back-pain",
+    "label": "Back pain during the single-leg bridge",
+    "implication": "Retest as a double-leg bridge with the heels driven down and the glutes squeezed first. If the pain fades, the glutes are switching on too late.",
+    "drillIDs": [
+     "glute-bridge-hold"
+    ],
+    "nextScreens": [],
+    "openPainTree": "low-back",
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": true,
+  "onboardingOrder": 10,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-single-leg-bridge",
+   "su-gluteal-amnesia"
+  ],
+  "videoID": "tl6xvm4-Qk0",
+  "videoNote": "Squat University glute-bridge episode."
+ },
+ {
+  "id": "supine-lat-screen",
+  "name": "Supine lat screen",
+  "area": "shoulder",
+  "bilateral": false,
+  "device": "Floor",
+  "partnerNeeded": false,
+  "protocol": [
+   "Lie on your back, pull the knees to the chest and flatten the lower back to the floor.",
+   "Raise both arms overhead, palms up, and let them rest towards the floor.",
+   "If the arms do not reach, straighten the legs along the floor and retest."
+  ],
+  "passCriteria": [
+   "Arms rest flat on the floor overhead with the lower back still flat"
+  ],
+  "failOptions": [
+   {
+    "id": "lat",
+    "label": "Arms reach only once the legs are straight",
+    "implication": "Lat restriction.",
+    "drillIDs": [
+     "lat-pec-soft-tissue",
+     "box-lat-stretch",
+     "eccentric-chin-up"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "other",
+    "label": "Arms still do not reach with the legs straight",
+    "implication": "Lats plus another restriction (upper back or shoulder joint). Run the thoracic and overhead-reach screens.",
+    "drillIDs": [
+     "thoracic-peanut-mobilisation",
+     "lat-pec-soft-tissue"
+    ],
+    "nextScreens": [
+     "thoracic-rotation",
+     "seated-overhead-reach",
+     "lat-teres-partner-test"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": true,
+  "onboardingOrder": 11,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-overhead-mobility",
+   "su-lat-pec"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "wall-angel",
+  "name": "Wall angel",
+  "area": "shoulder",
+  "bilateral": false,
+  "device": "Wall; heels 10–13 cm (4–5 in) from it",
+  "partnerNeeded": false,
+  "protocol": [
+   "Stand with the heels 10–13 cm (4–5 in) from a wall; head, upper back and buttocks touch the wall.",
+   "Flatten the lower back towards the wall with the ribs down.",
+   "Raise the arms into an 'L' (elbows at shoulder height, bent 90°) and press the backs of the forearms and hands to the wall.",
+   "Slide the arms up and back down without the head or lower back leaving the wall."
+  ],
+  "passCriteria": [
+   "Forearms and hands touch the wall",
+   "Head and lower back stay on the wall",
+   "No pain"
+  ],
+  "failOptions": [
+   {
+    "id": "cannot-reach",
+    "label": "Hands or forearms do not reach the wall",
+    "implication": "Limited shoulder external rotation, chest (pec) length or upper-back extension. Note whether the chest or the mid-back stops you.",
+    "drillIDs": [
+     "corner-pec-stretch",
+     "lat-pec-soft-tissue",
+     "thoracic-peanut-mobilisation",
+     "floor-to-wall-angel"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "compensates",
+    "label": "Lower back arches or the head leaves the wall to get there",
+    "implication": "The range is borrowed from the spine; same restriction.",
+    "drillIDs": [
+     "thoracic-peanut-mobilisation",
+     "prayer-stretch"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "pain",
+    "label": "Pain in the shoulder",
+    "implication": "Stop. A clinician can assess the shoulder before you force this position.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": "shoulder",
+    "suggestsClass": null,
+    "refer": true,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": true,
+  "onboardingOrder": 12,
+  "battery": null,
+  "scale": null,
+  "note": "Also the screen for elbow pain in the back squat: a failed wall angel forces a bent-back wrist under the bar.",
+  "sources": [
+   "su-overhead-mobility",
+   "su-elbow"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "seated-overhead-reach",
+  "name": "Seated overhead reach",
+  "area": "shoulder",
+  "bilateral": false,
+  "device": "Wall; a stick or PVC pipe",
+  "partnerNeeded": false,
+  "protocol": [
+   "Sit on the floor with your back and head against a wall, knees bent, ribs down.",
+   "Raise straight arms overhead towards the wall, palms down.",
+   "Repeat palms up, then holding a stick with a reverse (palms towards you) grip."
+  ],
+  "passCriteria": [
+   "Arms reach the wall overhead with the elbows straight",
+   "Head and lower back stay on the wall",
+   "Arms stay shoulder-width apart (no flare into a 'Y')",
+   "Thumbs do not turn in",
+   "No pain"
+  ],
+  "failOptions": [
+   {
+    "id": "elbows-bend",
+    "label": "Elbows bend to get there",
+    "implication": "Overhead mobility restriction (lats, chest or upper back).",
+    "drillIDs": [
+     "lat-pec-soft-tissue",
+     "box-lat-stretch",
+     "thoracic-peanut-mobilisation",
+     "prayer-stretch"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "flare",
+    "label": "Arms flare into a 'Y' or the thumbs turn in",
+    "implication": "Shoulder rotation or lat restriction.",
+    "drillIDs": [
+     "lat-pec-soft-tissue",
+     "box-lat-stretch",
+     "reach-roll-lift"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "spine",
+    "label": "Head or lower back leaves the wall",
+    "implication": "The range is borrowed from the spine.",
+    "drillIDs": [
+     "thoracic-peanut-mobilisation"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "pain",
+    "label": "Pain in the shoulder",
+    "implication": "Stop the screen and rate the pain 0–10. Open the pain guide for that region to change training around it rather than push through.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": "shoulder",
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": true,
+  "onboardingOrder": 13,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-shoulder-screen",
+   "su-overhead-mobility"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "thoracic-rotation",
+  "name": "Seated thoracic rotation",
+  "area": "thoracic",
+  "bilateral": true,
+  "device": "Tape an 'X' on the floor with the lines at 90°; a stick across the chest",
+  "partnerNeeded": false,
+  "protocol": [
+   "Tape an 'X' on the floor. Sit cross-legged (or on your heels) on the centre, facing between two lines so each line runs 45° off your forward direction.",
+   "Hold a stick across the front of the shoulders.",
+   "Rotate as far as you can to one side without the hips moving. A 45° turn lines the stick up with the tape.",
+   "Repeat to the other side and compare."
+  ],
+  "passCriteria": [
+   "Stick reaches the tape line (about 45°) on both sides",
+   "Similar range both ways",
+   "Hips stay still"
+  ],
+  "failOptions": [
+   {
+    "id": "limited",
+    "label": "Less than about 45°, or a clear difference between sides",
+    "implication": "Thoracic stiffness; the lower back or shoulders will make up the difference.",
+    "drillIDs": [
+     "thoracic-peanut-mobilisation",
+     "quadruped-rotation",
+     "lock-in-rotation",
+     "prayer-stretch"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "pain",
+    "label": "Pain in the back while turning",
+    "implication": "Stop the screen and rate the pain 0–10. Open the pain guide for that region to change training around it rather than push through.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": "low-back",
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": true,
+  "onboardingOrder": 14,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-thoracic",
+   "su-shoulder-screen",
+   "su-back-pain-screen"
+  ],
+  "videoID": "5wv670fHuG4",
+  "videoNote": "Squat University topic video (thoracic mobility routine); it may show the test among other content."
+ },
+ {
+  "id": "breathing-screen",
+  "name": "Breathing screen",
+  "area": "trunk",
+  "bilateral": false,
+  "device": "None; lie on your back or stand",
+  "partnerNeeded": false,
+  "protocol": [
+   "Lie on your back with the knees bent (or stand). Put one hand on the stomach and one on the lower ribs.",
+   "Take a big breath in through the nose.",
+   "Press both thumbs into your sides just above the hips and breathe again; the sides should push the thumbs out.",
+   "Watch which hand moves first and whether the chest or shoulders rise."
+  ],
+  "passCriteria": [
+   "Stomach rises first",
+   "Lower ribs widen sideways",
+   "Sides push the thumbs outwards",
+   "Chest and shoulders stay down"
+  ],
+  "failOptions": [
+   {
+    "id": "chest",
+    "label": "Chest rises first or the shoulders shrug",
+    "implication": "Chest breathing; you cannot build full trunk pressure this way. Learn breathe-then-brace before heavy sets.",
+    "drillIDs": [
+     "diaphragmatic-breathing-drill",
+     "supine-brace"
+    ],
+    "nextScreens": [
+     "core-movement-check"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "forward-only",
+    "label": "Only the stomach pushes forward; the sides do not widen",
+    "implication": "The breath goes forward only. Aim for 360° expansion: front, sides and back.",
+    "drillIDs": [
+     "diaphragmatic-breathing-drill",
+     "supine-brace"
+    ],
+    "nextScreens": [
+     "core-movement-check"
+    ],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": true,
+  "onboardingOrder": 15,
+  "battery": null,
+  "scale": null,
+  "note": "Heavy sets: big breath into the stomach, ribs down, brace 360°, hold through the rep with a short 'tss' bleed. People with a heart-disease history should avoid long breath holds.",
+  "sources": [
+   "su-breathing",
+   "su-video-breathe-brace"
+  ],
+  "videoID": "TRmayQcweUc",
+  "videoNote": "Squat University breathe-and-brace video."
+ },
+ {
+  "id": "touchdown-mirror-check",
+  "name": "Touchdown mirror check",
+  "area": "knee",
+  "bilateral": true,
+  "device": "Mirror; a 5–10 cm (2–4 in) box or step",
+  "partnerNeeded": false,
+  "protocol": [
+   "Stand facing a mirror on one leg on a low box.",
+   "Push the hips back and lower until the free heel taps the floor.",
+   "Watch the hips and the knee in the mirror on every rep, then switch legs."
+  ],
+  "passCriteria": [
+   "Hips stay level",
+   "Knee stays over the third and fourth toes",
+   "No pain"
+  ],
+  "failOptions": [
+   {
+    "id": "hip-drop",
+    "label": "Hip drops or the knee drifts towards the big toe",
+    "implication": "Outer-hip (glute medius) timing deficit.",
+    "drillIDs": [
+     "lateral-band-walk",
+     "side-lying-leg-lift",
+     "clamshell",
+     "touchdown-ladder",
+     "single-leg-rdl"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-it-band"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "glute-med-hold-test",
+  "name": "Side-lying glute-med hold",
+  "area": "hip",
+  "bilateral": true,
+  "device": "Partner; floor",
+  "partnerNeeded": true,
+  "protocol": [
+   "Lie on your side with the bottom knee bent.",
+   "A partner lifts your top leg out to the side, slightly behind the body.",
+   "Hold it there while the partner pushes it down; do not let the hip roll back or the foot turn up."
+  ],
+  "passCriteria": [
+   "Holds against the push without the hip rolling back or the foot turning up"
+  ],
+  "failOptions": [
+   {
+    "id": "weak",
+    "label": "The hip rolls back, the foot turns up, or the leg drops easily",
+    "implication": "Weak or late outer-hip (glute medius) muscle.",
+    "drillIDs": [
+     "side-lying-leg-lift",
+     "lateral-band-walk",
+     "clamshell"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-it-band"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "tibial-rotation-test",
+  "name": "Tibial rotation check",
+  "area": "knee",
+  "bilateral": true,
+  "device": "Chair; phone angle app optional",
+  "partnerNeeded": false,
+  "protocol": [
+   "Sit with the feet straight ahead and flat.",
+   "Hold the thigh still and turn the toes inwards, keeping the big toe down and without rolling the foot.",
+   "Note the range (normal is about 12–20°) and compare sides.",
+   "Then put the front foot on a knee-height box, press the arch down, squeeze the glute and drive the knee out; compare the shin angle side to side."
+  ],
+  "passCriteria": [
+   "About 12–20° of inward turn on both sides",
+   "Similar shin angle in the box glide on both sides"
+  ],
+  "failOptions": [
+   {
+    "id": "rotation",
+    "label": "Clear side-to-side difference in the inward turn",
+    "implication": "Limited tibial rotation on one side.",
+    "drillIDs": [
+     "banded-tibial-rotation"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "glide",
+    "label": "Shin travels less on one side in the box glide",
+    "implication": "Limited lateral tibial glide.",
+    "drillIDs": [
+     "tibial-glide-mobilisation"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-tibial-rotation",
+   "su-knee-pain-steps"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "kneecap-glide-check",
+  "name": "Kneecap glide check",
+  "area": "knee",
+  "bilateral": true,
+  "device": "Floor or bench",
+  "partnerNeeded": false,
+  "protocol": [
+   "Sit with the leg straight and the thigh fully relaxed.",
+   "Push the kneecap about 1 cm inwards, then about 1 cm outwards with the fingers.",
+   "Compare with the other knee."
+  ],
+  "passCriteria": [
+   "Kneecap glides about 1 cm each way without pain"
+  ],
+  "failOptions": [
+   {
+    "id": "irritable",
+    "label": "The glide is painful or stuck",
+    "implication": "The tissue around the kneecap is irritable. Keep the knee work closed-chain and pain-free, and release the outer quad (not the IT band).",
+    "drillIDs": [
+     "lateral-quad-ball-release"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-patellar-compression"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "tuck-jump-test",
+  "name": "Tuck-jump provocation test",
+  "area": "knee",
+  "bilateral": false,
+  "device": "Open floor",
+  "partnerNeeded": false,
+  "protocol": [
+   "Do 1 bodyweight squat and rate the knee pain 0–10.",
+   "If that squat is above 5/10, stop here and skip the jumps.",
+   "Do 10 tuck jumps in a row.",
+   "Rate the pain again and note exactly where it sits."
+  ],
+  "passCriteria": [
+   "Pain does not rise after the jumps"
+  ],
+  "failOptions": [
+   {
+    "id": "tendon",
+    "label": "Pain rises and stays in one spot just below (or just above) the kneecap",
+    "implication": "This pattern often fits a patellar (or quad) tendon problem; a clinician can confirm. Use the tendon plan.",
+    "drillIDs": [
+     "spanish-squat-isometric",
+     "wall-sit-isometric"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "knee/patellar-tendon",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "diffuse",
+    "label": "Pain rises around or under the kneecap rather than at one spot",
+    "implication": "Closer to the kneecap compression pattern.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "knee/patellofemoral-compression",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": false,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": "0–10",
+  "note": null,
+  "sources": [
+   "su-patellar-tendon",
+   "su-knee-pain-types"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "decline-squat-test",
+  "name": "Single-leg decline squat score",
+  "area": "knee",
+  "bilateral": true,
+  "device": "A 25° decline board or wedge (heel high, toes low)",
+  "partnerNeeded": false,
+  "protocol": [
+   "Stand on the painful leg on a 25° decline board, heel high and toes low.",
+   "Squat on that leg to the same depth every time (note it).",
+   "Rate the pain 0–10 and record the score with the date and time.",
+   "Repeat the test 24 h after every loading session and compare."
+  ],
+  "passCriteria": [
+   "Score 24 h after loading is the same as or lower than the score before it"
+  ],
+  "failOptions": [
+   {
+    "id": "worse",
+    "label": "Score is higher 24 h after loading",
+    "implication": "The last session was too much. Reduce the last loading variable you changed (load, volume or frequency) and test again in 24 h.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": false,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": "0–10",
+  "note": "This is a monitoring test, not a pass/fail screen: same or better holds or increases load, worse reduces it.",
+  "sources": [
+   "su-patellar-tendon"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "single-leg-stance-30s",
+  "name": "Single-leg stance, 30 s",
+  "area": "hip",
+  "bilateral": true,
+  "device": "Stopwatch",
+  "partnerNeeded": false,
+  "protocol": [
+   "Stand on the painful leg with the other foot just off the floor and the hands free.",
+   "Hold 30 s without leaning the trunk or letting the hip drop.",
+   "Rate any pain on the outside of the hip 0–10, then test the other side."
+  ],
+  "passCriteria": [
+   "30 s without outer-hip pain"
+  ],
+  "failOptions": [
+   {
+    "id": "lateral-pain",
+    "label": "Outer-hip pain appears within 30 s",
+    "implication": "This pattern often fits a gluteal tendon problem; a clinician can confirm. Use the outer-hip plan.",
+    "drillIDs": [
+     "lateral-hip-isometrics"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "hip/lateral-hip",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": "0–10",
+  "note": null,
+  "sources": [
+   "su-lateral-hip"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "resisted-external-rotation",
+  "name": "Resisted external rotation test",
+  "area": "hip",
+  "bilateral": true,
+  "device": "Partner; floor or table",
+  "partnerNeeded": true,
+  "protocol": [
+   "Lie on your back with the painful hip and knee bent to 90°.",
+   "A partner turns the hip outwards (the foot moves towards the other leg).",
+   "Push back lightly against the partner's hand as if turning the leg back to the middle.",
+   "Note any pain on the outside of the hip."
+  ],
+  "passCriteria": [
+   "No outer-hip pain"
+  ],
+  "failOptions": [
+   {
+    "id": "lateral-pain",
+    "label": "Pain on the outside of the hip",
+    "implication": "This pattern often fits a gluteal tendon problem; a clinician can confirm. Use the outer-hip plan.",
+    "drillIDs": [
+     "lateral-hip-isometrics"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "hip/lateral-hip",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-lateral-hip"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "impingement-cluster",
+  "name": "Hip impingement cluster",
+  "area": "hip",
+  "bilateral": true,
+  "device": "Partner; floor or table",
+  "partnerNeeded": true,
+  "protocol": [
+   "Show where it hurts: if you cup the side of the hip with the hand in a 'C' shape, count it as positive.",
+   "Log roll: lie on your back, legs straight; a partner rolls the relaxed leg in and out. Positive if it brings on the front-of-hip pain.",
+   "FADIR: bring the knee towards the chest, across the body, then turn the hip inwards. Stop at the first pain; positive if it matches your pain.",
+   "Count the positives."
+  ],
+  "passCriteria": [
+   "None of the three reproduces your pain"
+  ],
+  "failOptions": [
+   {
+    "id": "one",
+    "label": "One positive",
+    "implication": "Low likelihood of an impingement pattern. Follow the no-pinch squat rules anyway.",
+    "drillIDs": [
+     "hip-capsule-band-mobilisation"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "hip/anterior-pinch",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "all-three",
+    "label": "All three positive",
+    "implication": "This pattern often fits hip impingement; a clinician can confirm. Accept your anatomy, train around the pinch and get it assessed.",
+    "drillIDs": [
+     "hip-capsule-band-mobilisation",
+     "pigeon-bench-stretch"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "hip/anterior-pinch",
+    "refer": true,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": false,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-hip-impingement"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "toe-angle-squat-test",
+  "name": "Toes-forward versus toes-out squat",
+  "area": "hip",
+  "bilateral": false,
+  "device": "Open floor",
+  "partnerNeeded": false,
+  "protocol": [
+   "Do a bodyweight squat with the toes pointing forward; note depth and any front-of-hip pain.",
+   "Do another with the toes turned out about 30° and the stance slightly wider.",
+   "Compare the two."
+  ],
+  "passCriteria": [
+   "Same depth and no pain in both stances"
+  ],
+  "failOptions": [
+   {
+    "id": "toes-forward-only",
+    "label": "Front-of-hip pain limits depth only with the toes forward",
+    "implication": "Pattern fits a retroverted hip. Squat with the wider, turned-out stance; it is normal for you.",
+    "drillIDs": [],
+    "nextScreens": [
+     "craigs-test"
+    ],
+    "openPainTree": null,
+    "suggestsClass": "hip/anterior-pinch",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": false,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-hip-impingement",
+   "su-toe-angle"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "lumbar-clearing-check",
+  "name": "Spine clearing check",
+  "area": "low-back",
+  "bilateral": false,
+  "device": "Open floor",
+  "partnerNeeded": false,
+  "protocol": [
+   "Stand and do a toe touch.",
+   "Do a back bend, then a side bend each way, then turn each way.",
+   "Note whether any movement brings on your buttock or leg pain."
+  ],
+  "passCriteria": [
+   "None of the movements reproduces the buttock or leg pain"
+  ],
+  "failOptions": [
+   {
+    "id": "reproduces",
+    "label": "One of the movements reproduces it",
+    "implication": "The pain may come from the lower back. Use the low-back guide before treating the hip.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": "low-back",
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": false,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-piriformis"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "piriformis-length-test",
+  "name": "Piriformis length test",
+  "area": "hip",
+  "bilateral": true,
+  "device": "Floor",
+  "partnerNeeded": false,
+  "protocol": [
+   "Run the spine clearing check first; this test applies only if the spine does not reproduce the pain.",
+   "Lie on your back and bend the hip to about 60°.",
+   "Keep the thigh still and let the foot swing outwards (the hip turns inwards). Compare sides.",
+   "Note whether long sitting makes the buttock pain worse or eases it."
+  ],
+  "passCriteria": [
+   "Both sides turn the same and the buttock pain does not appear"
+  ],
+  "failOptions": [
+   {
+    "id": "short",
+    "label": "Painful side turns inwards less; pain is worse with long sitting",
+    "implication": "Short piriformis pattern: stretching and a ball release are appropriate.",
+    "drillIDs": [
+     "piriformis-stretch",
+     "glute-ball-release",
+     "clamshell",
+     "glute-bridge-hold"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "hip/piriformis-short",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "long",
+    "label": "Painful side turns inwards more than the other; pain eases with sitting",
+    "implication": "Long piriformis pattern: do not stretch it. Strengthen it.",
+    "drillIDs": [
+     "clamshell",
+     "glute-bridge-hold",
+     "hip-thrust-squeeze",
+     "touchdown-ladder"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "hip/piriformis-long",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-piriformis"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "hamstring-strain-check",
+  "name": "Hamstring strain check",
+  "area": "hamstring",
+  "bilateral": true,
+  "device": "Partner; floor or table",
+  "partnerNeeded": true,
+  "protocol": [
+   "Lie face down with the knee bent to 90°. A partner resists as you try to bend the knee further.",
+   "Note pain and strength compared with the other leg.",
+   "Lie on your back. The partner raises your straight leg until you feel a stretch; compare the height with the other leg."
+  ],
+  "passCriteria": [
+   "No pain and equal strength in the resisted bend",
+   "Same straight-leg raise height on both sides"
+  ],
+  "failOptions": [
+   {
+    "id": "strain",
+    "label": "Pain or clear weakness with the resisted bend, or less range on the injured side",
+    "implication": "This pattern often fits a hamstring strain; a clinician can grade it.",
+    "drillIDs": [
+     "glute-bridge-hold",
+     "single-leg-balance-hinge"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "hamstring/hamstring-strain",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "severe",
+    "label": "Severe pain, a large bruise or a pop when it happened",
+    "implication": "Get it assessed before loading it.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": true,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-hamstring-strain"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "heel-raise-test",
+  "name": "Heel-raise capacity test",
+  "area": "achilles",
+  "bilateral": true,
+  "device": "Wall or rail for balance",
+  "partnerNeeded": false,
+  "protocol": [
+   "Do 20 double-leg heel raises at full height.",
+   "Then do up to 20 single-leg heel raises on each side.",
+   "Note the number reached, the height compared side to side, and pain 0–10."
+  ],
+  "passCriteria": [
+   "20 single-leg raises on each side",
+   "Similar height on both sides",
+   "Pain no higher than 3/10"
+  ],
+  "failOptions": [
+   {
+    "id": "low-capacity",
+    "label": "Fewer reps, lower height or pain above 3/10 on one side",
+    "implication": "Tendon capacity is down on that side. Start with isometrics.",
+    "drillIDs": [
+     "achilles-isometric"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "achilles/mid-portion",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": "0–10",
+  "note": null,
+  "sources": [
+   "su-achilles"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "single-leg-hop-test",
+  "name": "Single-leg hop check",
+  "area": "achilles",
+  "bilateral": true,
+  "device": "Open floor",
+  "partnerNeeded": false,
+  "protocol": [
+   "Hop on the spot on the painful leg.",
+   "Hop the same number of times on the other leg.",
+   "Compare height, rhythm and pain 0–10."
+  ],
+  "passCriteria": [
+   "Hops on each leg look alike",
+   "Pain does not rise during or the next morning"
+  ],
+  "failOptions": [
+   {
+    "id": "not-ready",
+    "label": "Hops are lower, uneven or painful on one side",
+    "implication": "Not ready for plyometrics. Stay on landings and heavy-slow work.",
+    "drillIDs": [
+     "box-landing",
+     "calf-heavy-slow"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": "0–10",
+  "note": null,
+  "sources": [
+   "su-achilles"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "shoe-liner-test",
+  "name": "Shoe-liner test",
+  "area": "foot",
+  "bilateral": true,
+  "device": "The insole from your training shoe",
+  "partnerNeeded": false,
+  "protocol": [
+   "Take the insole out of your training shoe and stand on it barefoot.",
+   "Check whether any toes hang over the edge.",
+   "Let the arch drop with the toes squeezed together, then again with the big toe free. With the big toe free, the arch should reach a firm stop and the knee should stay over the foot."
+  ],
+  "passCriteria": [
+   "All toes fit on the liner",
+   "Arch reaches a firm stop with the big toe free"
+  ],
+  "failOptions": [
+   {
+    "id": "narrow",
+    "label": "Toes hang over the liner or the arch only stops with the toes squeezed",
+    "implication": "The toe box is too narrow. A knee that keeps caving despite hip work can come from the shoe.",
+    "drillIDs": [
+     "tripod-foot-drill"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "foot/arch-and-footwear",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": false,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-foot-pain",
+   "su-shoes"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "back-trigger-diary",
+  "name": "Back-pain trigger diary",
+  "area": "low-back",
+  "bilateral": false,
+  "device": "Notes app",
+  "partnerNeeded": false,
+  "protocol": [
+   "Each day until the pattern is clear, note what was happening when the back hurt.",
+   "Mark rounded positions (sitting slumped, bending to pick something up) and arched positions (standing a long time, reaching overhead).",
+   "Note the load or lift at which it starts, and whether twisting is involved.",
+   "Note whether sitting or walking makes it better or worse."
+  ],
+  "passCriteria": [
+   "One trigger pattern clearly matches most entries"
+  ],
+  "failOptions": [
+   {
+    "id": "rounded",
+    "label": "Rounded positions and sitting bring it on; walking eases it",
+    "implication": "Fits the flexion class.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "low-back/flexion-intolerant",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "arched",
+    "label": "Arched positions and long standing bring it on",
+    "implication": "Fits the extension class.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "low-back/extension-intolerant",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "twist",
+    "label": "Twisting combined with arching brings it on",
+    "implication": "Fits the rotation class.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "low-back/rotation-extension",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "any-load",
+    "label": "Almost any load brings it on, whatever the position",
+    "implication": "Fits the load class; run the braced front-raise test.",
+    "drillIDs": [],
+    "nextScreens": [
+     "braced-front-raise-test"
+    ],
+    "openPainTree": null,
+    "suggestsClass": "low-back/load-intolerant",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "no-pattern",
+    "label": "No pattern fits",
+    "implication": "Pain that fits no class needs a clinician.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": true,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": false,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": "low-back",
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-back-pain-screen",
+   "su-back-pain-steps"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "standing-posture-check",
+  "name": "Standing posture check",
+  "area": "low-back",
+  "bilateral": false,
+  "device": "Phone camera, side view",
+  "partnerNeeded": false,
+  "protocol": [
+   "Take a side photo standing relaxed and rate the back pain 0–10.",
+   "Stand tall, add a light brace and squeeze the glutes; rate the pain again."
+  ],
+  "passCriteria": [
+   "Pain does not change between the two postures"
+  ],
+  "failOptions": [
+   {
+    "id": "posture",
+    "label": "Pain eases with the tall, braced posture",
+    "implication": "Posture is part of the trigger. Use the stand-tall cue through the day.",
+    "drillIDs": [
+     "supine-brace"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": "low-back",
+  "scale": "0–10",
+  "note": null,
+  "sources": [
+   "su-back-pain-screen"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "squat-hold-back-test",
+  "name": "Bottom-of-squat hold",
+  "area": "low-back",
+  "bilateral": false,
+  "device": "Open floor",
+  "partnerNeeded": false,
+  "protocol": [
+   "Squat to the bottom of a bodyweight squat and hold it.",
+   "Note any back pain and whether the pelvis tucks under (lower back rounds)."
+  ],
+  "passCriteria": [
+   "No pain at the bottom"
+  ],
+  "failOptions": [
+   {
+    "id": "flexion",
+    "label": "Pain with the pelvis tucking under",
+    "implication": "Fits the flexion class. Follow up with the 5-inch wall test.",
+    "drillIDs": [],
+    "nextScreens": [
+     "ankle-wall-test"
+    ],
+    "openPainTree": null,
+    "suggestsClass": "low-back/flexion-intolerant",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": "low-back",
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-back-pain-screen"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "hinge-pain-test",
+  "name": "Empty-bar hinge test",
+  "area": "low-back",
+  "bilateral": false,
+  "device": "Empty barbell or a stick",
+  "partnerNeeded": false,
+  "protocol": [
+   "Hold an empty bar and hinge as in an RDL down to mid-shin.",
+   "Note whether pain comes on the way down or on the way up.",
+   "Repeat with a full brace before each rep."
+  ],
+  "passCriteria": [
+   "No pain in either direction"
+  ],
+  "failOptions": [
+   {
+    "id": "down",
+    "label": "Pain on the way down",
+    "implication": "Fits the flexion class.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "low-back/flexion-intolerant",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "up",
+    "label": "Pain on the way up, with the lower back arching before the hips finish",
+    "implication": "Fits the extension class.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "low-back/extension-intolerant",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "brace-fixes",
+    "label": "The brace removes the pain",
+    "implication": "Keep the brace as the fix on every hinge.",
+    "drillIDs": [
+     "supine-brace"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": "low-back",
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-back-pain-screen"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "seated-compression-test",
+  "name": "Seated compression test",
+  "area": "low-back",
+  "bilateral": false,
+  "device": "Stool or firm chair",
+  "partnerNeeded": false,
+  "protocol": [
+   "Sit on a stool and grip the sides of the seat.",
+   "Pull up on the seat to press your trunk down into it, first with a neutral spine, then rounded, then arched.",
+   "Note which position hurts."
+  ],
+  "passCriteria": [
+   "No pain in a neutral spine"
+  ],
+  "failOptions": [
+   {
+    "id": "neutral",
+    "label": "Pain even with a neutral spine",
+    "implication": "Fits the compression class: stop heavy lifting until it settles.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "low-back/compression-intolerant",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "rounded",
+    "label": "Pain only when rounded",
+    "implication": "Fits the flexion class.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "low-back/flexion-intolerant",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "arched",
+    "label": "Pain only when arched",
+    "implication": "Fits the extension class.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "low-back/extension-intolerant",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": "low-back",
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-back-pain-screen"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "prone-lying-test",
+  "name": "Face-down lying test",
+  "area": "low-back",
+  "bilateral": false,
+  "device": "Floor; a pillow",
+  "partnerNeeded": false,
+  "protocol": [
+   "Lie face down for 3 min and note the pain.",
+   "Lift one straight leg about 10° off the floor; note the pain.",
+   "Repeat the leg lift with a pillow under the stomach and a brace."
+  ],
+  "passCriteria": [
+   "No pain lying face down or lifting the leg"
+  ],
+  "failOptions": [
+   {
+    "id": "painful",
+    "label": "Lying face down hurts",
+    "implication": "Fits the extension class.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "low-back/extension-intolerant",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "eases",
+    "label": "3 min face down eases the pain",
+    "implication": "Fits the flexion class; repeat the 3-min face-down lie a few times a day.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "low-back/flexion-intolerant",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "leg-lift",
+    "label": "The leg lift hurts but not with the pillow and brace",
+    "implication": "Extend from the hip, not the lower back; keep the brace on hip-extension work.",
+    "drillIDs": [
+     "supine-brace"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": "low-back",
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-back-pain-screen"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "braced-front-raise-test",
+  "name": "Braced front-raise test",
+  "area": "low-back",
+  "bilateral": false,
+  "device": "A 2–7 kg (5–15 lb) dumbbell",
+  "partnerNeeded": false,
+  "protocol": [
+   "Stand and raise a 2–7 kg dumbbell to the front with the trunk relaxed; note the pain.",
+   "Repeat with a full 360° brace."
+  ],
+  "passCriteria": [
+   "No pain either way"
+  ],
+  "failOptions": [
+   {
+    "id": "brace-fixes",
+    "label": "The brace removes the pain",
+    "implication": "Fits the instability class.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "low-back/instability",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "persists",
+    "label": "Pain persists with the brace",
+    "implication": "Fits the load class: stop lifting until it settles.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "low-back/load-intolerant",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": "low-back",
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-back-pain-screen"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "heel-drop-test",
+  "name": "Heel-drop test",
+  "area": "low-back",
+  "bilateral": false,
+  "device": "Open floor",
+  "partnerNeeded": false,
+  "protocol": [
+   "Rise onto the toes and drop onto the heels with both legs; note the pain.",
+   "Repeat on one leg.",
+   "Repeat with a full brace."
+  ],
+  "passCriteria": [
+   "No pain"
+  ],
+  "failOptions": [
+   {
+    "id": "brace-fixes",
+    "label": "Pain with the drop that the brace relieves",
+    "implication": "Fits the instability class under fast loads.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "low-back/instability",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "brace-worse",
+    "label": "The brace makes the pain worse",
+    "implication": "This pattern needs a clinician. Stop barbell training until it has been assessed.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": true,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": "low-back",
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-back-pain-screen"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "sciatica-slump-screen",
+  "name": "Seated nerve screen",
+  "area": "low-back",
+  "bilateral": true,
+  "device": "Bed edge or chair",
+  "partnerNeeded": false,
+  "protocol": [
+   "Sit on the edge of a bed.",
+   "Straighten one knee and pull the toes up.",
+   "Bend the neck down, chin towards the chest.",
+   "Note whether this brings on the leg symptoms; repeat on the other leg."
+  ],
+  "passCriteria": [
+   "No leg symptoms"
+  ],
+  "failOptions": [
+   {
+    "id": "one-leg",
+    "label": "It reproduces the symptoms in one leg",
+    "implication": "The sciatic nerve is sensitive. Add nerve glides and follow the class that matches your back trigger.",
+    "drillIDs": [
+     "sciatic-nerve-glide"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "low-back/nerve-sensitive",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "both-legs",
+    "label": "Symptoms in both legs",
+    "implication": "Both-leg nerve symptoms need urgent assessment.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": true,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": "low-back",
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-back-pain-screen",
+   "su-back-pain-steps",
+   "back-warning-signs"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "laxity-check",
+  "name": "Shoulder laxity check (sulcus and Beighton)",
+  "area": "shoulder",
+  "bilateral": true,
+  "device": "Partner",
+  "partnerNeeded": true,
+  "protocol": [
+   "Sulcus: let the arm hang relaxed; a partner pulls it down at the elbow. Look for a gap under the point of the shoulder.",
+   "Beighton: score 1 point per side for a little finger that bends back past 90°, a thumb that reaches the forearm, an elbow that bends back past 10° and a knee that bends back past 10°; 1 more point for palms flat on the floor with straight knees (9 in total)."
+  ],
+  "passCriteria": [
+   "Sulcus gap no wider than a finger (about 8–10 mm)",
+   "Beighton score below 2"
+  ],
+  "failOptions": [
+   {
+    "id": "lax",
+    "label": "Gap wider than a finger, or Beighton score of 2 or more",
+    "implication": "Loose-jointed pattern. Build stability and do not stretch the shoulder.",
+    "drillIDs": [
+     "er-press",
+     "bottoms-up-kb-press",
+     "side-lying-external-rotation"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "shoulder/laxity",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": false,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": "A Beighton score of 2 or more is linked to about 2.5 times the odds of a shoulder instability injury.",
+  "sources": [
+   "su-shoulder-screen",
+   "su-shoulder-pain-why"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "ty-test",
+  "name": "T and Y shoulder-blade test",
+  "area": "shoulder",
+  "bilateral": true,
+  "device": "Partner; floor",
+  "partnerNeeded": true,
+  "protocol": [
+   "Kneel on all fours and lift one arm straight out to the side (T).",
+   "A partner pushes the arm down for 3 s while you hold.",
+   "Repeat with the arm raised forward and out at 45° (Y)."
+  ],
+  "passCriteria": [
+   "Holds both positions against the push"
+  ],
+  "failOptions": [
+   {
+    "id": "drops",
+    "label": "The arm drops easily in T or Y",
+    "implication": "Poor shoulder-blade stability.",
+    "drillIDs": [
+     "prone-t-raise",
+     "banded-w",
+     "er-press"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "shoulder/weakness",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-shoulder-screen",
+   "su-scapular-stability"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "cuff-strength-check",
+  "name": "Rotator-cuff and serratus check",
+  "area": "shoulder",
+  "bilateral": true,
+  "device": "Partner",
+  "partnerNeeded": true,
+  "protocol": [
+   "Outward and inward rotation: elbow bent 90° at your side, a partner resists each direction; repeat with the arm raised to 90°.",
+   "Full can: arms raised 30° forward of the sides with the thumbs up; the partner pushes down.",
+   "Serratus: raise the arms or do a slow wall push-up while the partner watches the shoulder blades for winging or shrugging."
+  ],
+  "passCriteria": [
+   "Strong and pain-free in every direction, equal to the other side",
+   "Shoulder blades stay flat with no shrug"
+  ],
+  "failOptions": [
+   {
+    "id": "weak-rotation",
+    "label": "Weak or painful rotation",
+    "implication": "Rotator-cuff weakness.",
+    "drillIDs": [
+     "side-lying-external-rotation",
+     "er-press"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "shoulder/weakness",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "weak-can",
+    "label": "Weak or painful full can",
+    "implication": "Weak shoulder-raising strength.",
+    "drillIDs": [
+     "full-can-raise"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "shoulder/weakness",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "winging",
+    "label": "Shoulder blade wings or shrugs",
+    "implication": "Serratus is not holding the blade.",
+    "drillIDs": [
+     "wall-slide-drill",
+     "floor-to-wall-angel"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "shoulder/weakness",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-shoulder-screen",
+   "su-serratus",
+   "rotator-cuff-guideline"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "wall-slide-test",
+  "name": "Wall slide 'L' test",
+  "area": "shoulder",
+  "bilateral": false,
+  "device": "Wall",
+  "partnerNeeded": false,
+  "protocol": [
+   "Stand with your back on the wall and the arms in an 'L' against it.",
+   "Slide the arms down the wall from the 'L' until the upper arms sit about 45° from the body, without the ribs flaring or the lower back arching.",
+   "Then rotate the hands down towards the floor without the shoulder blades leaving the wall."
+  ],
+  "passCriteria": [
+   "Arms slide without rib flare or a lower-back arch",
+   "Forearms reach parallel to the floor when rotated down"
+  ],
+  "failOptions": [
+   {
+    "id": "slide",
+    "label": "Ribs flare or the lower back arches",
+    "implication": "Limited shoulder rotation, upper-back extension or pec length.",
+    "drillIDs": [
+     "corner-pec-stretch",
+     "thoracic-peanut-mobilisation"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "shoulder/mobility-restriction",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "rotation-down",
+    "label": "The shoulder blade lifts off before the forearm reaches parallel",
+    "implication": "Limited inward rotation. A clinician can tell whether it needs stretching or stability work.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": true,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-shoulder-screen"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "lat-teres-partner-test",
+  "name": "Partner lat and teres test",
+  "area": "shoulder",
+  "bilateral": true,
+  "device": "Partner; floor",
+  "partnerNeeded": true,
+  "protocol": [
+   "Lie on your back. A partner holds the shoulder blade down at the side of the ribs.",
+   "Raise the straight arm overhead with the thumb up, then again with the thumb pointing away.",
+   "Compare how far the arm travels each time."
+  ],
+  "passCriteria": [
+   "Same full range both ways"
+  ],
+  "failOptions": [
+   {
+    "id": "lat-teres",
+    "label": "More range with the thumb up",
+    "implication": "Lat or teres restriction.",
+    "drillIDs": [
+     "lat-pec-soft-tissue",
+     "box-lat-stretch"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "shoulder/mobility-restriction",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "capsule",
+    "label": "Limited range with no difference between the two",
+    "implication": "The restriction may sit in the joint capsule; a clinician can assess it.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": true,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-shoulder-screen"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "elbow-pain-map",
+  "name": "Elbow pain map",
+  "area": "elbow",
+  "bilateral": true,
+  "device": "None",
+  "partnerNeeded": false,
+  "protocol": [
+   "Point to the spot: outside, inside or back of the elbow, or tingling into the hand.",
+   "Note what brings it on: gripping, turning the palm down, bending the wrist back against load, or bending it forward against load."
+  ],
+  "passCriteria": [
+   "No pain with any of these"
+  ],
+  "failOptions": [
+   {
+    "id": "lateral",
+    "label": "Outside of the elbow; gripping and turning the palm down hurt",
+    "implication": "Fits the outer-elbow class.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "elbow/lateral-elbow",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "medial",
+    "label": "Inside of the elbow; bending the wrist forward against load hurts",
+    "implication": "Fits the inner-elbow class.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "elbow/medial-elbow",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "ulnar",
+    "label": "Tingling or numbness into the ring and little fingers",
+    "implication": "Fits the ulnar-nerve class; run the elbow nerve check.",
+    "drillIDs": [],
+    "nextScreens": [
+     "elbow-nerve-check"
+    ],
+    "openPainTree": null,
+    "suggestsClass": "elbow/ulnar-nerve",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "radial",
+    "label": "Burning from the outer elbow towards the hand",
+    "implication": "Fits the radial-nerve class; run the elbow nerve check.",
+    "drillIDs": [],
+    "nextScreens": [
+     "elbow-nerve-check"
+    ],
+    "openPainTree": null,
+    "suggestsClass": "elbow/radial-nerve",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": false,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-elbow"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "cervical-screen",
+  "name": "Neck screen",
+  "area": "elbow",
+  "bilateral": false,
+  "device": "None",
+  "partnerNeeded": false,
+  "protocol": [
+   "Turn the head each way, tilt it each way, then look up and down.",
+   "Note whether any movement brings on the arm or elbow symptoms."
+  ],
+  "passCriteria": [
+   "No arm or elbow symptoms with neck movement"
+  ],
+  "failOptions": [
+   {
+    "id": "reproduces",
+    "label": "A neck movement reproduces the arm symptoms",
+    "implication": "The neck may be involved. See a clinician before treating the elbow.",
+    "drillIDs": [],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": true,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": false,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-elbow",
+   "msk-assessment"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "prayer-wrist-test",
+  "name": "Prayer wrist test",
+  "area": "elbow",
+  "bilateral": false,
+  "device": "None",
+  "partnerNeeded": false,
+  "protocol": [
+   "Press the palms together in front of the chest, fingers up.",
+   "Lower the hands, keeping the palms together, until the wrists are bent back as far as they go.",
+   "Target: 90° of wrist bend."
+  ],
+  "passCriteria": [
+   "Wrists reach 90° without pain"
+  ],
+  "failOptions": [
+   {
+    "id": "limited",
+    "label": "Less than 90°, or pain",
+    "implication": "Stiff wrist and forearm tissue loads the elbow.",
+    "drillIDs": [
+     "forearm-soft-tissue",
+     "banded-elbow-mobilisation"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-elbow"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "elbow-nerve-check",
+  "name": "Elbow nerve check",
+  "area": "elbow",
+  "bilateral": true,
+  "device": "None",
+  "partnerNeeded": false,
+  "protocol": [
+   "Ulnar: bend the elbow fully and hold 1 min; then press a thumb just above the bony bump on the inside of the elbow.",
+   "Radial: shoulder pulled down, elbow straight, palm turned up in a hook grip; raise the arm out to the side.",
+   "Note any tingling, numbness or burning and where it runs."
+  ],
+  "passCriteria": [
+   "No tingling, numbness or burning"
+  ],
+  "failOptions": [
+   {
+    "id": "ulnar",
+    "label": "Tingling into the ring and little fingers",
+    "implication": "Ulnar nerve sensitivity.",
+    "drillIDs": [
+     "arm-nerve-slider"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "elbow/ulnar-nerve",
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "radial",
+    "label": "Burning from the outer elbow towards the hand",
+    "implication": "Radial nerve sensitivity.",
+    "drillIDs": [
+     "arm-nerve-slider"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": "elbow/radial-nerve",
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-elbow"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "core-movement-check",
+  "name": "Bird dog and zombie squat check",
+  "area": "trunk",
+  "bilateral": false,
+  "device": "A stick; an empty barbell",
+  "partnerNeeded": false,
+  "protocol": [
+   "Bird dog with a stick along the spine touching the head, upper back and tailbone; reach out the opposite arm and leg.",
+   "Zombie front squat: empty bar in the front rack, arms straight out in front, squat to depth."
+  ],
+  "passCriteria": [
+   "Stick keeps contact through the bird dog",
+   "Bar stays put and the arms stay up through the zombie squat"
+  ],
+  "failOptions": [
+   {
+    "id": "bird-dog",
+    "label": "Stick loses contact or the back over-arches",
+    "implication": "Trunk stiffness gives way when the limbs move.",
+    "drillIDs": [
+     "mcgill-bird-dog",
+     "supine-brace"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   },
+   {
+    "id": "zombie",
+    "label": "Arms drop or the bar rolls forward",
+    "implication": "The trunk gives way under load.",
+    "drillIDs": [
+     "zombie-front-squat",
+     "mcgill-curl-up",
+     "mcgill-side-bridge"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": true,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-core-stability",
+   "su-breathing"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "loaded-squat-check",
+  "name": "Loaded squat check across the ramp",
+  "area": "knee",
+  "bilateral": false,
+  "device": "Phone camera from the front",
+  "partnerNeeded": false,
+  "protocol": [
+   "Film the front view of every warm-up set and the first work set of the squat.",
+   "Watch the knees and the lower back as the load rises."
+  ],
+  "passCriteria": [
+   "Knees stay over the toes and the back stays flat at every load"
+  ],
+  "failOptions": [
+   {
+    "id": "breaks-heavy",
+    "label": "Knee cave or back rounding appears only at the heavier loads",
+    "implication": "Stability under load runs out. Drop to the last load that looked clean, finish the sets there and add the knee-cave drills.",
+    "drillIDs": [
+     "rnt-single-leg-squat",
+     "banded-knee-squat"
+    ],
+    "nextScreens": [],
+    "openPainTree": null,
+    "suggestsClass": null,
+    "refer": false,
+    "videoID": null
+   }
+  ],
+  "retestAfterDrills": false,
+  "onboarding": false,
+  "onboardingOrder": null,
+  "battery": null,
+  "scale": null,
+  "note": null,
+  "sources": [
+   "su-knee-stability",
+   "su-technique-continuum",
+   "su-squat-faults"
+  ],
+  "videoID": null,
+  "videoNote": null
+ }
+]

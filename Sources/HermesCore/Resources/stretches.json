@@ -1,0 +1,1366 @@
+[
+  {
+    "id": "neck-turn-range",
+    "name": "Comfortable neck rotation",
+    "kind": "Mobility",
+    "focus": "Neck rotation",
+    "targetIDs": [],
+    "regions": [
+      "Neck"
+    ],
+    "instructions": "Sit supported with relaxed shoulders. Slowly look left, return to the middle, then look right within a comfortable range. Do not pull with your hand.",
+    "equipment": "Stable chair",
+    "referenceURL": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/",
+    "sourceIDs": [],
+    "sideCount": 2,
+    "purpose": "Practise a comfortable range around neck rotation.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "neck-side-stretch",
+    "name": "Gentle side-neck stretch",
+    "kind": "Stretch",
+    "focus": "Side of the neck",
+    "targetIDs": [
+      "upper-trapezius",
+      "scalenus-anterior",
+      "scalenus-medius",
+      "scalenus-posterior"
+    ],
+    "regions": [],
+    "instructions": "Sit tall and let one ear move slightly toward that shoulder. Keep the opposite shoulder relaxed. Use a mild stretch; do not tug on your head.",
+    "equipment": "Stable chair",
+    "referenceURL": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving side of the neck.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "chest-opening",
+    "name": "Seated chest opening",
+    "kind": "Stretch",
+    "focus": "Chest and front of shoulders",
+    "targetIDs": [
+      "pectoralis-major",
+      "anterior-deltoid"
+    ],
+    "regions": [],
+    "instructions": "Sit near the front of a stable chair. Open the arms gently to the sides and slightly behind you, keeping the ribs comfortable and avoiding a forced shoulder position.",
+    "equipment": "Stable chair",
+    "referenceURL": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 1,
+    "purpose": "This opens the chest and front-shoulder region for a chosen range goal. It may involve both pectoral muscles, without selectively measuring or isolating pectoralis minor.",
+    "evidenceNote": "Stretching alone has not reliably changed posture in pooled studies. Rounded shoulders do not prove short pecs or weak rotator cuffs; the shoulder programme includes separate strength options.",
+    "specificSourceIDs": [
+      "posture-strength-stretch"
+    ]
+  },
+  {
+    "id": "shoulder-crossover",
+    "name": "Cross-body shoulder stretch",
+    "kind": "Stretch",
+    "focus": "Back of shoulder",
+    "targetIDs": [
+      "posterior-deltoid",
+      "infraspinatus",
+      "teres-minor"
+    ],
+    "regions": [],
+    "instructions": "Bring one upper arm across your chest. Support above the elbow with the other hand and ease it closer without pressing on the elbow or raising the shoulder.",
+    "equipment": "None",
+    "referenceURL": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Cross-body movement addresses posterior-shoulder range, shared by muscles and joint tissues. It does not isolate or strengthen a rotator-cuff muscle.",
+    "evidenceNote": "A small study examined people without symptoms who had measured internal-rotation asymmetry. Its daily protocol is not a diagnosis or proof that this starting dose treats shoulder pain.",
+    "specificSourceIDs": [
+      "posterior-shoulder-stretch"
+    ],
+    "videoURL": "https://www.youtube.com/watch?v=3w_JleEpqN0",
+    "videoNote": "Special Olympics Virginia · Cross-body shoulder position. Support the upper arm gently without pressing on the elbow."
+  },
+  {
+    "id": "shoulder-pendulum",
+    "name": "Supported shoulder pendulum",
+    "kind": "Mobility",
+    "focus": "Relaxed shoulder movement",
+    "targetIDs": [],
+    "regions": [
+      "Shoulders",
+      "Chest",
+      "Arms",
+      "Back"
+    ],
+    "instructions": "Support one hand on a stable surface, hinge comfortably and let the other arm hang. Make small relaxed forward-back and side-to-side movements.",
+    "equipment": "Stable counter",
+    "referenceURL": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/",
+    "sourceIDs": [],
+    "sideCount": 2,
+    "purpose": "Practise a comfortable range around relaxed shoulder movement.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "arm-opening",
+    "name": "Side-lying arm opening",
+    "kind": "Mobility",
+    "focus": "Thoracic and shoulder movement",
+    "targetIDs": [],
+    "regions": [
+      "Back",
+      "Chest"
+    ],
+    "instructions": "Lie on your side with bent knees and your head supported. Slowly open the upper arm toward the other side, allowing only comfortable upper-trunk rotation.",
+    "equipment": "Mat and pillow",
+    "referenceURL": "https://www.leedsth.nhs.uk/patients/resources/physiotherapy-exercises-for-breast-pain-with-chest-wall-musculoskeletal-symptoms/",
+    "sourceIDs": [],
+    "sideCount": 2,
+    "purpose": "Practise a comfortable range around thoracic and shoulder movement.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "biceps-chest-stretch",
+    "name": "Gentle chest and biceps reach",
+    "kind": "Stretch",
+    "focus": "Chest and front of upper arms",
+    "targetIDs": [
+      "biceps-brachii",
+      "pectoralis-major"
+    ],
+    "regions": [],
+    "instructions": "Bring your hands together behind you only if comfortable. Ease the arms slightly backward without arching your lower back or forcing the shoulders.",
+    "equipment": "None",
+    "referenceURL": "https://www.uhd.nhs.uk/uploads/about/docs/our_publications/patient_information_leaflets/Childrens_therapy/Childrens_physiotherapy/Upper_limb_stretching_sheet_2019_done.pdf",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 1,
+    "purpose": "Use this position for a flexibility goal involving chest and front of upper arms.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "triceps-overhead-stretch",
+    "name": "Overhead triceps stretch",
+    "kind": "Stretch",
+    "focus": "Back of upper arm",
+    "targetIDs": [
+      "triceps-brachii"
+    ],
+    "regions": [],
+    "instructions": "Raise one arm comfortably, bend the elbow and let the hand reach toward your upper back. Support the upper arm lightly; avoid pulling hard or arching.",
+    "equipment": "None",
+    "referenceURL": "https://www.uhd.nhs.uk/uploads/about/docs/our_publications/patient_information_leaflets/Childrens_therapy/Childrens_physiotherapy/Upper_limb_stretching_sheet_2019_done.pdf",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving back of upper arm.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "wrist-flexor-stretch",
+    "name": "Wrist flexor stretch",
+    "kind": "Stretch",
+    "focus": "Palm-side forearm",
+    "targetIDs": [
+      "flexor-carpi-radialis",
+      "flexor-carpi-ulnaris",
+      "palmaris-longus"
+    ],
+    "regions": [],
+    "instructions": "Support your forearm with the palm facing upward. Use the other hand to ease the wrist back until a mild forearm stretch, keeping the fingers relaxed.",
+    "equipment": "Table",
+    "referenceURL": "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/passive-stretches-wrist-fingers-thumb",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving palm-side forearm.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "wrist-extensor-stretch",
+    "name": "Wrist extensor stretch",
+    "kind": "Stretch",
+    "focus": "Back of forearm",
+    "targetIDs": [
+      "extensor-carpi-radialis-longus",
+      "extensor-carpi-radialis-brevis",
+      "extensor-carpi-ulnaris"
+    ],
+    "regions": [],
+    "instructions": "Support your forearm palm-down. Gently bend the hand toward the palm with the other hand; stop before strain or tingling.",
+    "equipment": "Table",
+    "referenceURL": "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/passive-stretches-wrist-fingers-thumb",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving back of forearm.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "finger-opening-range",
+    "name": "Gentle finger opening and closing",
+    "kind": "Mobility",
+    "focus": "Finger movement",
+    "targetIDs": [],
+    "regions": [
+      "Hands"
+    ],
+    "instructions": "With the hand supported, slowly straighten and curl the fingers within comfort. Relax fully between movements rather than forcing the end position.",
+    "equipment": "Table",
+    "referenceURL": "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/passive-stretches-wrist-fingers-thumb",
+    "sourceIDs": [],
+    "sideCount": 2,
+    "purpose": "Practise a comfortable range around finger movement.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "thumb-range",
+    "name": "Comfortable thumb movement",
+    "kind": "Mobility",
+    "focus": "Thumb movement",
+    "targetIDs": [],
+    "regions": [
+      "Hands"
+    ],
+    "instructions": "Support the hand. Move the thumb away from the palm and back, then toward the fingertips, using a small comfortable range.",
+    "equipment": "Table",
+    "referenceURL": "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/passive-stretches-wrist-fingers-thumb",
+    "sourceIDs": [],
+    "sideCount": 2,
+    "purpose": "Practise a comfortable range around thumb movement.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "wrist-range",
+    "name": "Supported wrist movement",
+    "kind": "Mobility",
+    "focus": "Wrist and forearm movement",
+    "targetIDs": [],
+    "regions": [
+      "Forearms"
+    ],
+    "instructions": "Rest the forearm on a table. Slowly move the wrist up and down, then side to side, without lifting the whole forearm.",
+    "equipment": "Table",
+    "referenceURL": "https://www.cuh.nhs.uk/patient-information/hand-therapy-active-wrist-exercises/",
+    "sourceIDs": [],
+    "sideCount": 2,
+    "purpose": "Practise a comfortable range around wrist and forearm movement.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "forearm-turns",
+    "name": "Supported palm-up / palm-down turns",
+    "kind": "Mobility",
+    "focus": "Forearm rotation",
+    "targetIDs": [
+      "pronator-teres",
+      "pronator-quadratus",
+      "supinator"
+    ],
+    "regions": [],
+    "instructions": "Keep the elbow bent and close to your side. Slowly turn the palm up and down, keeping the upper arm still.",
+    "equipment": "None",
+    "referenceURL": "https://www.cuh.nhs.uk/patient-information/hand-therapy-active-wrist-exercises/",
+    "sourceIDs": [],
+    "sideCount": 2,
+    "purpose": "Practise a comfortable range around forearm rotation.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "hamstring-supine-stretch",
+    "name": "Supported hamstring stretch",
+    "kind": "Stretch",
+    "focus": "Back of thigh",
+    "targetIDs": [
+      "long-head-of-biceps-femoris",
+      "short-head-of-biceps-femoris",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "regions": [],
+    "instructions": "Lie on your back. Support one thigh with your hands and gently straighten that knee until a mild stretch; keep the leg below the point of strain.",
+    "equipment": "Mat",
+    "referenceURL": "https://www.kentcht.nhs.uk/leaflet/stretching-exercises/",
+    "sourceIDs": [
+      "hamstring-dose-2026",
+      "hamstring-hold-duration",
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving back of thigh.",
+    "evidenceNote": "Hamstring-specific trials and reviews support repeated range practice. They do not establish this exact position or a 30-second hold as your personal optimum.",
+    "specificSourceIDs": [
+      "hamstring-dose-2026",
+      "hamstring-hold-duration"
+    ],
+    "videoURL": "https://www.youtube.com/watch?v=iKXpCIGhihw&t=18s",
+    "videoNote": "Finn Clinic · linked by ESNEFT NHS · The supine version starts around 18 seconds; the opening shows a seated alternative. Use the app's adjustable dose."
+  },
+  {
+    "id": "hamstring-standing-stretch",
+    "name": "Low supported hamstring stretch",
+    "kind": "Stretch",
+    "focus": "Back of thigh",
+    "targetIDs": [
+      "long-head-of-biceps-femoris",
+      "short-head-of-biceps-femoris",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "regions": [],
+    "instructions": "Rest a heel on a low stable support. Keep a soft knee and hinge slightly from the hip without rounding or reaching for the toes.",
+    "equipment": "Low stable support",
+    "referenceURL": "https://www.kentcht.nhs.uk/leaflet/stretching-exercises/",
+    "sourceIDs": [
+      "hamstring-dose-2026",
+      "hamstring-hold-duration",
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving back of thigh.",
+    "evidenceNote": "Hamstring-specific trials and reviews support repeated range practice. They do not establish this exact position or a 30-second hold as your personal optimum.",
+    "specificSourceIDs": [
+      "hamstring-dose-2026",
+      "hamstring-hold-duration"
+    ]
+  },
+  {
+    "id": "quad-stretch",
+    "name": "Supported standing quad stretch",
+    "kind": "Stretch",
+    "focus": "Front of thigh",
+    "targetIDs": [
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis",
+      "vastus-intermedius"
+    ],
+    "regions": [],
+    "instructions": "Hold a stable support. Bend one knee and hold the ankle if reachable, keeping the knees near each other and avoiding a lower-back arch.",
+    "equipment": "Wall or sturdy chair",
+    "referenceURL": "https://www.kentcht.nhs.uk/leaflet/stretching-exercises/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving front of thigh.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "hip-flexor-stretch",
+    "name": "Half-kneeling hip-flexor stretch",
+    "kind": "Stretch",
+    "focus": "Front of hip",
+    "targetIDs": [
+      "psoas-major",
+      "iliacus",
+      "rectus-femoris"
+    ],
+    "regions": [],
+    "instructions": "Use padding under one knee, with the other foot ahead. Keep the trunk tall and gently shift the pelvis forward without arching your back.",
+    "equipment": "Knee padding",
+    "referenceURL": "https://www.kentcht.nhs.uk/leaflet/stretching-exercises/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving front of hip.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": [],
+    "videoURL": "https://www.youtube.com/watch?v=mzPvzMivukw",
+    "videoNote": "Hospital for Special Surgery · Half-kneeling version. Use knee padding and keep the lower back comfortable."
+  },
+  {
+    "id": "calf-straight-stretch",
+    "name": "Straight-knee calf stretch",
+    "kind": "Stretch",
+    "focus": "Calf with a straighter knee",
+    "targetIDs": [
+      "gastrocnemius"
+    ],
+    "regions": [],
+    "instructions": "Use a wall for balance. Step one foot back, keep that heel down and the knee nearly straight, then shift forward slightly.",
+    "equipment": "Wall",
+    "referenceURL": "https://www.kentcht.nhs.uk/leaflet/stretching-exercises/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving calf with a straighter knee.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": [],
+    "videoURL": "https://www.youtube.com/watch?v=-IMZ90bI0Io",
+    "videoNote": "Oxford University Hospitals NHS · Straight-knee calf position. The video's clinical schedule is not a personalised prescription."
+  },
+  {
+    "id": "calf-bent-stretch",
+    "name": "Bent-knee calf stretch",
+    "kind": "Stretch",
+    "focus": "Calf with a bent knee",
+    "targetIDs": [
+      "soleus"
+    ],
+    "regions": [],
+    "instructions": "Face a wall for support. Keep the rear heel grounded and bend that knee a little as your body moves forward comfortably.",
+    "equipment": "Wall",
+    "referenceURL": "https://www.kentcht.nhs.uk/leaflet/stretching-exercises/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving calf with a bent knee.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": [],
+    "videoURL": "https://www.youtube.com/watch?v=QIwCLJo1nSU",
+    "videoNote": "Oxford University Hospitals NHS · Bent-knee calf position. Keep the heel down within a comfortable range."
+  },
+  {
+    "id": "hip-rotation-stretch",
+    "name": "Seated hip rotation stretch",
+    "kind": "Stretch",
+    "focus": "Buttock and outer hip",
+    "targetIDs": [
+      "gluteus-maximus",
+      "piriformis"
+    ],
+    "regions": [],
+    "instructions": "Sit on the floor with a comfortable upright trunk. Cross one bent leg over the other and gently turn toward it, without pulling into pain.",
+    "equipment": "Mat",
+    "referenceURL": "https://www.orthoinfo.org/recovery/hip-conditioning-program/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving buttock and outer hip.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "outer-hip-stretch",
+    "name": "Supported outer-hip stretch",
+    "kind": "Stretch",
+    "focus": "Outer hip region",
+    "targetIDs": [
+      "tensor-fasciae-latae",
+      "gluteus-medius"
+    ],
+    "regions": [],
+    "instructions": "Stand near a wall, cross the nearer foot behind the other and ease that hip toward the wall. Keep the trunk facing forward.",
+    "equipment": "Wall",
+    "referenceURL": "https://www.orthoinfo.org/recovery/hip-conditioning-program/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving outer hip region.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "adductor-side-stretch",
+    "name": "Standing inner-thigh stretch",
+    "kind": "Stretch",
+    "focus": "Inner thigh",
+    "targetIDs": [
+      "adductor-longus",
+      "adductor-brevis",
+      "adductor-magnus",
+      "gracilis",
+      "pectineus"
+    ],
+    "regions": [],
+    "instructions": "Stand with the feet comfortably apart. Bend one knee and shift gently toward that side, leaving the other leg longer. Stop at a mild stretch along the inner thigh; avoid a deep lunge or groin pain.",
+    "equipment": "Stable support if needed",
+    "referenceURL": "https://www.cuh.nhs.uk/patient-information/stretches-for-the-hip/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving inner thigh.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "hip-knee-range",
+    "name": "Seated knee lift and lower",
+    "kind": "Mobility",
+    "focus": "Hip and knee movement",
+    "targetIDs": [],
+    "regions": [
+      "Hips",
+      "Thighs"
+    ],
+    "instructions": "Sit in a stable chair. Lift one bent knee only as high as comfortable, lower it slowly, then change sides.",
+    "equipment": "Stable chair",
+    "referenceURL": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+    "sourceIDs": [],
+    "sideCount": 2,
+    "purpose": "Practise a comfortable range around hip and knee movement.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "trunk-turn",
+    "name": "Seated trunk turn",
+    "kind": "Mobility",
+    "focus": "Trunk rotation",
+    "targetIDs": [],
+    "regions": [
+      "Trunk"
+    ],
+    "instructions": "Sit with feet supported. Turn the upper body slowly to one side without forcing with your arms, return to centre and change sides.",
+    "equipment": "Stable chair",
+    "referenceURL": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+    "sourceIDs": [],
+    "sideCount": 2,
+    "purpose": "Practise a comfortable range around trunk rotation.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "knee-to-chest",
+    "name": "Single knee-to-chest stretch",
+    "kind": "Stretch",
+    "focus": "Back and buttock region",
+    "targetIDs": [
+      "gluteus-maximus"
+    ],
+    "regions": [],
+    "instructions": "Lie on your back with knees bent. Bring one thigh toward your trunk with light hand support, keeping the movement comfortable.",
+    "equipment": "Mat",
+    "referenceURL": "https://www.orthoinfo.org/recovery/spine-conditioning-program/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving back and buttock region.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "pelvic-rock",
+    "name": "Small supine pelvic rock",
+    "kind": "Mobility",
+    "focus": "Lumbar and pelvic movement",
+    "targetIDs": [],
+    "regions": [
+      "Trunk"
+    ],
+    "instructions": "Lie with knees bent and feet supported. Gently tilt the pelvis to ease the lower back toward the mat, then relax to a comfortable neutral position.",
+    "equipment": "Mat",
+    "referenceURL": "https://www.whittington.nhs.uk/?c=47047",
+    "sourceIDs": [],
+    "sideCount": 1,
+    "purpose": "Practise a comfortable range around lumbar and pelvic movement.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "ankle-alphabet",
+    "name": "Small ankle alphabet",
+    "kind": "Mobility",
+    "focus": "Foot and ankle movement",
+    "targetIDs": [],
+    "regions": [
+      "Feet",
+      "Lower legs"
+    ],
+    "instructions": "Sit with the leg supported. Trace small letter shapes with the foot, moving at the ankle without forcing the range.",
+    "equipment": "Stable chair",
+    "referenceURL": "https://www.orthoinfo.org/recovery/foot-and-ankle-conditioning-program/",
+    "sourceIDs": [],
+    "sideCount": 2,
+    "purpose": "Practise a comfortable range around foot and ankle movement.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "child-pose-reach",
+    "name": "Comfortable kneeling back reach",
+    "kind": "Stretch",
+    "focus": "Back and overhead reach",
+    "targetIDs": [
+      "latissimus-dorsi",
+      "teres-major"
+    ],
+    "regions": [],
+    "instructions": "From hands and knees, ease your hips toward your heels while reaching the arms forward. Stay above any knee or shoulder discomfort and support the head if useful.",
+    "equipment": "Mat",
+    "referenceURL": "https://www.acefitness.org/resources/everyone/exercise-library/227/childs-pose/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 1,
+    "purpose": "An overhead reach places the lats and other shoulder-extending tissues at longer lengths. Choose the floor, bench or standing version for a comfortable setup; they are alternatives, not three required stretches.",
+    "evidenceNote": "These are anatomy- and instruction-based lat options. No head-to-head growth or flexibility trial establishes a best lat stretch here. More overhead range is not automatically needed by every lifter.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "lat-table-stretch",
+    "name": "Standing supported lat stretch",
+    "kind": "Stretch",
+    "focus": "Lats and overhead reach",
+    "targetIDs": [
+      "latissimus-dorsi",
+      "teres-major"
+    ],
+    "regions": [],
+    "instructions": "Place both hands on a sturdy table. Step back and hinge at the hips, keeping a soft knee and a long, comfortable back. Ease the chest down between the arms without forcing the shoulders.",
+    "equipment": "Sturdy table or counter",
+    "referenceURL": "https://www.acefitness.org/resources/everyone/exercise-library/198/90-lat-stretch/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 1,
+    "purpose": "An overhead reach places the lats and other shoulder-extending tissues at longer lengths. Choose the floor, bench or standing version for a comfortable setup; they are alternatives, not three required stretches.",
+    "evidenceNote": "These are anatomy- and instruction-based lat options. No head-to-head growth or flexibility trial establishes a best lat stretch here. More overhead range is not automatically needed by every lifter.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "lat-bench-stretch",
+    "name": "Kneeling bench lat stretch",
+    "kind": "Stretch",
+    "focus": "Lats and overhead reach",
+    "targetIDs": [
+      "latissimus-dorsi",
+      "teres-major"
+    ],
+    "regions": [],
+    "instructions": "Kneel on padding and place both hands on a stable bench. Ease the hips back while keeping your arms long and ribs controlled. Stop before shoulder pinching or lower-back arching.",
+    "equipment": "Stable bench and knee padding",
+    "referenceURL": "https://www.acefitness.org/resources/everyone/exercise-library/141/kneeling-lat-stretch-w-bench/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 1,
+    "purpose": "An overhead reach places the lats and other shoulder-extending tissues at longer lengths. Choose the floor, bench or standing version for a comfortable setup; they are alternatives, not three required stretches.",
+    "evidenceNote": "These are anatomy- and instruction-based lat options. No head-to-head growth or flexibility trial establishes a best lat stretch here. More overhead range is not automatically needed by every lifter.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "doorway-pec-stretch",
+    "name": "Doorway chest stretch",
+    "kind": "Stretch",
+    "focus": "Chest and front of shoulder",
+    "targetIDs": [
+      "pectoralis-major",
+      "pectoralis-minor",
+      "anterior-deltoid"
+    ],
+    "regions": [],
+    "instructions": "Stand beside a doorway with one forearm on the frame, elbow around shoulder height or a little lower. Keep the shoulder relaxed and take a small step forward until the chest stretch is mild. Breathe easily, then change sides. Lower the arm or choose a seated alternative if the shoulder pinches.",
+    "equipment": "Door frame",
+    "referenceURL": "https://www.leedsth.nhs.uk/patients/resources/physiotherapy-exercises-for-breast-pain-with-chest-wall-musculoskeletal-symptoms/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "This opens the chest and front-shoulder region for a chosen range goal. It may involve both pectoral muscles, without selectively measuring or isolating pectoralis minor.",
+    "evidenceNote": "Stretching alone has not reliably changed posture in pooled studies. Rounded shoulders do not prove short pecs or weak rotator cuffs; the shoulder programme includes separate strength options.",
+    "specificSourceIDs": [
+      "posture-strength-stretch"
+    ],
+    "videoURL": "https://www.youtube.com/watch?v=B9uY01NoqBg",
+    "videoNote": "Baptist Health · The video shows both forearms on the frame around shoulder height. The app uses one side at a time and an adjustable dose; no need to copy the video's rehabilitation schedule."
+  },
+  {
+    "id": "corner-chest-stretch",
+    "name": "Corner chest stretch",
+    "kind": "Stretch",
+    "focus": "Chest and front of shoulders",
+    "targetIDs": [
+      "pectoralis-major",
+      "pectoralis-minor",
+      "anterior-deltoid"
+    ],
+    "regions": [],
+    "instructions": "Face a room corner with feet staggered. Rest bent forearms or hands against the two walls near chest height. Ease forward just enough for a mild chest stretch; do not push the shoulders into pain.",
+    "equipment": "Clear wall corner",
+    "referenceURL": "https://www.leedsth.nhs.uk/patients/resources/physiotherapy-exercises-for-breast-pain-with-chest-wall-musculoskeletal-symptoms/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 1,
+    "purpose": "This opens the chest and front-shoulder region for a chosen range goal. It may involve both pectoral muscles, without selectively measuring or isolating pectoralis minor.",
+    "evidenceNote": "Stretching alone has not reliably changed posture in pooled studies. Rounded shoulders do not prove short pecs or weak rotator cuffs; the shoulder programme includes separate strength options.",
+    "specificSourceIDs": [
+      "posture-strength-stretch"
+    ]
+  },
+  {
+    "id": "hands-behind-head-stretch",
+    "name": "Supported chest opening with elbows wide",
+    "kind": "Stretch",
+    "focus": "Chest and shoulder region",
+    "targetIDs": [
+      "pectoralis-major",
+      "anterior-deltoid"
+    ],
+    "regions": [],
+    "instructions": "Sit with feet supported and rest your hands lightly behind your head. Let the elbows open within comfort. Keep your ribs relaxed and avoid pulling the head or forcing the shoulders backward.",
+    "equipment": "Stable chair",
+    "referenceURL": "https://www.leedsth.nhs.uk/patients/resources/physiotherapy-exercises-for-breast-pain-with-chest-wall-musculoskeletal-symptoms/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 1,
+    "purpose": "This opens the chest and front-shoulder region for a chosen range goal. It may involve both pectoral muscles, without selectively measuring or isolating pectoralis minor.",
+    "evidenceNote": "Stretching alone has not reliably changed posture in pooled studies. Rounded shoulders do not prove short pecs or weak rotator cuffs; the shoulder programme includes separate strength options.",
+    "specificSourceIDs": [
+      "posture-strength-stretch"
+    ]
+  },
+  {
+    "id": "shoulder-flexion-range",
+    "name": "Comfortable arm raise and lower",
+    "kind": "Mobility",
+    "focus": "Shoulder elevation",
+    "targetIDs": [],
+    "regions": [
+      "Shoulders",
+      "Chest",
+      "Back"
+    ],
+    "instructions": "Sit, stand or lie supported. Slowly raise your arms forward with thumbs pointing up, then lower them. Use only the range you can control without shrugging hard or arching the back.",
+    "equipment": "Chair or mat if preferred",
+    "referenceURL": "https://www.leedsth.nhs.uk/patients/resources/physiotherapy-exercises-for-breast-pain-with-chest-wall-musculoskeletal-symptoms/",
+    "sourceIDs": [],
+    "sideCount": 1,
+    "purpose": "Practise a comfortable range around shoulder elevation.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "thoracic-chair-extension",
+    "name": "Supported upper-back extension",
+    "kind": "Mobility",
+    "focus": "Thoracic extension",
+    "targetIDs": [],
+    "regions": [
+      "Back",
+      "Trunk"
+    ],
+    "instructions": "Sit against a stable chair back with feet planted. Gently extend the upper back over the support, then return upright. Keep the movement small and avoid throwing the neck backward.",
+    "equipment": "Stable chair",
+    "referenceURL": "https://www.cuh.nhs.uk/patient-information/thoracic-spine-exercises/",
+    "sourceIDs": [],
+    "sideCount": 1,
+    "purpose": "Practise a comfortable range around thoracic extension.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "thoracic-rounding",
+    "name": "Gentle upper-back rounding",
+    "kind": "Mobility",
+    "focus": "Thoracic flexion",
+    "targetIDs": [],
+    "regions": [
+      "Back",
+      "Trunk"
+    ],
+    "instructions": "Sit with feet supported. Slowly round your upper trunk while letting your head and shoulders relax. Return to a comfortable upright position without forcing either direction.",
+    "equipment": "Stable chair",
+    "referenceURL": "https://www.cuh.nhs.uk/patient-information/thoracic-spine-exercises/",
+    "sourceIDs": [],
+    "sideCount": 1,
+    "purpose": "Practise a comfortable range around thoracic flexion.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "thoracic-side-bend",
+    "name": "Supported upper-back side bend",
+    "kind": "Mobility",
+    "focus": "Thoracic side bending",
+    "targetIDs": [],
+    "regions": [
+      "Back",
+      "Trunk"
+    ],
+    "instructions": "Sit sideways against a padded chair back. Cross your arms over your chest and ease sideways over the cushion, then return. Change sides and keep the hips supported.",
+    "equipment": "Chair and cushion",
+    "referenceURL": "https://www.cuh.nhs.uk/patient-information/thoracic-spine-exercises/",
+    "sourceIDs": [],
+    "sideCount": 2,
+    "purpose": "Practise a comfortable range around thoracic side bending.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "quadruped-thoracic-turn",
+    "name": "All-fours upper-back rotation",
+    "kind": "Mobility",
+    "focus": "Thoracic and shoulder rotation",
+    "targetIDs": [],
+    "regions": [
+      "Back",
+      "Trunk",
+      "Shoulders"
+    ],
+    "instructions": "From hands and knees, lift one arm toward the side as your upper trunk turns. Follow only as far as comfortable, return the hand to the floor, and change sides.",
+    "equipment": "Mat",
+    "referenceURL": "https://www.cuh.nhs.uk/patient-information/thoracic-spine-exercises/",
+    "sourceIDs": [],
+    "sideCount": 2,
+    "purpose": "Practise a comfortable range around thoracic and shoulder rotation.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "cat-cow-range",
+    "name": "Small cat-cow movement",
+    "kind": "Mobility",
+    "focus": "Spinal flexion and extension",
+    "targetIDs": [],
+    "regions": [
+      "Back",
+      "Trunk"
+    ],
+    "instructions": "On hands and knees, gently round your back, then ease toward a small comfortable arch. Move slowly through the trunk without dropping or forcing the neck.",
+    "equipment": "Mat",
+    "referenceURL": "https://www.cuh.nhs.uk/patient-information/thoracic-spine-exercises/",
+    "sourceIDs": [],
+    "sideCount": 1,
+    "purpose": "Practise a comfortable range around spinal flexion and extension.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "assisted-shoulder-outward",
+    "name": "Assisted outward shoulder rotation",
+    "kind": "Mobility",
+    "focus": "Shoulder external-rotation range",
+    "targetIDs": [],
+    "regions": [
+      "Shoulders"
+    ],
+    "instructions": "Hold a light stick in front of you with elbows bent. Keep the elbow of the moving arm near your side while the other hand gently guides that forearm outward. Keep the trunk facing forward.",
+    "equipment": "Light stick",
+    "referenceURL": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/",
+    "sourceIDs": [],
+    "sideCount": 2,
+    "purpose": "Practise a comfortable range around shoulder external-rotation range.",
+    "evidenceNote": "This moves the joint into external rotation; it is not external-rotator strengthening or an isolated infraspinatus stretch. Recent surgery, instability or dislocation needs individual range advice.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "butterfly-adductor-stretch",
+    "name": "Seated butterfly stretch",
+    "kind": "Stretch",
+    "focus": "Inner thighs",
+    "targetIDs": [
+      "adductor-longus",
+      "adductor-brevis",
+      "adductor-magnus",
+      "gracilis",
+      "pectineus"
+    ],
+    "regions": [],
+    "instructions": "Sit supported with the soles of the feet together. Let the knees settle outward only as far as comfortable; do not press them down. Keep the trunk easy and stop for groin or knee pain.",
+    "equipment": "Mat or firm cushion",
+    "referenceURL": "https://www.cuh.nhs.uk/patient-information/stretches-for-the-hip/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 1,
+    "purpose": "Use this position for a flexibility goal involving inner thighs.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": [],
+    "videoURL": "https://www.youtube.com/watch?v=v4OLkxi5-Q0",
+    "videoNote": "NASM · Butterfly position for the inner thighs. Let the knees settle comfortably; do not force them down."
+  },
+  {
+    "id": "prone-quad-stretch",
+    "name": "Lying front-thigh stretch",
+    "kind": "Stretch",
+    "focus": "Front of thigh",
+    "targetIDs": [
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis",
+      "vastus-intermedius"
+    ],
+    "regions": [],
+    "instructions": "Lie face down comfortably. Bend one knee and hold that ankle if reachable. Ease it toward your buttock without lifting the hip or arching the back. Choose standing support if this position is awkward.",
+    "equipment": "Mat",
+    "referenceURL": "https://www.cuh.nhs.uk/patient-information/stretches-for-the-hip/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving front of thigh.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "towel-calf-stretch",
+    "name": "Seated towel calf stretch",
+    "kind": "Stretch",
+    "focus": "Calf and ankle",
+    "targetIDs": [
+      "gastrocnemius",
+      "soleus"
+    ],
+    "regions": [],
+    "instructions": "Sit with one leg extended comfortably. Loop a towel around the forefoot and gently bring it toward you, keeping a soft knee and an upright trunk. Stop before tingling or pain.",
+    "equipment": "Towel and mat or chair",
+    "referenceURL": "https://www.orthoinfo.org/recovery/foot-and-ankle-conditioning-program/",
+    "sourceIDs": [
+      "stretch-dose",
+      "stretch-consensus"
+    ],
+    "sideCount": 2,
+    "purpose": "Use this position for a flexibility goal involving calf and ankle.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "knee-wall-range",
+    "name": "Knee-to-wall ankle movement",
+    "kind": "Mobility",
+    "focus": "Ankle dorsiflexion",
+    "targetIDs": [],
+    "regions": [
+      "Lower legs",
+      "Feet"
+    ],
+    "instructions": "Face a wall with one foot a short distance away. Move that knee toward the wall while keeping the heel down, then return. Work in a comfortable range without an ankle pinch; change sides.",
+    "equipment": "Wall",
+    "referenceURL": "https://www.opalreturntowork.nhs.uk/exercises/knee-to-wall-stretch/",
+    "sourceIDs": [],
+    "sideCount": 2,
+    "purpose": "Practise a comfortable range around ankle dorsiflexion.",
+    "evidenceNote": "The instruction reference supports the movement description. General flexibility studies do not prove this exact variation is best or identify the cause of a tight feeling.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "seated-toe-extension-stretch",
+    "name": "Seated toe-extension stretch",
+    "kind": "Stretch",
+    "focus": "Sole of the foot and toe flexors",
+    "targetIDs": [
+      "abductor-digiti-minimi-of-foot",
+      "abductor-hallucis",
+      "adductor-hallucis",
+      "dorsal-interossei-muscles-of-foot",
+      "flexor-digiti-minimi-of-foot",
+      "flexor-digitorum-brevis",
+      "flexor-digitorum-longus",
+      "flexor-hallucis-brevis",
+      "flexor-hallucis-longus",
+      "lumbrical-muscles-of-foot",
+      "opponens-digiti-minimi-muscle-of-foot",
+      "plantar-interossei",
+      "quadratus-plantae"
+    ],
+    "regions": [
+      "Feet"
+    ],
+    "instructions": "Sit with one foot supported across the other leg. Use a hand to ease the toes back toward the shin. Keep a mild stretch through the sole, without levering a painful toe joint. Release slowly.",
+    "equipment": "None",
+    "referenceURL": "https://www.dynamichealth.nhs.uk/help-and-advice/foot-or-ankle-pain/plantar-fasciitis/",
+    "sourceIDs": [
+      "stretch-consensus",
+      "stretch-dose"
+    ],
+    "sideCount": 2,
+    "purpose": "Toe extension tensions tissues on the sole, including the plantar fascia and toe-flexor system. The fascia is connective tissue, not a muscle.",
+    "evidenceNote": "This is a shared plantar stretch, not isolation of every intrinsic foot muscle. A plantar-fascia instruction or treatment study does not prove that an individual foot muscle needs stretching. Do not force an injured or stiff big-toe joint.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "seated-toe-flexion-stretch",
+    "name": "Seated toe-flexion stretch",
+    "kind": "Stretch",
+    "focus": "Top of foot and toe extensors",
+    "targetIDs": [
+      "extensor-digitorum-brevis",
+      "extensor-hallucis-brevis",
+      "extensor-digitorum-longus",
+      "extensor-hallucis-longus"
+    ],
+    "regions": [
+      "Feet",
+      "Lower legs"
+    ],
+    "instructions": "Sit with the foot supported. Gently guide the toes downward with your hand, keeping the ankle comfortable. Stop before pressure becomes a pinch across a toe joint. Release without pulling harder.",
+    "equipment": "None",
+    "referenceURL": "https://www.whh.nhs.uk/media/5ndj32ll/ankle-range-of-motion-exercises-patient-advice-sheet.pdf",
+    "sourceIDs": [
+      "stretch-consensus",
+      "stretch-dose"
+    ],
+    "sideCount": 2,
+    "purpose": "A comfortable range option for top of foot and toe extensors.",
+    "evidenceNote": "The reference demonstrates this joint position. Muscle relevance is an anatomical interpretation; no trial establishes isolated lengthening or the best hold duration for this named muscle. Clinical treatment schedules are not copied into this practice.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "supported-ankle-point-stretch",
+    "name": "Supported front-ankle stretch",
+    "kind": "Stretch",
+    "focus": "Shin and front of ankle",
+    "targetIDs": [
+      "tibialis-anterior",
+      "extensor-digitorum-longus",
+      "extensor-hallucis-longus",
+      "fibularis-tertius"
+    ],
+    "regions": [
+      "Lower legs"
+    ],
+    "instructions": "Support one foot across the other knee. Gently point the foot away from the shin, using only light hand guidance if needed. Keep the toes relaxed and stop before the ankle pinches.",
+    "equipment": "None",
+    "referenceURL": "https://www.whh.nhs.uk/media/5ndj32ll/ankle-range-of-motion-exercises-patient-advice-sheet.pdf",
+    "sourceIDs": [
+      "stretch-consensus",
+      "stretch-dose"
+    ],
+    "sideCount": 2,
+    "purpose": "A comfortable range option for shin and front of ankle.",
+    "evidenceNote": "The reference demonstrates this joint position. Muscle relevance is an anatomical interpretation; no trial establishes isolated lengthening or the best hold duration for this named muscle. Clinical treatment schedules are not copied into this practice.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "supported-ankle-inward-stretch",
+    "name": "Supported outer-ankle stretch",
+    "kind": "Stretch",
+    "focus": "Outer lower leg",
+    "targetIDs": [
+      "fibularis-longus",
+      "fibularis-brevis"
+    ],
+    "regions": [
+      "Lower legs"
+    ],
+    "instructions": "Sit with the foot supported across the other leg. Guide the sole gently inward until there is mild tension along the outside of the ankle. Keep the knee still. Do not push into an ankle roll or pain.",
+    "equipment": "None",
+    "referenceURL": "https://www.kentcht.nhs.uk/leaflet/peroneal-tendinopathy/",
+    "sourceIDs": [
+      "stretch-consensus",
+      "stretch-dose"
+    ],
+    "sideCount": 2,
+    "purpose": "A comfortable range option for outer lower leg.",
+    "evidenceNote": "Inward ankle movement can lengthen the evertor system but also stresses lateral ankle tissues. Avoid forced end range, especially after a sprain or with instability. This is not proof of an isolated fibularis stretch or a treatment prescription.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "finger-extension-stretch",
+    "name": "Supported finger-straightening stretch",
+    "kind": "Stretch",
+    "focus": "Finger flexors and palm",
+    "targetIDs": [],
+    "regions": [
+      "Hands",
+      "Forearms"
+    ],
+    "instructions": "Support the hand. With the other hand, gently straighten the fingers until they line up with the back of the hand. Keep pressure light; do not bend them backward beyond that line.",
+    "equipment": "None",
+    "referenceURL": "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/passive-stretches-wrist-fingers-thumb",
+    "sourceIDs": [
+      "stretch-consensus",
+      "stretch-dose"
+    ],
+    "sideCount": 2,
+    "purpose": "A comfortable range option for finger flexors and palm.",
+    "evidenceNote": "The reference demonstrates this joint position. Muscle relevance is an anatomical interpretation; no trial establishes isolated lengthening or the best hold duration for this named muscle. Clinical treatment schedules are not copied into this practice.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "finger-flexion-stretch",
+    "name": "Supported finger-bending stretch",
+    "kind": "Stretch",
+    "focus": "Finger extensors and hand range",
+    "targetIDs": [],
+    "regions": [
+      "Hands",
+      "Forearms"
+    ],
+    "instructions": "Support a finger around the joint you are moving. Gently guide it toward the palm, then release. Work one finger at a time and avoid twisting the joints.",
+    "equipment": "None",
+    "referenceURL": "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/passive-stretches-wrist-fingers-thumb",
+    "sourceIDs": [
+      "stretch-consensus",
+      "stretch-dose"
+    ],
+    "sideCount": 2,
+    "purpose": "A comfortable range option for finger extensors and hand range.",
+    "evidenceNote": "The reference demonstrates this joint position. Muscle relevance is an anatomical interpretation; no trial establishes isolated lengthening or the best hold duration for this named muscle. Clinical treatment schedules are not copied into this practice.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "thumb-opening-stretch",
+    "name": "Supported thumb-web stretch",
+    "kind": "Stretch",
+    "focus": "Thumb web space",
+    "targetIDs": [
+      "adductor-pollicis",
+      "flexor-pollicis-brevis",
+      "opponens-pollicis"
+    ],
+    "regions": [
+      "Hands"
+    ],
+    "instructions": "Rest the hand on a surface. Support the thumb and guide it gently away from the index finger. Use a small, comfortable opening without twisting or pulling the thumb tip.",
+    "equipment": "None",
+    "referenceURL": "https://www.cuh.nhs.uk/patient-information/hand-therapy-passive-thumb-exercises/",
+    "sourceIDs": [
+      "stretch-consensus",
+      "stretch-dose"
+    ],
+    "sideCount": 2,
+    "purpose": "A comfortable range option for thumb web space.",
+    "evidenceNote": "The reference demonstrates this joint position. Muscle relevance is an anatomical interpretation; no trial establishes isolated lengthening or the best hold duration for this named muscle. Clinical treatment schedules are not copied into this practice.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "thumb-across-palm-stretch",
+    "name": "Thumb-across-palm stretch",
+    "kind": "Stretch",
+    "focus": "Thumb extension and abduction tissues",
+    "targetIDs": [
+      "abductor-pollicis-brevis",
+      "abductor-pollicis-longus",
+      "extensor-pollicis-brevis",
+      "extensor-pollicis-longus"
+    ],
+    "regions": [
+      "Hands"
+    ],
+    "instructions": "Support the base of the thumb. Gently guide it across the palm toward the little finger, keeping its joints comfortable. Release rather than pressing it further into the palm.",
+    "equipment": "None",
+    "referenceURL": "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/passive-stretches-wrist-fingers-thumb",
+    "sourceIDs": [
+      "stretch-consensus",
+      "stretch-dose"
+    ],
+    "sideCount": 2,
+    "purpose": "A comfortable range option for thumb extension and abduction tissues.",
+    "evidenceNote": "The reference demonstrates this joint position. Muscle relevance is an anatomical interpretation; no trial establishes isolated lengthening or the best hold duration for this named muscle. Clinical treatment schedules are not copied into this practice.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "forearm-palm-up-stretch",
+    "name": "Forearm palm-up stretch",
+    "kind": "Stretch",
+    "focus": "Forearm pronators",
+    "targetIDs": [
+      "pronator-teres",
+      "pronator-quadratus"
+    ],
+    "regions": [
+      "Forearms"
+    ],
+    "instructions": "Keep your elbow close to your side and turn the palm upward. Hold at a comfortable stopping point with the wrist straight; do not twist through the hand to force more range.",
+    "equipment": "None",
+    "referenceURL": "https://www.royalwolverhampton.nhs.uk/wp-content/uploads/2025/05/Active_stretch_Stretching_the_forearm_to_get_the_palm_of_the_hand_upwards.pdf",
+    "sourceIDs": [
+      "stretch-consensus",
+      "stretch-dose"
+    ],
+    "sideCount": 2,
+    "purpose": "A comfortable range option for forearm pronators.",
+    "evidenceNote": "The reference demonstrates this joint position. Muscle relevance is an anatomical interpretation; no trial establishes isolated lengthening or the best hold duration for this named muscle. Clinical treatment schedules are not copied into this practice.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "forearm-palm-down-stretch",
+    "name": "Forearm palm-down stretch",
+    "kind": "Stretch",
+    "focus": "Forearm supination tissues",
+    "targetIDs": [
+      "supinator"
+    ],
+    "regions": [
+      "Forearms"
+    ],
+    "instructions": "Keep your elbow tucked in and turn the palm downward. Pause at a mild stretch while keeping the shoulder and wrist still. Release without pushing on the fingers.",
+    "equipment": "None",
+    "referenceURL": "https://www.uhsussex.nhs.uk/wp-content/uploads/2021/10/2078.2-virtual-hand-fracture-clinic-2024.pdf",
+    "sourceIDs": [
+      "stretch-consensus",
+      "stretch-dose"
+    ],
+    "sideCount": 2,
+    "purpose": "A comfortable range option for forearm supination tissues.",
+    "evidenceNote": "The reference demonstrates this joint position. Muscle relevance is an anatomical interpretation; no trial establishes isolated lengthening or the best hold duration for this named muscle. Clinical treatment schedules are not copied into this practice.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "levator-scapulae-stretch",
+    "name": "Gentle levator scapulae stretch",
+    "kind": "Stretch",
+    "focus": "Back and side of neck",
+    "targetIDs": [
+      "levator-scapulae"
+    ],
+    "regions": [
+      "Neck",
+      "Back"
+    ],
+    "instructions": "Sit with one hand resting under your thigh. Gently turn your face away from that side and look down toward the opposite armpit. Keep both shoulders relaxed; do not pull your head with your hand.",
+    "equipment": "None",
+    "referenceURL": "https://www.cuh.nhs.uk/patient-information/neck-exercises-and-advice/",
+    "sourceIDs": [
+      "stretch-consensus",
+      "stretch-dose"
+    ],
+    "sideCount": 2,
+    "purpose": "A comfortable range option for back and side of neck.",
+    "evidenceNote": "The reference demonstrates this joint position. Muscle relevance is an anatomical interpretation; no trial establishes isolated lengthening or the best hold duration for this named muscle. Clinical treatment schedules are not copied into this practice.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "upper-back-reach-stretch",
+    "name": "Upper-back reach stretch",
+    "kind": "Stretch",
+    "focus": "Between the shoulder blades",
+    "targetIDs": [
+      "rhomboid-major",
+      "rhomboid-minor",
+      "middle-trapezius"
+    ],
+    "regions": [
+      "Back"
+    ],
+    "instructions": "Reach both arms forward at chest height with hands together. Let the shoulder blades move apart while the neck stays relaxed. Hold a mild upper-back stretch without forcing a rounded lower back.",
+    "equipment": "None",
+    "referenceURL": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/",
+    "sourceIDs": [
+      "stretch-consensus",
+      "stretch-dose"
+    ],
+    "sideCount": 1,
+    "purpose": "A comfortable range option for between the shoulder blades.",
+    "evidenceNote": "The reference demonstrates this joint position. Muscle relevance is an anatomical interpretation; no trial establishes isolated lengthening or the best hold duration for this named muscle. Clinical treatment schedules are not copied into this practice.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "gentle-abdominal-stretch",
+    "name": "Supported abdominal stretch",
+    "kind": "Stretch",
+    "focus": "Front of trunk",
+    "targetIDs": [
+      "rectus-abdominis"
+    ],
+    "regions": [
+      "Trunk"
+    ],
+    "instructions": "Lie on your front and rest on your forearms. Lift the chest only as far as comfortable while the hips stay supported. Breathe normally; stop if pressure moves into the lower back.",
+    "equipment": "None",
+    "referenceURL": "https://www.torbayandsouthdevon.nhs.uk/uploads/stretches.pdf",
+    "sourceIDs": [
+      "stretch-consensus",
+      "stretch-dose"
+    ],
+    "sideCount": 1,
+    "purpose": "A comfortable range option for front of trunk.",
+    "evidenceNote": "The reference demonstrates this joint position. Muscle relevance is an anatomical interpretation; no trial establishes isolated lengthening or the best hold duration for this named muscle. Clinical treatment schedules are not copied into this practice.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "lying-trunk-rotation-stretch",
+    "name": "Supported trunk-rotation stretch",
+    "kind": "Stretch",
+    "focus": "Sides of trunk and lower back",
+    "targetIDs": [
+      "external-abdominal-oblique",
+      "internal-abdominal-oblique",
+      "quadratus-lumborum"
+    ],
+    "regions": [
+      "Trunk"
+    ],
+    "instructions": "Lie on your back with knees bent and feet together. Let the knees move a small distance to one side while both shoulders stay supported. Pause comfortably, return and change sides.",
+    "equipment": "None",
+    "referenceURL": "https://www.torbayandsouthdevon.nhs.uk/uploads/stretches.pdf",
+    "sourceIDs": [
+      "stretch-consensus",
+      "stretch-dose"
+    ],
+    "sideCount": 2,
+    "purpose": "A comfortable range option for sides of trunk and lower back.",
+    "evidenceNote": "The reference demonstrates this joint position. Muscle relevance is an anatomical interpretation; no trial establishes isolated lengthening or the best hold duration for this named muscle. Clinical treatment schedules are not copied into this practice.",
+    "specificSourceIDs": []
+  },
+  {
+    "id": "hamstring-contract-relax",
+    "name": "Self-assisted hamstring contract–relax",
+    "kind": "Contract–relax",
+    "focus": "Hamstring flexibility",
+    "targetIDs": [
+      "long-head-of-biceps-femoris",
+      "short-head-of-biceps-femoris",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "regions": [
+      "Thighs"
+    ],
+    "instructions": "Lie on your back and support one raised thigh or foot with your hands or a strap. Find a mild hamstring stretch. Gently press the leg away into the support without allowing movement for 6 seconds. Release the effort for about 5 seconds, then settle into a comfortable stretch for 10 seconds. Try two cycles, then change sides. Keep breathing; use light pressure and never force a deeper position.",
+    "equipment": "Mat; optional comfortable strap",
+    "referenceURL": "https://www.youtube.com/watch?v=5Wi5d2T7JK0",
+    "sourceIDs": [
+      "hamstring-dose-2026",
+      "stretch-methods"
+    ],
+    "specificSourceIDs": [
+      "hamstring-dose-2026"
+    ],
+    "sideCount": 2,
+    "purpose": "Explore hamstring range with gentle contraction followed by relaxation. This is an optional alternative to the static hold, not additional required work.",
+    "evidenceNote": "PNF can improve range, but this particular technique and timer are not established as an optimal protocol.",
+    "videoURL": "https://www.youtube.com/watch?v=5Wi5d2T7JK0",
+    "videoNote": "BSR Physical Therapy · Shows the strap-assisted version. Use gentle pressure. The video demonstrates technique; it does not prove the timer is optimal."
+  }
+]

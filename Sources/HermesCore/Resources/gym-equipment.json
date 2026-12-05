@@ -1,0 +1,1846 @@
+[
+  {
+    "id": "dumbbells",
+    "name": "Dumbbells",
+    "group": "Free weights",
+    "detail": "One pair or a full rack. Many exercises, one item.",
+    "exerciseIDs": [
+      "goblet-squat",
+      "db-bench",
+      "db-floor-press",
+      "incline-db",
+      "db-row",
+      "db-rdl",
+      "lateral-raise",
+      "rear-fly",
+      "db-curl",
+      "db-triceps",
+      "db-calf",
+      "overhead-press",
+      "single-arm-floor-press",
+      "db-fly",
+      "seated-db-press",
+      "db-front-raise",
+      "scaption",
+      "chest-supported-rear-fly",
+      "chest-supported-row",
+      "db-pullover",
+      "db-shrug",
+      "prone-y-raise",
+      "supine-serratus-punch",
+      "side-lying-external-rotation",
+      "incline-db-curl",
+      "preacher-curl",
+      "concentration-curl",
+      "hammer-curl",
+      "reverse-curl",
+      "lying-db-extension",
+      "db-kickback",
+      "wrist-curl",
+      "reverse-wrist-curl",
+      "forearm-pronation",
+      "forearm-supination",
+      "wrist-radial-deviation",
+      "db-stepup",
+      "reverse-lunge",
+      "rear-foot-elevated-split-squat",
+      "single-leg-rdl",
+      "db-hip-thrust",
+      "seated-db-calf-raise",
+      "decline-db-press",
+      "db-bent-row"
+    ],
+    "provides": [
+      "Dumbbells"
+    ],
+    "referenceIDs": [
+      "rogue"
+    ],
+    "imageID": "dumbbells",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "barbell",
+    "name": "Barbell & plates",
+    "group": "Free weights",
+    "detail": "A straight bar, plates and collars. Rack chosen separately.",
+    "exerciseIDs": [
+      "squat",
+      "bench-press",
+      "barbell-rdl",
+      "hip-thrust",
+      "incline-barbell",
+      "barbell-overhead-press",
+      "barbell-row",
+      "barbell-shrug",
+      "barbell-curl",
+      "close-grip-bench",
+      "front-squat",
+      "barbell-good-morning",
+      "landmine-row",
+      "landmine-press",
+      "landmine-squat"
+    ],
+    "provides": [
+      "Barbell & rack"
+    ],
+    "referenceIDs": [
+      "rogue"
+    ],
+    "imageID": "barbell",
+    "aliases": "olympic straight bar weights curls deadlift",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "kettlebells",
+    "name": "Kettlebells",
+    "group": "Free weights",
+    "detail": "Cast bells with handles; fixed or adjustable.",
+    "exerciseIDs": [
+      "kettlebell-goblet-squat",
+      "kettlebell-rdl",
+      "kettlebell-press",
+      "kettlebell-row"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "functional"
+    ],
+    "imageID": "kettlebells",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "ez-bar",
+    "name": "EZ curl bar & plates",
+    "group": "Free weights",
+    "detail": "Angled grip bar, plates and collars.",
+    "exerciseIDs": [
+      "ez-curl",
+      "ez-lying-extension",
+      "ez-preacher-curl"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "rogue"
+    ],
+    "imageID": "ez-bar",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "trap-bar",
+    "name": "Trap / hex bar & plates",
+    "group": "Free weights",
+    "detail": "A hexagonal or open frame with side handles.",
+    "exerciseIDs": [
+      "trap-bar-deadlift",
+      "trap-bar-shrug"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "rogue"
+    ],
+    "imageID": "trap-bar",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "power-rack",
+    "name": "Squat rack / stands",
+    "group": "Benches & racks",
+    "detail": "Uprights, bar catches and safeties. Add your bar and bench.",
+    "exerciseIDs": [
+      "squat",
+      "bench-press",
+      "incline-barbell",
+      "barbell-overhead-press",
+      "close-grip-bench",
+      "front-squat",
+      "barbell-good-morning"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "rogue"
+    ],
+    "imageID": "barbell-rack",
+    "aliases": "power rack half rack cage squat stands",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "bench",
+    "name": "Adjustable bench",
+    "group": "Benches & racks",
+    "detail": "Flat and incline support. No bar or dumbbells included.",
+    "exerciseIDs": [
+      "bench-press",
+      "db-bench",
+      "incline-db",
+      "db-row",
+      "hip-thrust",
+      "incline-barbell",
+      "incline-pushup",
+      "db-fly",
+      "seated-db-press",
+      "chest-supported-rear-fly",
+      "chest-supported-row",
+      "db-pullover",
+      "prone-y-raise",
+      "supported-scapular-depression",
+      "incline-db-curl",
+      "preacher-curl",
+      "concentration-curl",
+      "lying-db-extension",
+      "db-kickback",
+      "close-grip-bench",
+      "wrist-curl",
+      "reverse-wrist-curl",
+      "db-stepup",
+      "bodyweight-stepup",
+      "rear-foot-elevated-split-squat",
+      "band-knee-extension",
+      "db-hip-thrust",
+      "seated-hip-external-rotation",
+      "seated-knee-raise",
+      "seated-db-calf-raise",
+      "ez-lying-extension",
+      "smith-bench-press",
+      "smith-incline-press",
+      "cable-leg-extension"
+    ],
+    "provides": [
+      "Bench"
+    ],
+    "referenceIDs": [
+      "benches"
+    ],
+    "imageID": "bench",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "flat-bench",
+    "name": "Flat bench",
+    "group": "Benches & racks",
+    "detail": "A fixed flat pad. Does not provide an incline.",
+    "exerciseIDs": [
+      "bench-press",
+      "db-bench",
+      "db-row",
+      "hip-thrust",
+      "incline-pushup",
+      "db-fly",
+      "db-pullover",
+      "supported-scapular-depression",
+      "concentration-curl",
+      "lying-db-extension",
+      "db-kickback",
+      "close-grip-bench",
+      "wrist-curl",
+      "reverse-wrist-curl",
+      "db-stepup",
+      "bodyweight-stepup",
+      "rear-foot-elevated-split-squat",
+      "band-knee-extension",
+      "db-hip-thrust",
+      "seated-hip-external-rotation",
+      "seated-knee-raise",
+      "seated-db-calf-raise",
+      "ez-lying-extension",
+      "smith-bench-press",
+      "cable-leg-extension"
+    ],
+    "provides": [
+      "Bench"
+    ],
+    "referenceIDs": [
+      "benches"
+    ],
+    "imageID": "flat-bench",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "decline-bench",
+    "name": "Decline bench",
+    "group": "Benches & racks",
+    "detail": "A sloping bench with secure ankle rollers.",
+    "exerciseIDs": [
+      "decline-db-press",
+      "decline-curlup"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "benches"
+    ],
+    "imageID": "decline-bench",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "preacher-bench",
+    "name": "Preacher bench",
+    "group": "Benches & racks",
+    "detail": "A seat and sloped elbow pad; bring a bar or dumbbell.",
+    "exerciseIDs": [
+      "preacher-curl",
+      "ez-preacher-curl"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "benches"
+    ],
+    "imageID": "preacher-bench",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "cable",
+    "name": "Dual adjustable cable station",
+    "group": "Cables",
+    "detail": "Two height-adjustable pulleys and hand grips. Extra attachments chosen separately.",
+    "exerciseIDs": [
+      "cable-lateral",
+      "face-pull",
+      "cable-curl",
+      "triceps",
+      "cable-fly",
+      "incline-cable-fly",
+      "cable-front-raise",
+      "cable-rear-fly",
+      "single-arm-cable-row",
+      "single-arm-pulldown",
+      "straight-arm-pulldown",
+      "cable-shrug",
+      "cable-y-raise",
+      "cable-external-rotation",
+      "cable-internal-rotation",
+      "rope-hammer-curl",
+      "rope-pushdown",
+      "overhead-cable-extension",
+      "single-arm-cable-extension",
+      "cable-pullthrough",
+      "cable-kickback",
+      "cable-hip-abduction",
+      "cable-hip-adduction",
+      "cable-crunch",
+      "pallof-press",
+      "cable-woodchop",
+      "cable-leg-curl",
+      "cable-leg-extension",
+      "cable-hip-flexion",
+      "single-arm-cable-fly"
+    ],
+    "provides": [
+      "Cable station"
+    ],
+    "referenceIDs": [
+      "adjustable-cable"
+    ],
+    "imageID": "cable",
+    "aliases": "functional trainer cable crossover adjustable pulley dual adjustable cable DAP chest flies fly abs abdominal",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "single-cable",
+    "name": "Single adjustable cable column",
+    "group": "Cables",
+    "detail": "One height-adjustable pulley and hand grip. Extra attachments chosen separately.",
+    "exerciseIDs": [
+      "cable-lateral",
+      "face-pull",
+      "cable-curl",
+      "triceps",
+      "cable-front-raise",
+      "single-arm-cable-row",
+      "single-arm-pulldown",
+      "straight-arm-pulldown",
+      "cable-shrug",
+      "cable-external-rotation",
+      "cable-internal-rotation",
+      "rope-hammer-curl",
+      "rope-pushdown",
+      "overhead-cable-extension",
+      "single-arm-cable-extension",
+      "cable-pullthrough",
+      "cable-kickback",
+      "cable-hip-abduction",
+      "cable-hip-adduction",
+      "cable-crunch",
+      "pallof-press",
+      "cable-woodchop",
+      "cable-leg-curl",
+      "cable-leg-extension",
+      "cable-hip-flexion",
+      "single-arm-cable-fly"
+    ],
+    "provides": [
+      "Cable station"
+    ],
+    "referenceIDs": [
+      "adjustable-cable"
+    ],
+    "imageID": "single-cable",
+    "aliases": "cable tower adjustable pulley abs abdominal one arm fly",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "cable-rope",
+    "name": "Cable rope attachment",
+    "group": "Attachments",
+    "detail": "Two rope ends for triceps, face pulls and cable crunches.",
+    "exerciseIDs": [
+      "face-pull",
+      "rope-hammer-curl",
+      "rope-pushdown",
+      "overhead-cable-extension",
+      "cable-pullthrough",
+      "cable-crunch"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "cable-attachments"
+    ],
+    "imageID": "cable-rope",
+    "aliases": "tricep rope abs abdominal crunch attachment",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "cable-bar",
+    "name": "Short cable bar",
+    "group": "Attachments",
+    "detail": "A straight or angled bar with a central cable eyelet.",
+    "exerciseIDs": [
+      "cable-curl",
+      "triceps",
+      "straight-arm-pulldown",
+      "cable-shrug"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "cable-attachments"
+    ],
+    "imageID": "cable-bar",
+    "aliases": "straight cable curl bar angled ez triceps pushdown attachment",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "ankle-cuff",
+    "name": "Cable ankle cuff",
+    "group": "Attachments",
+    "detail": "A secure padded cuff for leg curls, extensions and hip work.",
+    "exerciseIDs": [
+      "cable-kickback",
+      "cable-hip-abduction",
+      "cable-hip-adduction",
+      "cable-leg-curl",
+      "cable-leg-extension",
+      "cable-hip-flexion"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "ankle-cuff"
+    ],
+    "imageID": "ankle-cuff",
+    "aliases": "ankle strap leg strap knee flexion extension quadriceps hamstrings glutes attachment",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "cable-ab-strap",
+    "name": "Cable ab-crunch strap",
+    "group": "Attachments",
+    "detail": "Long paired forearm loops attached to a high pulley.",
+    "exerciseIDs": [
+      "cable-crunch"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "ab-strap"
+    ],
+    "imageID": "cable-ab-strap",
+    "aliases": "abs abdominal crunch strap harness cable attachment",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "lat-pulldown",
+    "name": "Lat pulldown machine",
+    "group": "Cables",
+    "detail": "Overhead cable, seat and thigh restraint.",
+    "exerciseIDs": [
+      "pulldown",
+      "neutral-pulldown"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "lat-pulldown",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "seated-row",
+    "name": "Low cable row station",
+    "group": "Cables",
+    "detail": "Seat, footplates and low pulley.",
+    "exerciseIDs": [
+      "cable-row",
+      "wide-cable-row"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "seated-row",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "chest-supported-row",
+    "name": "Chest-supported T-bar machine",
+    "group": "Upper machines",
+    "detail": "Angled chest pad with a rowing lever.",
+    "exerciseIDs": [
+      "chest-supported-machine-row",
+      "tbar-wide-row"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "chest-supported-row",
+    "aliases": "t bar row supported back rear deltoids posterior delts",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "selectorized-row",
+    "name": "Seated row machine",
+    "group": "Upper machines",
+    "detail": "A seat, chest pad and pin-loaded rowing arms.",
+    "exerciseIDs": [
+      "machine-row",
+      "wide-machine-row"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "selectorized-row",
+    "aliases": "supported row rear delts deltoids rhomboids upper back",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "iso-row",
+    "name": "Independent-arm row machine",
+    "group": "Upper machines",
+    "detail": "Chest support and separate rowing arms.",
+    "exerciseIDs": [
+      "iso-lateral-row",
+      "iso-lateral-wide-row"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "prime-row",
+      "hammer"
+    ],
+    "imageID": "iso-row",
+    "aliases": "plate loaded iso lateral hammer strength prime extreme row supported rear delts",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "high-row",
+    "name": "High-row machine",
+    "group": "Upper machines",
+    "detail": "Seated diagonal pull from high handles.",
+    "exerciseIDs": [
+      "machine-high-row"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "high-row"
+    ],
+    "imageID": "high-row",
+    "aliases": "iso lateral high row upper back rear deltoids lats",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "low-row",
+    "name": "Low-row lever machine",
+    "group": "Upper machines",
+    "detail": "Independent arms pull from a low starting position.",
+    "exerciseIDs": [
+      "machine-low-row"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "low-row",
+    "aliases": "iso lateral low row lat back",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "chest-press",
+    "name": "Chest press machine",
+    "group": "Upper machines",
+    "detail": "A seated horizontal press.",
+    "exerciseIDs": [
+      "chest-press"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "chest-press",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "incline-press",
+    "name": "Incline press machine",
+    "group": "Upper machines",
+    "detail": "Supported handles press upward and forward.",
+    "exerciseIDs": [
+      "incline-machine"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "incline-press",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "decline-press",
+    "name": "Decline press machine",
+    "group": "Upper machines",
+    "detail": "A supported downward-forward pressing path.",
+    "exerciseIDs": [
+      "decline-machine-press"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "decline-press",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "shoulder-press",
+    "name": "Shoulder press machine",
+    "group": "Upper machines",
+    "detail": "Supported overhead pressing arms.",
+    "exerciseIDs": [
+      "machine-shoulder-press"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "shoulder-press",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "pec-deck",
+    "name": "Pec / rear-delt combination",
+    "group": "Upper machines",
+    "detail": "One machine with both fly directions.",
+    "exerciseIDs": [
+      "pec-deck",
+      "reverse-pec-deck"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "peck-back",
+      "selectorized"
+    ],
+    "imageID": "pec-deck",
+    "aliases": "reverse pec deck rear deltoid fly butterfly",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "pec-fly",
+    "name": "Chest fly machine",
+    "group": "Upper machines",
+    "detail": "Chest fly only. Rear-delt mode is not assumed.",
+    "exerciseIDs": [
+      "pec-deck"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "pec-deck",
+    "aliases": "pec deck butterfly chest flies pectoral",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "rear-delt",
+    "name": "Rear-delt fly machine",
+    "group": "Upper machines",
+    "detail": "Face the chest pad and open the arms.",
+    "exerciseIDs": [
+      "reverse-pec-deck"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "peck-back",
+      "selectorized"
+    ],
+    "imageID": "pec-deck",
+    "aliases": "posterior deltoid reverse pec deck reverse fly shoulder back",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "lateral-raise",
+    "name": "Lateral raise machine",
+    "group": "Upper machines",
+    "detail": "Pads or handles lift the arms sideways.",
+    "exerciseIDs": [
+      "machine-lateral-raise"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "lateral-raise",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "pullover-machine",
+    "name": "Pullover machine",
+    "group": "Upper machines",
+    "detail": "Overhead elbow pads move down in an arc.",
+    "exerciseIDs": [
+      "machine-pullover"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "pullover-machine",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "machine-curl",
+    "name": "Biceps curl machine",
+    "group": "Upper machines",
+    "detail": "Elbow pad and resisted curling lever.",
+    "exerciseIDs": [
+      "machine-curl"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "machine-curl",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "triceps-machine",
+    "name": "Triceps extension machine",
+    "group": "Upper machines",
+    "detail": "Upper-arm pad and elbow-extension handles.",
+    "exerciseIDs": [
+      "machine-triceps-extension"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "triceps-machine",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "dip-bars",
+    "name": "Parallel dip bars",
+    "group": "Functional",
+    "detail": "Two fixed bars. No assistance mechanism.",
+    "exerciseIDs": [
+      "parallel-bar-dip"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "rogue"
+    ],
+    "imageID": "dip-bars",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "assisted-dip",
+    "name": "Assisted dip / pull-up machine",
+    "group": "Upper machines",
+    "detail": "Counterweighted knee platform and handles.",
+    "exerciseIDs": [
+      "assisted-pullup",
+      "assisted-dip"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "assisted-dip",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "dip-machine",
+    "name": "Seated dip machine",
+    "group": "Upper machines",
+    "detail": "Press-down levers beside a supported seat.",
+    "exerciseIDs": [
+      "seated-machine-dip"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "dip-machine",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "shrug-machine",
+    "name": "Shrug / deadlift lever machine",
+    "group": "Upper machines",
+    "detail": "Low side handles and plate-loaded lifting arms.",
+    "exerciseIDs": [
+      "machine-shrug"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "shrug-machine",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "ab-machine",
+    "name": "Abdominal crunch machine",
+    "group": "Upper machines",
+    "detail": "Seated support with a resisted forward curl.",
+    "exerciseIDs": [
+      "machine-crunch"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "ab-machine",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "rotary-torso",
+    "name": "Torso rotation machine",
+    "group": "Upper machines",
+    "detail": "Seated or kneeling hip restraint and rotation handles.",
+    "exerciseIDs": [
+      "machine-torso-rotation"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "rotary-torso",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "lumbar-machine",
+    "name": "Seated back-extension machine",
+    "group": "Upper machines",
+    "detail": "Pelvis restraint and a padded back lever.",
+    "exerciseIDs": [
+      "machine-lumbar-extension"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "lumbar-machine",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "leg-press",
+    "name": "Angled leg press",
+    "group": "Lower machines",
+    "detail": "A guided sled with a broad footplate.",
+    "exerciseIDs": [
+      "leg-press",
+      "calf-raise"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "leg-press",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "horizontal-leg-press",
+    "name": "Seated horizontal leg press",
+    "group": "Lower machines",
+    "detail": "Seated pressing along a horizontal rail.",
+    "exerciseIDs": [
+      "horizontal-leg-press",
+      "horizontal-press-calf"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "horizontal-leg-press",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "leg-extension",
+    "name": "Leg extension machine",
+    "group": "Lower machines",
+    "detail": "Straighten the knees against a shin roller. Targets quadriceps.",
+    "exerciseIDs": [
+      "leg-extension",
+      "single-leg-extension"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "leg-extension",
+    "aliases": "quadriceps quads knee extension front thigh",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "leg-curl",
+    "name": "Seated leg curl machine",
+    "group": "Lower machines",
+    "detail": "Bend the knees against an ankle roller. Targets hamstrings.",
+    "exerciseIDs": [
+      "leg-curl",
+      "single-leg-seated-curl"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "leg-curl",
+    "aliases": "hamstrings knee flexion back thigh",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "leg-extension-curl",
+    "name": "Leg extension / curl combination",
+    "group": "Lower machines",
+    "detail": "One adjustable machine for quadriceps and hamstrings.",
+    "exerciseIDs": [
+      "leg-curl",
+      "leg-extension",
+      "single-leg-extension",
+      "single-leg-seated-curl"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "dual-leg"
+    ],
+    "imageID": "leg-extension-curl",
+    "aliases": "dual leg extension curl flexion hamstrings quadriceps quads",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "lying-leg-curl",
+    "name": "Lying leg curl machine",
+    "group": "Lower machines",
+    "detail": "Prone support and resisted ankle roller.",
+    "exerciseIDs": [
+      "lying-leg-curl"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "lying-leg-curl",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "standing-leg-curl",
+    "name": "Standing leg curl machine",
+    "group": "Lower machines",
+    "detail": "Support pad and single-leg ankle roller.",
+    "exerciseIDs": [
+      "standing-leg-curl"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "panatta"
+    ],
+    "imageID": "standing-leg-curl",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "kneeling-leg-curl",
+    "name": "Kneeling leg curl machine",
+    "group": "Lower machines",
+    "detail": "Knee and chest pads support one-leg curls.",
+    "exerciseIDs": [
+      "kneeling-leg-curl"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "kneeling-leg-curl",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "hip-machine",
+    "name": "Hip abductor / adductor combination",
+    "group": "Lower machines",
+    "detail": "One adjustable machine with both in and out modes.",
+    "exerciseIDs": [
+      "hip-abduction-machine",
+      "hip-adduction-machine"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "hip-machine",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "hip-abductor",
+    "name": "Seated hip abductor machine",
+    "group": "Lower machines",
+    "detail": "Outer-thigh pads resist pushing out.",
+    "exerciseIDs": [
+      "hip-abduction-machine"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "hip-machine",
+    "aliases": "outer hips glute medius",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "hip-adductor",
+    "name": "Seated hip adductor machine",
+    "group": "Lower machines",
+    "detail": "Inner-thigh pads resist bringing legs together.",
+    "exerciseIDs": [
+      "hip-adduction-machine"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "hip-machine",
+    "aliases": "inner thigh groin",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "standing-abductor",
+    "name": "Standing hip abductor machine",
+    "group": "Lower machines",
+    "detail": "Standing pads and platforms for pushing outward.",
+    "exerciseIDs": [
+      "standing-machine-abduction"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "panatta"
+    ],
+    "imageID": "standing-abductor",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "multi-hip",
+    "name": "Multi-hip machine",
+    "group": "Lower machines",
+    "detail": "An adjustable rotating thigh roller for four hip actions.",
+    "exerciseIDs": [
+      "multi-hip-extension",
+      "multi-hip-flexion",
+      "multi-hip-abduction",
+      "multi-hip-adduction"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "panatta-hip"
+    ],
+    "imageID": "multi-hip",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "glute-kickback",
+    "name": "Glute kickback machine",
+    "group": "Lower machines",
+    "detail": "Torso support and a rearward-moving footplate.",
+    "exerciseIDs": [
+      "machine-kickback"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "selectorized"
+    ],
+    "imageID": "glute-kickback",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "hip-thrust",
+    "name": "Hip thrust machine",
+    "group": "Lower machines",
+    "detail": "Upper-back support, hip pad or belt, and footplate.",
+    "exerciseIDs": [
+      "machine-hip-thrust"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer",
+      "panatta"
+    ],
+    "imageID": "hip-thrust",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "hack-squat",
+    "name": "Hack squat machine",
+    "group": "Lower machines",
+    "detail": "Back support and shoulder pads on inclined rails.",
+    "exerciseIDs": [
+      "hack-squat"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hack-squat"
+    ],
+    "imageID": "hack-squat",
+    "aliases": "hack squat sled linear squat quads quadriceps",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "pendulum-squat",
+    "name": "Pendulum squat machine",
+    "group": "Lower machines",
+    "detail": "Shoulder yoke swings over a large angled platform.",
+    "exerciseIDs": [
+      "pendulum-squat"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "pendulum-squat",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "belt-squat",
+    "name": "Belt squat machine",
+    "group": "Lower machines",
+    "detail": "Clip a hip belt to the chain or cable between your feet.",
+    "exerciseIDs": [
+      "belt-squat"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "belt-squat",
+      "hammer"
+    ],
+    "imageID": "belt-squat",
+    "aliases": "chain squat hip belt squat rhino platform squat attachment clip",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "v-squat",
+    "name": "Lever / V-squat machine",
+    "group": "Lower machines",
+    "detail": "Standing shoulder yoke on a pivoting lever.",
+    "exerciseIDs": [
+      "v-squat"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "v-squat",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "smith",
+    "name": "Smith machine",
+    "group": "Benches & racks",
+    "detail": "Guided bar, catches and plates. Add a bench for pressing.",
+    "exerciseIDs": [
+      "smith-squat",
+      "smith-bench-press",
+      "smith-incline-press",
+      "smith-rdl",
+      "smith-shrug"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "smith",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "back-extension",
+    "name": "Back-extension bench",
+    "group": "Benches & racks",
+    "detail": "Angled hip pads and ankle support.",
+    "exerciseIDs": [
+      "back-extension-hip",
+      "back-extension-controlled"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "benches"
+    ],
+    "imageID": "back-extension",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "reverse-hyper",
+    "name": "Reverse-hyper machine",
+    "group": "Lower machines",
+    "detail": "High torso pad with a suspended leg-resistance arm.",
+    "exerciseIDs": [
+      "reverse-hyper"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "rogue",
+      "panatta"
+    ],
+    "imageID": "reverse-hyper",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "ghd",
+    "name": "Glute-ham developer",
+    "group": "Benches & racks",
+    "detail": "Rounded hip pads and adjustable ankle rollers.",
+    "exerciseIDs": [
+      "ghd-curl",
+      "ghd-hip-extension"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "rogue"
+    ],
+    "imageID": "ghd",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "nordic-bench",
+    "name": "Nordic curl bench",
+    "group": "Benches & racks",
+    "detail": "Low knee pad and firm ankle restraint.",
+    "exerciseIDs": [
+      "nordic-curl"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "rogue"
+    ],
+    "imageID": "nordic-bench",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "sissy-bench",
+    "name": "Sissy squat bench",
+    "group": "Benches & racks",
+    "detail": "Standing footplate, calf pad and ankle rollers.",
+    "exerciseIDs": [
+      "supported-sissy-squat"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "panatta"
+    ],
+    "imageID": "sissy-bench",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "calf-raise",
+    "name": "Seated calf machine",
+    "group": "Lower machines",
+    "detail": "Seat, thigh pad and toe platform.",
+    "exerciseIDs": [
+      "seated-calf-raise"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "calf-raise",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "standing-calf",
+    "name": "Standing calf machine",
+    "group": "Lower machines",
+    "detail": "Shoulder yoke and raised toe platform.",
+    "exerciseIDs": [
+      "machine-standing-calf"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "standing-calf",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "donkey-calf",
+    "name": "Donkey calf machine",
+    "group": "Lower machines",
+    "detail": "Torso support, hip pad and toe platform.",
+    "exerciseIDs": [
+      "donkey-calf-raise"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "panatta"
+    ],
+    "imageID": "donkey-calf",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "tibialis",
+    "name": "Tibialis machine",
+    "group": "Lower machines",
+    "detail": "Foot lever for pulling the toes upward.",
+    "exerciseIDs": [
+      "machine-tibialis-raise"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "hammer"
+    ],
+    "imageID": "tibialis",
+    "aliases": "",
+    "recordsLoadSeparately": true,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "pullup-bar",
+    "name": "Pull-up bar",
+    "group": "Functional",
+    "detail": "A fixed overhead bar or tower.",
+    "exerciseIDs": [
+      "pull-up",
+      "chin-up",
+      "neutral-pullup",
+      "scapular-pullup"
+    ],
+    "provides": [
+      "Pull-up bar"
+    ],
+    "referenceIDs": [
+      "rogue"
+    ],
+    "imageID": "pullup-bar",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "bands",
+    "name": "Resistance bands",
+    "group": "Functional",
+    "detail": "Loops or tubes, with a suitable secure anchor.",
+    "exerciseIDs": [
+      "band-row",
+      "band-curl",
+      "band-biceps",
+      "band-chest-press",
+      "band-shoulder-press",
+      "band-lateral-raise",
+      "band-pull-apart",
+      "band-straight-arm-pulldown",
+      "band-external-rotation",
+      "band-internal-rotation",
+      "band-triceps-extension",
+      "band-wrist-flexion",
+      "band-wrist-extension",
+      "band-ulnar-deviation",
+      "finger-opening",
+      "band-knee-extension",
+      "band-kickback",
+      "band-side-step",
+      "standing-band-abduction",
+      "band-clamshell",
+      "seated-hip-external-rotation",
+      "standing-band-adduction",
+      "standing-band-march",
+      "band-pallof-press",
+      "band-dorsiflexion",
+      "band-ankle-inversion",
+      "band-ankle-eversion"
+    ],
+    "provides": [
+      "Resistance bands"
+    ],
+    "referenceIDs": [
+      "functional"
+    ],
+    "imageID": "bands",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "landmine",
+    "name": "Landmine attachment",
+    "group": "Functional",
+    "detail": "A secure pivot socket. Add a barbell and plates.",
+    "exerciseIDs": [
+      "landmine-row",
+      "landmine-press",
+      "landmine-squat"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "rogue"
+    ],
+    "imageID": "landmine",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "step-box",
+    "name": "Step / plyometric box",
+    "group": "Functional",
+    "detail": "A stable non-slip platform, at a suitable height.",
+    "exerciseIDs": [
+      "incline-pushup",
+      "db-stepup",
+      "bodyweight-stepup"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "functional"
+    ],
+    "imageID": "step-box",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "suspension",
+    "name": "Suspension trainer",
+    "group": "Functional",
+    "detail": "Two adjustable straps with handles and a rated anchor.",
+    "exerciseIDs": [
+      "suspension-row",
+      "suspension-pushup"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "functional"
+    ],
+    "imageID": "suspension",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "rings",
+    "name": "Gymnastic rings",
+    "group": "Functional",
+    "detail": "Two rings with straps and a rated overhead anchor.",
+    "exerciseIDs": [
+      "ring-row",
+      "ring-pushup"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "rogue"
+    ],
+    "imageID": "rings",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "stability-ball",
+    "name": "Stability ball",
+    "group": "Functional",
+    "detail": "A properly inflated exercise ball.",
+    "exerciseIDs": [
+      "ball-leg-curl"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "functional"
+    ],
+    "imageID": "stability-ball",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "sliders",
+    "name": "Exercise sliders",
+    "group": "Functional",
+    "detail": "Two gliding discs on a compatible floor.",
+    "exerciseIDs": [
+      "slider-leg-curl"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "functional"
+    ],
+    "imageID": "sliders",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "ab-wheel",
+    "name": "Ab wheel",
+    "group": "Functional",
+    "detail": "A rolling wheel with handles on both sides.",
+    "exerciseIDs": [
+      "kneeling-ab-rollout"
+    ],
+    "provides": [],
+    "referenceIDs": [
+      "rogue"
+    ],
+    "imageID": "ab-wheel",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": null,
+    "cardioAreas": []
+  },
+  {
+    "id": "cardio-rower",
+    "name": "Rowing ergometer",
+    "group": "Cardio",
+    "detail": "Sliding seat and flywheel. Used for cardio.",
+    "exerciseIDs": [],
+    "provides": [],
+    "referenceIDs": [
+      "erg"
+    ],
+    "imageID": "cardio-rower",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": "Rowing",
+    "cardioAreas": [
+      "Quads",
+      "Glutes",
+      "Hamstrings",
+      "Back",
+      "Arms",
+      "Trunk"
+    ]
+  },
+  {
+    "id": "air-bike",
+    "name": "Air / assault bike",
+    "group": "Cardio",
+    "detail": "Fan wheel, pedals and moving arm handles.",
+    "exerciseIDs": [],
+    "provides": [],
+    "referenceIDs": [
+      "cardio"
+    ],
+    "imageID": "air-bike",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": "Assault / air bike",
+    "cardioAreas": [
+      "Legs",
+      "Shoulders",
+      "Arms",
+      "Trunk"
+    ]
+  },
+  {
+    "id": "stationary-bike",
+    "name": "Stationary bike",
+    "group": "Cardio",
+    "detail": "Upright or indoor cycling bike.",
+    "exerciseIDs": [],
+    "provides": [],
+    "referenceIDs": [
+      "cardio"
+    ],
+    "imageID": "stationary-bike",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": "Cycling",
+    "cardioAreas": [
+      "Quads",
+      "Glutes",
+      "Calves"
+    ]
+  },
+  {
+    "id": "treadmill",
+    "name": "Treadmill",
+    "group": "Cardio",
+    "detail": "Moving running belt with speed and incline controls.",
+    "exerciseIDs": [],
+    "provides": [],
+    "referenceIDs": [
+      "cardio"
+    ],
+    "imageID": "treadmill",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": "Treadmill",
+    "cardioAreas": [
+      "Legs",
+      "Hips",
+      "Trunk"
+    ]
+  },
+  {
+    "id": "elliptical",
+    "name": "Elliptical trainer",
+    "group": "Cardio",
+    "detail": "Foot platforms and an elliptical stepping path.",
+    "exerciseIDs": [],
+    "provides": [],
+    "referenceIDs": [
+      "cardio"
+    ],
+    "imageID": "elliptical",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": "Elliptical",
+    "cardioAreas": [
+      "Legs",
+      "Hips",
+      "Arms"
+    ]
+  },
+  {
+    "id": "stair-climber",
+    "name": "Stair climber",
+    "group": "Cardio",
+    "detail": "Rotating stairs with balance rails.",
+    "exerciseIDs": [],
+    "provides": [],
+    "referenceIDs": [
+      "cardio"
+    ],
+    "imageID": "stair-climber",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": "Stair climber",
+    "cardioAreas": [
+      "Quads",
+      "Glutes",
+      "Calves"
+    ]
+  },
+  {
+    "id": "ski-erg",
+    "name": "Ski ergometer",
+    "group": "Cardio",
+    "detail": "Overhead pull cords with a flywheel.",
+    "exerciseIDs": [],
+    "provides": [],
+    "referenceIDs": [
+      "erg"
+    ],
+    "imageID": "ski-erg",
+    "aliases": "",
+    "recordsLoadSeparately": false,
+    "cardioMode": "SkiErg",
+    "cardioAreas": [
+      "Lats",
+      "Triceps",
+      "Trunk",
+      "Hips",
+      "Legs"
+    ]
+  }
+]

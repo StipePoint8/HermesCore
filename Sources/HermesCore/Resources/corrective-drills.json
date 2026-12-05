@@ -1,0 +1,3716 @@
+[
+ {
+  "id": "easy-movement",
+  "name": "Easy general movement",
+  "area": "general",
+  "category": "activate",
+  "dose": "3–5 min easy cardio",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": null,
+  "minutes": 4,
+  "perSide": false,
+  "frequency": "Only when you are cold or it is the first session of the morning",
+  "steps": [
+   "Pick a bike, rower, treadmill walk or skipping rope.",
+   "Keep the pace at a level where you can still talk in full sentences.",
+   "Stop after 3–5 min, before you are breathing hard."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   [],
+   [
+    "stationary-bike"
+   ],
+   [
+    "cardio-rower"
+   ],
+   [
+    "treadmill"
+   ],
+   [
+    "air-bike"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 1,
+  "sources": [
+   "warmup",
+   "stretch-warmup",
+   "talk-test"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "banded-ankle-distraction",
+  "name": "Banded ankle distraction",
+  "area": "ankle",
+  "category": "mobilise",
+  "dose": "10–20 reps per side, 2–3-s hold at the end of each rep, then retest the wall test",
+  "sets": 1,
+  "reps": "10–20",
+  "holdSeconds": 2,
+  "minutes": 2,
+  "perSide": true,
+  "frequency": "Before squatting while the wall test shows a front-of-ankle pinch",
+  "steps": [
+   "Anchor a heavy band low behind you and loop it around the front of the ankle, right over the joint, not up on the shin.",
+   "Step forward until the band pulls the ankle backwards, then half-kneel with that foot flat.",
+   "Drive the knee forward over the middle toes while the heel stays down; hold 2–3 s at the end, then come back.",
+   "After the set, retest the 5-inch wall test; keep the drill only if the knee gets closer to the wall."
+  ],
+  "cautions": [
+   "A band placed high on the shin pulls the shin back and defeats the drill.",
+   "Stop if the pinch gets sharper."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ],
+   [
+    "bands",
+    "power-rack"
+   ]
+  ],
+  "props": [
+   "Sturdy low anchor point"
+  ],
+  "exerciseID": null,
+  "warmupStep": 2,
+  "sources": [
+   "su-ankle-3",
+   "su-ankle-2",
+   "su-knee-pain-steps",
+   "su-achilles"
+  ],
+  "videoID": "IikP_teeLkI",
+  "videoNote": "Squat University topic video (ankle mobility); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "calf-roll",
+  "name": "Calf foam roll",
+  "area": "ankle",
+  "category": "roll",
+  "dose": "At least 2 min per calf; pin each tender spot about 10 s while pumping the ankle",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": 10,
+  "minutes": 4,
+  "perSide": true,
+  "frequency": "Daily while the wall test fails, and before squatting",
+  "steps": [
+   "Sit with one calf on a foam roller, hands on the floor behind you.",
+   "Roll slowly from just above the heel to just below the knee; stop on a tender spot.",
+   "Cross the other leg on top to pin the spot for about 10 s while you point and pull the foot.",
+   "Keep going for at least 2 min, then switch legs and retest the wall test."
+  ],
+  "cautions": [
+   "Roll the calf muscle, never the Achilles tendon itself."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [
+   "Foam roller"
+  ],
+  "exerciseID": null,
+  "warmupStep": 3,
+  "sources": [
+   "su-ankle-3",
+   "su-ankle-2",
+   "foam-rolling-performance"
+  ],
+  "videoID": "IikP_teeLkI",
+  "videoNote": "Squat University topic video (ankle mobility); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "calf-stretch-short",
+  "name": "Heel-drop calf stretch (short holds)",
+  "area": "ankle",
+  "category": "stretch",
+  "dose": "5–10 holds of 10 s per side",
+  "sets": 1,
+  "reps": "5–10",
+  "holdSeconds": 10,
+  "minutes": 2.5,
+  "perSide": true,
+  "frequency": "After rolling, before the workout",
+  "steps": [
+   "Stand with the ball of one foot on the edge of a step, holding a rail.",
+   "Let the heel sink below the step until the calf stretches; hold 10 s.",
+   "Rise back up, repeat 5–10 times, then switch legs."
+  ],
+  "cautions": [
+   "Before lifting, keep each hold at 30 s or less.",
+   "Skip it if the pain sits where the Achilles meets the heel bone."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "step-box"
+  ],
+  "equipmentOptions": [
+   [
+    "step-box"
+   ],
+   []
+  ],
+  "props": [
+   "Stair or step edge"
+  ],
+  "exerciseID": null,
+  "warmupStep": 4,
+  "sources": [
+   "su-ankle-3",
+   "stretch-warmup",
+   "static-stretch-acute-strength"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "goblet-ankle-stretch",
+  "name": "Goblet-squat ankle stretch",
+  "area": "ankle",
+  "category": "stretch",
+  "dose": "3–4 holds of 10–30 s per side",
+  "sets": 1,
+  "reps": "3–4",
+  "holdSeconds": 10,
+  "minutes": 3,
+  "perSide": true,
+  "frequency": "Before barbell squat sessions",
+  "steps": [
+   "Hold a kettlebell or dumbbell at your chest and sit into a deep goblet squat.",
+   "Shift your weight onto one foot and drive that knee forward past the toes with the heel down.",
+   "Hold 10–30 s, then shift to the other side.",
+   "Repeat 3–4 times per side."
+  ],
+  "cautions": [
+   "If you pass the wall test, keep holds under 45 s before lifting; longer holds are for a failed screen."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "kettlebells"
+  ],
+  "equipmentOptions": [
+   [
+    "kettlebells"
+   ],
+   [
+    "dumbbells"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 4,
+  "sources": [
+   "su-ankle-3",
+   "stretch-warmup",
+   "static-stretch-acute-strength"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "banded-tibial-rotation",
+  "name": "Banded tibial rotation",
+  "area": "ankle",
+  "category": "mobilise",
+  "dose": "10 reps of 5 s per side, then retest",
+  "sets": 1,
+  "reps": "10",
+  "holdSeconds": 5,
+  "minutes": 2,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Set up in a lunge with the working foot forward.",
+   "Loop a band under the base of the big toe and hold the other end.",
+   "Pull the band away from the foot while you squeeze the glute and turn the knee out; keep the big toe down and the arch up.",
+   "Hold 5 s, release, repeat 10 times, then retest the tibial rotation check."
+  ],
+  "cautions": [
+   "The foot must not roll; if it does, reduce the band pull."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 2,
+  "sources": [
+   "su-tibial-rotation"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "tibial-glide-mobilisation",
+  "name": "Lateral tibial glide",
+  "area": "ankle",
+  "category": "mobilise",
+  "dose": "10 reps of 5 s per side",
+  "sets": 1,
+  "reps": "10",
+  "holdSeconds": 5,
+  "minutes": 2,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Put the front foot on a knee-height box.",
+   "Press the arch down with one hand to hold the foot flat.",
+   "Squeeze the glute and drive the knee out and forward; hold 5 s.",
+   "Repeat 10 times. To progress, add more forward knee travel or turn the toes in slightly."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "step-box"
+  ],
+  "equipmentOptions": [
+   [
+    "step-box"
+   ],
+   [
+    "bench"
+   ],
+   [
+    "flat-bench"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 2,
+  "sources": [
+   "su-tibial-rotation"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "banded-squat",
+  "name": "Banded tempo squat",
+  "area": "knee",
+  "category": "stability",
+  "dose": "Drill: 10-s lowering plus 10-s pause at the bottom. Warm-up set: first rep 5 s down and 5 s pause, then normal tempo",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": 5,
+  "minutes": 2,
+  "perSide": false,
+  "frequency": "First warm-up set of a squat session",
+  "steps": [
+   "Loop a mini band around the lower shins, not the knees; it should add tension without narrowing your stance.",
+   "Set the tripod foot, breathe into the stomach and brace.",
+   "Lower for 5 s while pushing the shins out against the band, then pause 5 s at the bottom.",
+   "Finish the warm-up set at normal tempo: control the lowering (1–3 s), lift as fast as form allows."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ],
+   [
+    "bands",
+    "barbell",
+    "power-rack"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 7,
+  "sources": [
+   "su-tibial-rotation",
+   "su-squat-faults"
+  ],
+  "videoID": "pCEpcIo-O4I",
+  "videoNote": "Squat University topic video (squat warm-up); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "tripod-foot-drill",
+  "name": "Tripod foot set",
+  "area": "foot",
+  "category": "activate",
+  "dose": "Set it on every warm-up squat and the first rep of every work set (no separate set count is published)",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": null,
+  "minutes": 1,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Stand barefoot in your squat stance.",
+   "Spread the weight across the heel, the base of the big toe and the base of the little toe.",
+   "Lift the toes, feel the arch rise, then lower the toes without losing the arch.",
+   "Squeeze the glutes and turn the knees out until the arch is up, stopping before the big toe lifts.",
+   "Hold that foot through a bodyweight squat and a single-leg squat."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-foot",
+   "su-bodyweight-squat"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "short-foot-drill",
+  "name": "Short-foot hold",
+  "area": "foot",
+  "category": "activate",
+  "dose": "1–2 × 8–15 per foot (Hermes card range; Squat University gives no dose)",
+  "sets": 1,
+  "reps": "8–15",
+  "holdSeconds": null,
+  "minutes": 2,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Sit or stand with the foot flat on the floor.",
+   "Draw the ball of the foot towards the heel so the arch lifts, without curling the toes.",
+   "Relax the foot completely between reps."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": "short-foot",
+  "warmupStep": 5,
+  "sources": [
+   "foot-intrinsic-training",
+   "foot-intrinsic-activation"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "hip-capsule-band-mobilisation",
+  "name": "Banded hip capsule mobilisation",
+  "area": "hip",
+  "category": "mobilise",
+  "dose": "2 min per side of slow rocking, about 10 s per rock",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": 10,
+  "minutes": 4,
+  "perSide": true,
+  "frequency": "Before squatting while the knee-to-chest check pinches",
+  "steps": [
+   "Loop a heavy band around the top of the thigh, right up in the hip crease, anchored to the side or behind you.",
+   "Get onto hands and knees (or a kneeling lunge) so the band pulls the thigh outwards and back.",
+   "Bring the knee slightly across the body, lower the chest towards the floor and rock the hip back into the band; spend about 10 s per rock.",
+   "Keep rocking for 2 min. Add a small outward turn of the thigh at the end of each rock if it feels free.",
+   "Retest the knee-to-chest check."
+  ],
+  "cautions": [
+   "It must not pinch. If it pinches, change the angle; if it still pinches, stop."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ],
+   [
+    "bands",
+    "power-rack"
+   ]
+  ],
+  "props": [
+   "Sturdy anchor point"
+  ],
+  "exerciseID": null,
+  "warmupStep": 2,
+  "sources": [
+   "su-hip-impingement",
+   "su-hip-mobility-2",
+   "su-hip-mobility-3"
+  ],
+  "videoID": "888Fod2Fcmo",
+  "videoNote": "Squat University topic video (hip mobility for the squat); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "lunge-band-mobilisation",
+  "name": "Banded lunge hip mobilisation",
+  "area": "hip",
+  "category": "mobilise",
+  "dose": "5 holds of 3 s per side",
+  "sets": 1,
+  "reps": "5",
+  "holdSeconds": 3,
+  "minutes": 1.5,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Set a heavy band around the top of the restricted thigh and kneel on that knee in a lunge.",
+   "Breathe out and relax, then let the knee drift across the body and lower the chest.",
+   "Hold 3 s, then open the hip back out while squeezing the glute.",
+   "Repeat 5 times, then retest hip internal rotation or FABER."
+  ],
+  "cautions": [
+   "Stop if the front of the hip pinches."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands",
+   "bench"
+  ],
+  "equipmentOptions": [
+   [
+    "bands",
+    "bench"
+   ],
+   [
+    "bands",
+    "flat-bench"
+   ],
+   [
+    "bands"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 2,
+  "sources": [
+   "su-back-pain-steps",
+   "su-knee-pain-steps"
+  ],
+  "videoID": "YT0KUNuY7QM",
+  "videoNote": "Squat University topic video (hip mobility drill); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "pigeon-bench-stretch",
+  "name": "Bench pigeon stretch",
+  "area": "hip",
+  "category": "stretch",
+  "dose": "3 × 30 s per side",
+  "sets": 3,
+  "reps": null,
+  "holdSeconds": 30,
+  "minutes": 3.5,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Stand side-on to a bench and place one leg on it with the knee bent and the thigh turned out.",
+   "Keep the back flat and lean the chest forward over the shin until the back of the hip stretches.",
+   "Hold 30 s, stand up, repeat 3 times, then switch legs."
+  ],
+  "cautions": [
+   "Stop if the front of the hip pinches."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bench"
+  ],
+  "equipmentOptions": [
+   [
+    "bench"
+   ],
+   [
+    "flat-bench"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 4,
+  "sources": [
+   "su-hip-impingement"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "hip-roll",
+  "name": "Hip and thigh foam roll",
+  "area": "hip",
+  "category": "roll",
+  "dose": "At least 2 min per area (front of hip, quads, outer hip); roll only the areas the screen flagged",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": null,
+  "minutes": 2,
+  "perSide": true,
+  "frequency": "Daily while the Thomas test fails",
+  "steps": [
+   "Lie face down with a foam roller under the front of one hip.",
+   "Make small, slow passes; pause on a tender spot and bend and straighten the knee a few times.",
+   "Move on to the quads, then the outer hip, at least 2 min per area.",
+   "Skip the painful spot itself and the IT band tendon just above the knee.",
+   "Retest the Thomas test."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [
+   "Foam roller"
+  ],
+  "exerciseID": null,
+  "warmupStep": 3,
+  "sources": [
+   "su-hip-mobility-3",
+   "su-it-band",
+   "foam-rolling-performance"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "half-kneeling-hip-flexor-stretch",
+  "name": "Half-kneeling hip-flexor stretch",
+  "area": "hip",
+  "category": "stretch",
+  "dose": "10 holds of 10–20 s per side",
+  "sets": 1,
+  "reps": "10",
+  "holdSeconds": 10,
+  "minutes": 4,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Half-kneel with the back knee on a pad and the front foot flat.",
+   "Put your fingers on the bony points at the front of the pelvis and tuck the tailbone under.",
+   "Squeeze the back-leg glute until the front of that hip stretches; do not lean forward or arch the lower back.",
+   "Hold 10–20 s, relax, repeat 10 times, then switch legs."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [
+   "Knee pad"
+  ],
+  "exerciseID": null,
+  "warmupStep": 4,
+  "sources": [
+   "su-hip-pain-types",
+   "su-hip-mobility-1",
+   "stretch-warmup"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "goblet-squat-contract-relax",
+  "name": "Goblet-squat contract–relax",
+  "area": "hip",
+  "category": "stretch",
+  "dose": "2–3 holds of 30–60 s",
+  "sets": 2,
+  "reps": null,
+  "holdSeconds": 30,
+  "minutes": 2.5,
+  "perSide": false,
+  "frequency": "Before squatting",
+  "steps": [
+   "Hold a kettlebell at your chest and sit to the bottom of a goblet squat.",
+   "Push the knees out with the elbows.",
+   "Squeeze the glutes for a few seconds, then relax and sink a little deeper.",
+   "Keep cycling squeeze and relax for 30–60 s; do 2–3 holds."
+  ],
+  "cautions": [
+   "Holds over 45 s cost strength before lifting; use the longer end only when a hip screen fails."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "kettlebells"
+  ],
+  "equipmentOptions": [
+   [
+    "kettlebells"
+   ],
+   [
+    "dumbbells"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 4,
+  "sources": [
+   "su-hip-mobility-3",
+   "static-stretch-acute-strength"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "kb-weight-shift",
+  "name": "Kneeling kettlebell weight shift",
+  "area": "hip",
+  "category": "mobilise",
+  "dose": "5 holds of 5 s per side",
+  "sets": 1,
+  "reps": "5",
+  "holdSeconds": 5,
+  "minutes": 1.5,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Kneel tall with the restricted leg out to the side, that foot flat, holding a kettlebell at your chest.",
+   "Squeeze the glute of the restricted hip.",
+   "Shift your hips sideways towards the planted foot until the groin stretches; hold 5 s.",
+   "Return and repeat 5 times, then retest FABER."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "kettlebells"
+  ],
+  "equipmentOptions": [
+   [
+    "kettlebells"
+   ],
+   [
+    "dumbbells"
+   ]
+  ],
+  "props": [
+   "Knee pad"
+  ],
+  "exerciseID": null,
+  "warmupStep": 2,
+  "sources": [
+   "su-back-pain-steps"
+  ],
+  "videoID": "O3dzeagyhH8",
+  "videoNote": "Squat University topic video (5-minute hip mobility routine); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "assisted-hip-airplane",
+  "name": "Assisted hip airplane hold",
+  "area": "hip",
+  "category": "mobilise",
+  "dose": "5 holds of 5 s per side",
+  "sets": 1,
+  "reps": "5",
+  "holdSeconds": 5,
+  "minutes": 1.5,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Stand on the restricted leg holding a rack or wall with both hands.",
+   "Hinge into a single-leg RDL position with the free leg behind you.",
+   "Let the pelvis turn down towards the standing leg until the outer glute stretches; hold 5 s.",
+   "Turn back to level, repeat 5 times, then retest hip internal rotation."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   [],
+   [
+    "power-rack"
+   ]
+  ],
+  "props": [
+   "Wall or rack to hold"
+  ],
+  "exerciseID": null,
+  "warmupStep": 2,
+  "sources": [
+   "su-back-pain-steps"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "piriformis-stretch",
+  "name": "Figure-4 piriformis stretch (short pattern only)",
+  "area": "hip",
+  "category": "stretch",
+  "dose": "3 × 30 s per side, only when the length test shows the short pattern",
+  "sets": 3,
+  "reps": null,
+  "holdSeconds": 30,
+  "minutes": 2,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Lie on your back and cross the ankle of the painful side over the opposite knee.",
+   "Pull the lower thigh towards the chest until the deep buttock stretches.",
+   "Hold 30 s, rest, repeat 3 times."
+  ],
+  "cautions": [
+   "Never for the long piriformis pattern.",
+   "Not for outer-hip (gluteal tendon) pain: the figure-4 pulls the thigh across the midline."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-piriformis"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "glute-ball-release",
+  "name": "Glute ball release (short pattern only)",
+  "area": "hip",
+  "category": "roll",
+  "dose": "1 min on the tender spot, short piriformis pattern only",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": null,
+  "minutes": 1,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Sit on the floor with a lacrosse ball under the tender spot in the middle of the buttock.",
+   "Let your weight sink onto the ball for 1 min; small leg movements are fine.",
+   "Retest the piriformis length test."
+  ],
+  "cautions": [
+   "Move off the spot if tingling runs down the leg."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [
+   "Lacrosse ball"
+  ],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-piriformis"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "hip-flexor-ball-release",
+  "name": "Hip-flexor ball release",
+  "area": "hip",
+  "category": "roll",
+  "dose": "1–2 min per side",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": null,
+  "minutes": 1,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Lie face down with a lacrosse ball just inside the bony point at the front of the pelvis.",
+   "Relax onto it and breathe; slowly bend and straighten the knee.",
+   "Stay 1–2 min, then retest the Thomas test."
+  ],
+  "cautions": [
+   "Move off any spot that causes tingling or where you feel a pulse under the ball."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [
+   "Lacrosse ball"
+  ],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-hip-pain-types"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "banded-lateral-kick",
+  "name": "Banded lateral kick-out",
+  "area": "hip",
+  "category": "activate",
+  "dose": "2–3 × 10–15 per side",
+  "sets": 2,
+  "reps": "10–15",
+  "holdSeconds": null,
+  "minutes": 2,
+  "perSide": true,
+  "frequency": "End of the warm-up",
+  "steps": [
+   "Loop a mini band around the ankles.",
+   "Stand on one leg in an athletic stance, hips back, knee over the foot.",
+   "Kick the free leg out to the side and back, slowly, without the standing knee caving or the trunk leaning.",
+   "Do 10–15, then switch legs."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-hip-mobility-3"
+  ],
+  "videoID": "RWF8baFGdFI",
+  "videoNote": "Squat University topic video (glute activation); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "glute-bridge-hold",
+  "name": "Glute bridge with hold",
+  "area": "hip",
+  "category": "activate",
+  "dose": "2 × 20 with a 5-s hold at the top; progress to 10-s holds (up to 20 s)",
+  "sets": 2,
+  "reps": "20",
+  "holdSeconds": 5,
+  "minutes": 5,
+  "perSide": false,
+  "frequency": "Daily during rehab; weekly once pain-free",
+  "steps": [
+   "Lie on your back, knees bent, feet flat, toes lifted so the heels drive down.",
+   "Squeeze the glutes first, then lift the hips until the body is straight from knee to shoulder.",
+   "Hold 5 s with the glutes doing the work, then control the lowering (1–3 s).",
+   "If the hamstrings cramp, bring the heels closer or push through the toes; if the back hurts, press the hands into a wall before bridging."
+  ],
+  "cautions": [],
+  "progression": "5-s holds → 10-s holds → up to 20-s holds",
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": "glute-bridge",
+  "warmupStep": 5,
+  "sources": [
+   "su-single-leg-bridge",
+   "su-gluteal-amnesia",
+   "su-mcgill-big3"
+  ],
+  "videoID": "tl6xvm4-Qk0",
+  "videoNote": "Squat University glute-bridge episode."
+ },
+ {
+  "id": "hip-airplane",
+  "name": "Hip airplane",
+  "area": "hip",
+  "category": "stability",
+  "dose": "1–2 × 10–20 per side, 3–5 rotations per rep (stability version: 10 reps, about 5 s per rotation and a 3-s hold, one hand on a support at most)",
+  "sets": 1,
+  "reps": "10–20",
+  "holdSeconds": null,
+  "minutes": 3,
+  "perSide": true,
+  "frequency": "Before any lower-body barbell session",
+  "steps": [
+   "First own the single-leg 'superman' hold: hinge on one leg with the trunk and free leg level, 1–2 × 10 holds of at least 10 s.",
+   "From that position, barefoot, turn the pelvis down towards the standing leg, then open it up and away, keeping the standing knee over the foot.",
+   "Do 3–5 rotations, then stand tall; that is 1 rep.",
+   "If the front of the hip pinches, rotate open only and skip the inward turn."
+  ],
+  "cautions": [],
+  "progression": "Superman hold → hip airplane → band around the knee plus a dumbbell counterbalance, 2–3 × 10",
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   [],
+   [
+    "bands",
+    "dumbbells"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-hip-airplane",
+   "su-knee-pain-steps"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "marching-bridge",
+  "name": "Resisted marching bridge",
+  "area": "hip",
+  "category": "stability",
+  "dose": "2–3 × 10 per side",
+  "sets": 2,
+  "reps": "10",
+  "holdSeconds": null,
+  "minutes": 2,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Lie on your back with the heels on a bench and a mini band around the feet.",
+   "Bridge the hips up and keep them level.",
+   "March one knee towards the chest against the band, then the other, without the hips dropping.",
+   "Control the lowering of each leg (1–3 s)."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bench",
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bench",
+    "bands"
+   ],
+   [
+    "flat-bench",
+    "bands"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-hip-pain-types"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "isometric-hip-flexion",
+  "name": "Isometric hip flexion against a band",
+  "area": "hip",
+  "category": "isometric",
+  "dose": "2–3 × 10 holds of 3–5 s per side",
+  "sets": 2,
+  "reps": "10",
+  "holdSeconds": 3,
+  "minutes": 3,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Anchor a band low behind you and loop it around the front of one ankle.",
+   "Stand tall holding a support and lift that knee to hip height against the band.",
+   "Hold 3–5 s without leaning back, lower, repeat 10 times."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ],
+   [
+    "bands",
+    "power-rack"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-hip-pain-types"
+  ],
+  "videoID": "FRZXl3-TvuY",
+  "videoNote": "Squat University topic video (hip flexors); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "hip-thrust-squeeze",
+  "name": "Hip thrust with 5-s squeeze",
+  "area": "hip",
+  "category": "load",
+  "dose": "3 × 10 with a 5-s squeeze at the top",
+  "sets": 3,
+  "reps": "10",
+  "holdSeconds": 5,
+  "minutes": 5,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Sit with the upper back against a bench and a padded barbell over the hips.",
+   "Drive the heels down, squeeze the glutes and lift until the hips are level with the knees and shoulders.",
+   "Hold the squeeze 5 s with the ribs down and no lower-back arch.",
+   "Control the lowering (1–3 s), lift as fast as form allows."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "equipmentOptions": [
+   [
+    "barbell",
+    "bench"
+   ],
+   [
+    "barbell",
+    "flat-bench"
+   ],
+   [
+    "dumbbells",
+    "bench"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "hip-thrust",
+  "warmupStep": null,
+  "sources": [
+   "su-piriformis"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "touchdown-ladder",
+  "name": "Touchdown single-leg box squat",
+  "area": "knee",
+  "category": "stability",
+  "dose": "Warm-up: 10 per side. Rehab: 2 × 20 per side. Box ladder: 5–10 cm (2–4 in) → 20–30 cm (8–12 in) → 30–35 cm (12–14 in)",
+  "sets": 1,
+  "reps": "10–20",
+  "holdSeconds": null,
+  "minutes": 3,
+  "perSide": true,
+  "frequency": "At least 4 days a week in the knee plan",
+  "steps": [
+   "Stand on one leg on the box with the free heel just past the front edge.",
+   "Push the hips back first, keeping the shin near vertical and the knee over the middle toes.",
+   "Lower until the free heel taps the floor, then stand up: control the lowering (1–3 s), lift as fast as form allows.",
+   "Raise the box one step only when the current height is pain-free with level hips."
+  ],
+  "cautions": [
+   "Some hips never reach a full pistol; staying at 20–30 cm touchdowns is a valid end point."
+  ],
+  "progression": null,
+  "ladder": [
+   "5–10 cm (2–4 in)",
+   "20–30 cm (8–12 in)",
+   "30–35 cm (12–14 in)"
+  ],
+  "equipment": [
+   "step-box"
+  ],
+  "equipmentOptions": [
+   [
+    "step-box"
+   ],
+   [
+    "barbell"
+   ]
+  ],
+  "props": [
+   "Low box, step or stacked plates"
+  ],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-pistol",
+   "su-knee-stability",
+   "su-patellar-compression",
+   "su-knee-pain-steps",
+   "su-it-band"
+  ],
+  "videoID": "KGGUnLvVZKI",
+  "videoNote": "Squat University topic video (knee pain programme); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "lateral-band-walk",
+  "name": "Lateral band walk",
+  "area": "hip",
+  "category": "activate",
+  "dose": "15–20 ft (4.5–6 m) out and back until the side of the hip tires",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": null,
+  "minutes": 1.5,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Loop a mini band around the ankles.",
+   "Set the tripod foot and push the hips back into a quarter squat.",
+   "Take small side steps for 4.5–6 m, then come back leading with the other leg.",
+   "Keep the knees over the feet and the toes pointing forward."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "band-side-step",
+  "warmupStep": 5,
+  "sources": [
+   "su-knee-stability",
+   "su-lateral-hip"
+  ],
+  "videoID": "12NGWxpDlr8",
+  "videoNote": "Squat University topic video (weak hips); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "lateral-band-walk-long",
+  "name": "Lateral band walk, outer-hip plan",
+  "area": "hip",
+  "category": "load",
+  "dose": "3 × 30 ft (9 m) each way",
+  "sets": 3,
+  "reps": null,
+  "holdSeconds": null,
+  "minutes": 4,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Loop a mini band around the ankles.",
+   "Set the tripod foot and push the hips back into a quarter squat.",
+   "Side-step 9 m, then return leading with the other leg; that is 1 set.",
+   "Keep the trunk upright with no hip shift; stop the set if outer-hip pain climbs past the pain rule."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "band-side-step",
+  "warmupStep": 5,
+  "sources": [
+   "su-lateral-hip"
+  ],
+  "videoID": "12NGWxpDlr8",
+  "videoNote": "Squat University topic video (weak hips); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "rnt-single-leg-squat",
+  "name": "Band-resisted single-leg squat (RNT)",
+  "area": "knee",
+  "category": "stability",
+  "dose": "2–3 × 15–20 per side",
+  "sets": 2,
+  "reps": "15–20",
+  "holdSeconds": null,
+  "minutes": 4,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Loop a light band just above the working knee, anchored to the inside (or held by a partner) so it pulls the knee in.",
+   "Stand on that leg with the tripod foot set.",
+   "Squat on one leg while pushing the knee out over the middle toes against the band.",
+   "Control the lowering (1–3 s), lift as fast as form allows."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ],
+   [
+    "bands",
+    "power-rack"
+   ]
+  ],
+  "props": [
+   "Partner or anchor point"
+  ],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-knee-cave"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "rnt-split-squat",
+  "name": "Band-resisted split squat (RNT)",
+  "area": "knee",
+  "category": "stability",
+  "dose": "2–3 × 15–20 per side (knee cave); outer-hip plan: 2 × 20 per side at bodyweight, then add load",
+  "sets": 2,
+  "reps": "15–20",
+  "holdSeconds": null,
+  "minutes": 4,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Loop a light band just above the front knee, anchored to the inside so it pulls the knee in.",
+   "Take a split stance with the rear heel up.",
+   "Lower straight down, keeping the front knee over the middle toes against the band and the hips square.",
+   "Control the lowering (1–3 s), lift as fast as form allows."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ],
+   [
+    "bands",
+    "power-rack"
+   ],
+   [
+    "bands",
+    "dumbbells"
+   ]
+  ],
+  "props": [
+   "Partner or anchor point"
+  ],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-knee-cave",
+   "su-lateral-hip"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "balance-and-reach",
+  "name": "Single-leg balance and reach",
+  "area": "knee",
+  "category": "stability",
+  "dose": "2–3 × 10 reaches per side with a 3-s hold",
+  "sets": 2,
+  "reps": "10",
+  "holdSeconds": 3,
+  "minutes": 3,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Stand barefoot on one leg with the tripod foot set.",
+   "Hinge at the hip and reach the free leg out to the side as far as you can without the standing knee caving.",
+   "Hold 3 s, return to standing."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-knee-cave"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "side-plank-clamshell",
+  "name": "Side-plank clamshell",
+  "area": "hip",
+  "category": "stability",
+  "dose": "Knee plan: 10 × 5-s holds per side. Hip-flexor plan: 2 × 15 with 2-s holds per side",
+  "sets": 1,
+  "reps": "10",
+  "holdSeconds": 5,
+  "minutes": 3,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Loop a mini band above the knees and lie on your side on one elbow, knees bent.",
+   "Lift the hips into a side plank on the knee.",
+   "Open the top knee against the band with the feet together; hold.",
+   "Lower and repeat, then switch sides."
+  ],
+  "cautions": [
+   "If lying on a painful outer hip hurts, use the standing outer-hip isometrics instead."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-knee-pain-steps",
+   "su-hip-pain-types"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "side-lying-leg-lift",
+  "name": "Side-lying leg lift",
+  "area": "hip",
+  "category": "activate",
+  "dose": "2 × 20 per side with a 3-s hold at the top",
+  "sets": 2,
+  "reps": "20",
+  "holdSeconds": 3,
+  "minutes": 4,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Lie on your side, bottom knee bent, top leg straight and slightly behind the body.",
+   "Lift the top leg heel first with the toes pointing forward, not up.",
+   "Hold 3 s at the top, then control the lowering (1–3 s)."
+  ],
+  "cautions": [
+   "For outer-hip pain, standing work loads the side glute better; do not lie on the painful side."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": "side-lying-hip-abduction",
+  "warmupStep": 5,
+  "sources": [
+   "su-it-band",
+   "su-mcgill-big3",
+   "su-lateral-hip"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "clamshell",
+  "name": "Band clamshell",
+  "area": "hip",
+  "category": "activate",
+  "dose": "2 × 20 per side with a 1–2-s hold",
+  "sets": 2,
+  "reps": "20",
+  "holdSeconds": 1,
+  "minutes": 3,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Lie on your side, hips bent about 45°, knees at 90°, a mini band above the knees.",
+   "Keep the feet together and the pelvis still; open the top knee.",
+   "Hold 1–2 s, then lower.",
+   "Standing version: hold a quarter squat in your squat stance and press the knees out against the band."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "band-clamshell",
+  "warmupStep": 5,
+  "sources": [
+   "su-piriformis"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "single-leg-rdl",
+  "name": "Single-leg Romanian deadlift",
+  "area": "hip",
+  "category": "load",
+  "dose": "2–3 × 10–15 per side unweighted; add a kettlebell or dumbbell once 15 are pain-free (IT-band plan: 2 × 15 with a dumbbell)",
+  "sets": 2,
+  "reps": "10–15",
+  "holdSeconds": null,
+  "minutes": 4,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Stand barefoot on one leg with the tripod foot set and a dumbbell in the opposite hand.",
+   "Hinge like a see-saw: chest down, free leg back, hips level.",
+   "Hinge only as far as the back stays flat, then return by driving the hip forward.",
+   "Control the lowering (1–3 s), lift as fast as form allows."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   [],
+   [
+    "dumbbells"
+   ],
+   [
+    "kettlebells"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "single-leg-rdl",
+  "warmupStep": null,
+  "sources": [
+   "su-it-band",
+   "su-hamstring-strain"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "banded-knee-squat",
+  "name": "Banded squat, band above the knees",
+  "area": "hip",
+  "category": "stability",
+  "dose": "2 × 20 at bodyweight, then use the band on light barbell warm-up sets",
+  "sets": 2,
+  "reps": "20",
+  "holdSeconds": null,
+  "minutes": 3,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Loop a mini band just above the knees.",
+   "Set the tripod foot and push the knees out against the band.",
+   "Squat to depth with the knees over the toes and the hips square (no shift to one side).",
+   "Control the lowering (1–3 s), lift as fast as form allows."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ],
+   [
+    "bands",
+    "barbell",
+    "power-rack"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-lateral-hip",
+   "su-squat-faults"
+  ],
+  "videoID": "SpscICRi2jw",
+  "videoNote": "Squat University topic video (hip shift in the squat); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "lateral-hip-isometrics",
+  "name": "Outer-hip isometric holds",
+  "area": "hip",
+  "category": "isometric",
+  "dose": "5 × 10–30 s at about 25% effort",
+  "sets": 5,
+  "reps": null,
+  "holdSeconds": 10,
+  "minutes": 4,
+  "perSide": false,
+  "frequency": "Before training and on sport days while the outer-hip plan is active",
+  "steps": [
+   "Pick one hold: a squat-stance hold with a band above the knees, a band wall sit, or a single-leg lateral wall sit (stand side-on to a wall and press the outside of the bent knee into it).",
+   "Push out to only about 25% of your maximum effort.",
+   "Hold 10–30 s, rest, repeat 5 times.",
+   "Pain should not rise during the holds; worse pain at night means the dose is too high."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ],
+   []
+  ],
+  "props": [
+   "Wall"
+  ],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-lateral-hip"
+  ],
+  "videoID": "12NGWxpDlr8",
+  "videoNote": "Squat University topic video (weak hips); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "lateral-quad-ball-release",
+  "name": "Outer-quad ball release",
+  "area": "knee",
+  "category": "roll",
+  "dose": "1–2 min per side on the outer quad, not the IT band tendon",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": null,
+  "minutes": 2,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Lie on your side or face down with a lacrosse ball under the outer front of the thigh, above the knee.",
+   "Find a tender spot in the muscle and bend and straighten the knee slowly.",
+   "Stay off the tendon on the outside of the knee."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [
+   "Lacrosse ball"
+  ],
+  "exerciseID": null,
+  "warmupStep": 3,
+  "sources": [
+   "su-patellar-compression"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "spanish-squat-isometric",
+  "name": "Spanish squat hold",
+  "area": "knee",
+  "category": "isometric",
+  "dose": "5 × 45 s at about 70% effort, 1–2 min rest",
+  "sets": 5,
+  "reps": null,
+  "holdSeconds": 45,
+  "minutes": 8,
+  "perSide": false,
+  "frequency": "2–3 times a day, before lifting or on rest days",
+  "steps": [
+   "Loop a heavy band around a rack post and behind both knees.",
+   "Step back until the band is tight, then sit back so the band holds the shins upright and the torso stays tall.",
+   "Hold 45 s at about 70% effort; the last seconds should be hard to finish.",
+   "Rest 1–2 min and repeat 5 times. Check that pain falls by the third or fourth hold; if it does not, stay at this stage."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands",
+   "power-rack"
+  ],
+  "equipmentOptions": [
+   [
+    "bands",
+    "power-rack"
+   ],
+   [
+    "bands"
+   ]
+  ],
+  "props": [
+   "Sturdy anchor point"
+  ],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-patellar-tendon"
+  ],
+  "videoID": "mAzpO_KogGA",
+  "videoNote": "Squat University topic video (quad and patellar tendon pain); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "wall-sit-isometric",
+  "name": "Wall sit hold",
+  "area": "knee",
+  "category": "isometric",
+  "dose": "5 × 45 s with the knees at about 60°, 1–2 min rest",
+  "sets": 5,
+  "reps": null,
+  "holdSeconds": 45,
+  "minutes": 8,
+  "perSide": false,
+  "frequency": "2–3 times a day, before lifting or on rest days",
+  "steps": [
+   "Lean your back against a wall and slide down until the knees are bent about 60°.",
+   "Keep the feet flat and the knees over the toes.",
+   "Hold 45 s at about 70% effort.",
+   "Rest 1–2 min and repeat 5 times. Check that pain falls by the third or fourth hold; if it does not, stay at this stage."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [
+   "Wall"
+  ],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-patellar-tendon"
+  ],
+  "videoID": "w5fXd5FCS_0",
+  "videoNote": "Squat University topic video (patellar tendon pain); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "heavy-slow-split-squat",
+  "name": "Heavy-slow Bulgarian split squat",
+  "area": "knee",
+  "category": "load",
+  "dose": "4 × 15 → 4 × 12 → 4 × 10 → 4 × 8 → 4 × 6 in 2–3-week blocks; tempo 3 s down, 1 s pause, 3 s up",
+  "sets": 4,
+  "reps": "6–15",
+  "holdSeconds": null,
+  "minutes": 10,
+  "perSide": true,
+  "frequency": "Every other day; isometrics on the days between",
+  "steps": [
+   "Set up a Bulgarian split squat: rear foot on a bench, front shin near vertical, dumbbells in the hands.",
+   "Lower for 3 s, pause 1 s at the bottom, stand up over 3 s.",
+   "Choose a load where a fifth set would be impossible.",
+   "Pain during and after should stay at or below 3/10."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ],
+  "equipmentOptions": [
+   [
+    "dumbbells",
+    "bench"
+   ],
+   [
+    "dumbbells",
+    "flat-bench"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "rear-foot-elevated-split-squat",
+  "warmupStep": null,
+  "sources": [
+   "su-patellar-tendon"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "heavy-slow-box-squat",
+  "name": "Heavy-slow box squat",
+  "area": "knee",
+  "category": "load",
+  "dose": "Box squat to parallel at 50–70% of 1RM; 4 × 15 → 4 × 12 → 4 × 10 → 4 × 8 → 4 × 6; tempo 3 s down, 1 s pause, 3 s up",
+  "sets": 4,
+  "reps": "6–15",
+  "holdSeconds": null,
+  "minutes": 12,
+  "perSide": false,
+  "frequency": "Every other day; isometrics on the days between",
+  "steps": [
+   "Set a box so the hip crease sits level with the knee when you are seated on it.",
+   "Squat down for 3 s and sit on the box without rocking or relaxing; pause 1 s.",
+   "Stand up over 3 s with hips and chest rising together.",
+   "Pain during and after should stay at or below 3/10."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "barbell",
+   "power-rack",
+   "step-box"
+  ],
+  "equipmentOptions": [
+   [
+    "barbell",
+    "power-rack",
+    "step-box"
+   ],
+   [
+    "barbell",
+    "power-rack",
+    "bench"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "squat",
+  "warmupStep": null,
+  "sources": [
+   "su-patellar-tendon"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "box-landing",
+  "name": "Box landing",
+  "area": "knee",
+  "category": "load",
+  "dose": "2 × 20 landings from a 15–20 cm (6–8 in) box",
+  "sets": 2,
+  "reps": "20",
+  "holdSeconds": null,
+  "minutes": 4,
+  "perSide": false,
+  "frequency": "Every third day; change one variable per session",
+  "steps": [
+   "Stand on a 15–20 cm box.",
+   "Step off and land on both feet quietly, hips back, knees over the toes.",
+   "Stand up, step back on and repeat."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "step-box"
+  ],
+  "equipmentOptions": [
+   [
+    "step-box"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-patellar-tendon",
+   "su-achilles"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "small-double-leg-jumps",
+  "name": "Small double-leg jumps",
+  "area": "knee",
+  "category": "load",
+  "dose": "3–4 × 10–20 small jumps",
+  "sets": 3,
+  "reps": "10–20",
+  "holdSeconds": null,
+  "minutes": 4,
+  "perSide": false,
+  "frequency": "Every third day; change one variable per session",
+  "steps": [
+   "Stand with the feet hip-width apart.",
+   "Jump a few centimetres off the floor and land quietly on both feet.",
+   "Keep the knees over the toes; reset between jumps if the landing gets loud."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-patellar-tendon"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "pogo-hops",
+  "name": "Pogo hops",
+  "area": "achilles",
+  "category": "load",
+  "dose": "3–4 × 30–50 hops",
+  "sets": 3,
+  "reps": "30–50",
+  "holdSeconds": null,
+  "minutes": 4,
+  "perSide": false,
+  "frequency": "Every third day; change one variable per session",
+  "steps": [
+   "Stand tall with the knees nearly straight.",
+   "Bounce off the balls of the feet with quick, short contacts.",
+   "Keep the hops low and the heels just off the floor."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-achilles"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "jog-intervals",
+  "name": "Jog intervals",
+  "area": "achilles",
+  "category": "load",
+  "dose": "1-min jogs with walking between; add bouts one session at a time (no fixed count is published)",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": null,
+  "minutes": 1,
+  "perSide": false,
+  "frequency": "Every third day at first",
+  "steps": [
+   "Jog 1 min at an easy pace, then walk until your breathing settles.",
+   "Add bouts, then pace, then distance, one variable per session.",
+   "If the tendon is stiffer the next morning, drop back to the last bout count."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   [],
+   [
+    "treadmill"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-achilles"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "achilles-isometric",
+  "name": "Standing calf isometric hold",
+  "area": "achilles",
+  "category": "isometric",
+  "dose": "5 × 45 s, up to 2 min rest",
+  "sets": 5,
+  "reps": null,
+  "holdSeconds": 45,
+  "minutes": 8,
+  "perSide": false,
+  "frequency": "2–3 times a day; 1–2 weeks at most as the only calf exercise",
+  "steps": [
+   "Stand on both feet holding a rail.",
+   "Rise halfway up onto the toes and hold 45 s.",
+   "Rest up to 2 min; repeat 5 times.",
+   "Do these standing, not seated."
+  ],
+  "cautions": [],
+  "progression": "Both legs → both legs with weight → one leg → one leg with weight",
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   [],
+   [
+    "dumbbells"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-achilles"
+  ],
+  "videoID": "zw43enZOyc8",
+  "videoNote": "Squat University topic video (Achilles tendon pain); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "calf-heavy-slow",
+  "name": "Heavy-slow calf raises (seated and standing)",
+  "area": "achilles",
+  "category": "load",
+  "dose": "Seated soleus raise and standing calf raise, 3 s up and 3 s down; 4 × 15 → 4 × 12 → 4 × 10 → 4 × 8 → 4 × 6, 1–3 weeks per stage",
+  "sets": 4,
+  "reps": "6–15",
+  "holdSeconds": null,
+  "minutes": 10,
+  "perSide": false,
+  "frequency": "Every other day; isometrics on the days between",
+  "steps": [
+   "Seated: sit on a bench, balls of the feet on the floor or a plate, a heavy dumbbell on the thigh just above the knee.",
+   "Standing: knees straight, holding a dumbbell or in a standing calf machine.",
+   "Raise the heels over 3 s, lower over 3 s.",
+   "Choose a load that makes the last reps of each set hard; next-day stiffness means reduce the last thing you changed."
+  ],
+  "cautions": [
+   "With pain at the heel bone, lower only to flat, not below it (no stretch at the bottom)."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ],
+  "equipmentOptions": [
+   [
+    "dumbbells",
+    "bench"
+   ],
+   [
+    "calf-raise",
+    "standing-calf"
+   ],
+   [
+    "dumbbells",
+    "flat-bench"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "seated-db-calf-raise",
+  "warmupStep": null,
+  "sources": [
+   "su-achilles"
+  ],
+  "videoID": "zw43enZOyc8",
+  "videoNote": "Squat University topic video (Achilles tendon pain); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "thoracic-peanut-mobilisation",
+  "name": "Thoracic peanut mobilisation",
+  "area": "thoracic",
+  "category": "mobilise",
+  "dose": "2–3 × 15 small crunches per stiff segment",
+  "sets": 2,
+  "reps": "15",
+  "holdSeconds": null,
+  "minutes": 3,
+  "perSide": false,
+  "frequency": "Daily while the rotation or overhead screens fail",
+  "steps": [
+   "Tape two lacrosse or tennis balls together into a 'peanut'.",
+   "Lie on your back with the peanut across the upper back, one ball on each side of the spine.",
+   "Cross the arms over the chest and do small crunches without arching the lower back.",
+   "Move the peanut up one segment and repeat; retest thoracic rotation."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [
+   "Two lacrosse or tennis balls taped together"
+  ],
+  "exerciseID": null,
+  "warmupStep": 2,
+  "sources": [
+   "su-thoracic",
+   "su-overhead-mobility"
+  ],
+  "videoID": "5wv670fHuG4",
+  "videoNote": "Squat University topic video (thoracic mobility routine); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "prayer-stretch",
+  "name": "Prayer stretch",
+  "area": "thoracic",
+  "category": "stretch",
+  "dose": "3–4 holds of 30 s (about 5 breaths)",
+  "sets": 1,
+  "reps": "3–4",
+  "holdSeconds": 30,
+  "minutes": 2.5,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Kneel facing a bench, elbows on it, palms together.",
+   "Sit the hips back towards the heels and let the chest sink towards the floor with the ribs down.",
+   "Take 5 slow breaths (about 30 s), relax, repeat 3–4 times."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bench"
+  ],
+  "equipmentOptions": [
+   [
+    "bench"
+   ],
+   [
+    "flat-bench"
+   ],
+   []
+  ],
+  "props": [
+   "Foam roller (floor version)"
+  ],
+  "exerciseID": null,
+  "warmupStep": 4,
+  "sources": [
+   "su-thoracic"
+  ],
+  "videoID": "5wv670fHuG4",
+  "videoNote": "Squat University topic video (thoracic mobility routine); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "quadruped-rotation",
+  "name": "Quadruped thoracic rotation",
+  "area": "thoracic",
+  "category": "mobilise",
+  "dose": "10 × 10-s holds per side",
+  "sets": 1,
+  "reps": "10",
+  "holdSeconds": 10,
+  "minutes": 4,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Get onto hands and knees with the hips over the knees.",
+   "Put one hand behind your head.",
+   "Rotate that elbow up towards the ceiling, following it with your eyes; hold 10 s.",
+   "Return and repeat 10 times, then switch sides."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 2,
+  "sources": [
+   "su-thoracic"
+  ],
+  "videoID": "5wv670fHuG4",
+  "videoNote": "Squat University topic video (thoracic mobility routine); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "lock-in-rotation",
+  "name": "Lock-in thoracic rotation",
+  "area": "thoracic",
+  "category": "activate",
+  "dose": "10–20 per side",
+  "sets": 1,
+  "reps": "10–20",
+  "holdSeconds": null,
+  "minutes": 2,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Kneel and sit the hips back towards the heels with one elbow on the floor between the knees.",
+   "Put the other hand behind your head.",
+   "Rotate that elbow up towards the ceiling, then return.",
+   "Repeat 10–20 times per side, then retest thoracic rotation."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-thoracic"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "lat-pec-soft-tissue",
+  "name": "Lat roll and pec ball release",
+  "area": "shoulder",
+  "category": "roll",
+  "dose": "1 × 1–2 min per area (lat, pec)",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": null,
+  "minutes": 3,
+  "perSide": true,
+  "frequency": "Daily while the overhead screens fail",
+  "steps": [
+   "Lat: lie on your side with a foam roller under the armpit, arm overhead, palm up; roll slowly down the side of the back.",
+   "Pec: pin a lacrosse ball between the front of the chest (just inside the shoulder) and a wall; move the arm slowly.",
+   "Spend 1–2 min per area, then retest the wall angel or the supine lat screen."
+  ],
+  "cautions": [
+   "Tingling down the arm means too much pressure; move off the spot."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [
+   "Foam roller",
+   "Lacrosse ball",
+   "Wall"
+  ],
+  "exerciseID": null,
+  "warmupStep": 3,
+  "sources": [
+   "su-lat-pec",
+   "su-overhead-mobility"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "box-lat-stretch",
+  "name": "Box lat stretch",
+  "area": "shoulder",
+  "category": "stretch",
+  "dose": "3–5 holds of 5 breaths",
+  "sets": 1,
+  "reps": "3–5",
+  "holdSeconds": 20,
+  "minutes": 2.5,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Kneel facing a box or bench, holding a stick shoulder-width with the palms up and the elbows on the box.",
+   "Sit the hips back and drop the head between the arms until the sides of the back stretch.",
+   "Keep the ribs down; hold 5 breaths and repeat 3–5 times."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "step-box"
+  ],
+  "equipmentOptions": [
+   [
+    "step-box"
+   ],
+   [
+    "bench"
+   ],
+   [
+    "flat-bench"
+   ]
+  ],
+  "props": [
+   "Stick or PVC pipe"
+  ],
+  "exerciseID": null,
+  "warmupStep": 4,
+  "sources": [
+   "su-lat-pec"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "eccentric-chin-up",
+  "name": "Eccentric chin-up",
+  "area": "shoulder",
+  "category": "load",
+  "dose": "2–3 × 5 reps with a 5-s lowering",
+  "sets": 2,
+  "reps": "5",
+  "holdSeconds": 5,
+  "minutes": 4,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Jump or step to the top of a chin-up with an underhand grip, chin over the bar.",
+   "Lower for at least 5 s to a full hang.",
+   "Step back up and repeat.",
+   "Regress to a lat pulldown with the same 5-s lowering."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "pullup-bar"
+  ],
+  "equipmentOptions": [
+   [
+    "pullup-bar"
+   ],
+   [
+    "lat-pulldown"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "chin-up",
+  "warmupStep": null,
+  "sources": [
+   "su-lat-pec"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "corner-pec-stretch",
+  "name": "Corner pec stretch",
+  "area": "shoulder",
+  "category": "stretch",
+  "dose": "3 × 10–30 s",
+  "sets": 3,
+  "reps": null,
+  "holdSeconds": 10,
+  "minutes": 2,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Stand in a doorway or corner with the arms in an 'L', forearms on the frame at shoulder height.",
+   "Step forward until the chest stretches without the lower back arching.",
+   "Hold 10–30 s and repeat 3 times."
+  ],
+  "cautions": [
+   "Skip it if the shoulder feels loose or unstable; it puts torque on the front of the joint."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [
+   "Doorway or corner"
+  ],
+  "exerciseID": null,
+  "warmupStep": 4,
+  "sources": [
+   "su-lat-pec"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "reach-roll-lift",
+  "name": "Reach, roll and lift",
+  "area": "shoulder",
+  "category": "activate",
+  "dose": "2 × 5–10 per arm with a 3-s lift",
+  "sets": 2,
+  "reps": "5–10",
+  "holdSeconds": 3,
+  "minutes": 2,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Kneel and sit back on the heels with the forearms on the floor.",
+   "Reach one arm forward, roll the palm up, then lift the arm off the floor.",
+   "Hold the lift 3 s, lower and repeat."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-lat-pec"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "inverted-row-hold",
+  "name": "Inverted row with top hold",
+  "area": "shoulder",
+  "category": "load",
+  "dose": "2–3 × 10 with a 3-s hold at the top",
+  "sets": 2,
+  "reps": "10",
+  "holdSeconds": 3,
+  "minutes": 4,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Hang under a bar at hip height (or rings or a suspension trainer), body straight, heels on the floor.",
+   "Brace, then pull the chest to the bar.",
+   "Hold 3 s at the top, then control the lowering (1–3 s).",
+   "Make it harder by walking the feet forward or raising them."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "rings"
+  ],
+  "equipmentOptions": [
+   [
+    "rings"
+   ],
+   [
+    "suspension"
+   ],
+   [
+    "barbell",
+    "power-rack"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "ring-row",
+  "warmupStep": null,
+  "sources": [
+   "su-lat-pec",
+   "su-core-rehab-performance"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "er-press",
+  "name": "Band row, rotate and press",
+  "area": "shoulder",
+  "category": "stability",
+  "dose": "2–3 × 10 with 3-s pauses at each position",
+  "sets": 2,
+  "reps": "10",
+  "holdSeconds": 3,
+  "minutes": 4,
+  "perSide": true,
+  "frequency": "Before pressing",
+  "steps": [
+   "Hold a band anchored at chest height, arm out in front.",
+   "Row the elbow back to shoulder height; pause 3 s.",
+   "Rotate the forearm up into an 'L'; pause 3 s.",
+   "Press overhead; pause 3 s, then reverse the steps."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-scapular-stability",
+   "su-scapular-stability-2"
+  ],
+  "videoID": "ztQRlsR44M8",
+  "videoNote": "Squat University topic video (3-minute shoulder warm-up); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "floor-to-wall-angel",
+  "name": "Floor angel to wall angel",
+  "area": "shoulder",
+  "category": "activate",
+  "dose": "2–3 × 10",
+  "sets": 2,
+  "reps": "10",
+  "holdSeconds": null,
+  "minutes": 2,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Lie on your back, knees bent, arms in an 'L' on the floor.",
+   "Slide the arms overhead and back down while the backs of the hands stay on the floor and the lower back stays flat.",
+   "Once this is clean, do the same standing with your back against a wall."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-scapular-stability"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "wall-slide-drill",
+  "name": "Serratus wall slide",
+  "area": "shoulder",
+  "category": "activate",
+  "dose": "2–3 × 10–20",
+  "sets": 2,
+  "reps": "10–20",
+  "holdSeconds": null,
+  "minutes": 2,
+  "perSide": false,
+  "frequency": "Before pressing",
+  "steps": [
+   "Face a wall with the forearms on it; a foam roller under the forearms or a band around the wrists makes it harder.",
+   "Push the forearms lightly into the wall and slide them up into a 'Y', letting the shoulder blades travel round.",
+   "Keep the ribs down; slide back down and repeat."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   [],
+   [
+    "bands"
+   ]
+  ],
+  "props": [
+   "Wall",
+   "Foam roller (optional)"
+  ],
+  "exerciseID": "wall-slide",
+  "warmupStep": 5,
+  "sources": [
+   "su-serratus",
+   "su-scapular-stability"
+  ],
+  "videoID": "_pjMki88Qd8",
+  "videoNote": "Squat University topic video (shoulder warm-up); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "side-lying-external-rotation",
+  "name": "Side-lying external rotation",
+  "area": "shoulder",
+  "category": "stability",
+  "dose": "2–3 × 15–20 per side",
+  "sets": 2,
+  "reps": "15–20",
+  "holdSeconds": null,
+  "minutes": 3,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Lie on your side with a rolled towel between the top elbow and the ribs.",
+   "Holding a light dumbbell, rotate the forearm up while the elbow stays on the towel.",
+   "Control the lowering (1–3 s), lift as fast as form allows."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "dumbbells"
+  ],
+  "equipmentOptions": [
+   [
+    "dumbbells"
+   ]
+  ],
+  "props": [
+   "Rolled towel"
+  ],
+  "exerciseID": "side-lying-external-rotation",
+  "warmupStep": 5,
+  "sources": [
+   "su-scapular-stability",
+   "rotator-cuff-guideline"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "banded-w",
+  "name": "Banded W",
+  "area": "shoulder",
+  "category": "stability",
+  "dose": "2–3 × 15–20 with a 5–10-s hold",
+  "sets": 2,
+  "reps": "15–20",
+  "holdSeconds": 5,
+  "minutes": 5,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Hold a light band with both hands, elbows bent at your sides, palms up.",
+   "Pull the hands apart into a 'W' by rotating the forearms out, shoulder blades back and down.",
+   "Hold 5–10 s, return and repeat."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-scapular-stability"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "prone-t-raise",
+  "name": "Prone T raise",
+  "area": "shoulder",
+  "category": "stability",
+  "dose": "2–3 × 15–20 with a 3–5-s hold",
+  "sets": 2,
+  "reps": "15–20",
+  "holdSeconds": 3,
+  "minutes": 4,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Lie face down on a bench, arms hanging, thumbs up.",
+   "Raise the arms straight out to the sides into a 'T', squeezing the shoulder blades together.",
+   "Hold 3–5 s, then lower over 1–3 s."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bench"
+  ],
+  "equipmentOptions": [
+   [
+    "bench"
+   ],
+   [
+    "flat-bench"
+   ],
+   [
+    "bench",
+    "dumbbells"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-scapular-stability"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "bottoms-up-kb-press",
+  "name": "Bottoms-up kettlebell press",
+  "area": "shoulder",
+  "category": "stability",
+  "dose": "2–3 × 10 per side with a 5-s hold at the top",
+  "sets": 2,
+  "reps": "10",
+  "holdSeconds": 5,
+  "minutes": 4,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Half-kneel and hold a light kettlebell upside down (bell up) by the handle at shoulder height.",
+   "Press it up in the scapular plane, about 30° forward of the side, keeping the bell upright.",
+   "Hold 5 s at the top, then control the lowering (1–3 s)."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "kettlebells"
+  ],
+  "equipmentOptions": [
+   [
+    "kettlebells"
+   ],
+   [
+    "kettlebells",
+    "bands"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-scapular-stability"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "full-can-raise",
+  "name": "Full-can raise",
+  "area": "shoulder",
+  "category": "stability",
+  "dose": "2 × 15–20, building to 3–4 × 10 with load",
+  "sets": 2,
+  "reps": "15–20",
+  "holdSeconds": null,
+  "minutes": 3,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Stand holding light dumbbells with the thumbs up.",
+   "Raise the arms to shoulder height, about 30° forward of the sides.",
+   "Control the lowering (1–3 s), lift as fast as form allows.",
+   "Keep the thumbs up (full can), never down."
+  ],
+  "cautions": [],
+  "progression": "2 × 15–20 light → 3–4 × 10 heavier",
+  "ladder": null,
+  "equipment": [
+   "dumbbells"
+  ],
+  "equipmentOptions": [
+   [
+    "dumbbells"
+   ],
+   [
+    "bands"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "scaption",
+  "warmupStep": 5,
+  "sources": [
+   "su-scapular-stability",
+   "su-shoulder-screen"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "press-to-windmill",
+  "name": "Half-kneeling press to windmill",
+  "area": "shoulder",
+  "category": "stability",
+  "dose": "2–3 × 3–5 per side",
+  "sets": 2,
+  "reps": "3–5",
+  "holdSeconds": null,
+  "minutes": 3,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Half-kneel holding a light dumbbell or kettlebell at the shoulder.",
+   "Press it overhead and lock the elbow.",
+   "Keeping the arm vertical and your eyes on the weight, rotate and lower the free hand towards the floor, then return.",
+   "Lower the weight to the shoulder; that is 1 rep."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "kettlebells"
+  ],
+  "equipmentOptions": [
+   [
+    "kettlebells"
+   ],
+   [
+    "dumbbells"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-elbow"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "paused-pull-up",
+  "name": "Paused pull-up",
+  "area": "shoulder",
+  "category": "load",
+  "dose": "2–3 × 5: 5–10-s hang, 5-s shoulder-blade pull, then finish the pull-up",
+  "sets": 2,
+  "reps": "5",
+  "holdSeconds": 5,
+  "minutes": 4,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Hang from the bar for 5–10 s.",
+   "Pull the shoulder blades down and back without bending the elbows; hold 5 s.",
+   "Finish the pull-up, then control the lowering (1–3 s)."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "pullup-bar"
+  ],
+  "equipmentOptions": [
+   [
+    "pullup-bar"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "pull-up",
+  "warmupStep": null,
+  "sources": [
+   "su-elbow"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "diaphragmatic-breathing-drill",
+  "name": "Belly-and-sides breathing",
+  "area": "trunk",
+  "category": "activate",
+  "dose": "20 breaths",
+  "sets": 1,
+  "reps": "20",
+  "holdSeconds": null,
+  "minutes": 2,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Press your thumbs into your sides just above the hips.",
+   "Breathe in through the nose so the sides push the thumbs out and the lower ribs widen; the chest stays down.",
+   "Breathe out fully and repeat for 20 breaths.",
+   "Then practise the brace: big breath first, then stiffen the whole trunk as if about to take a punch."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": "relaxed-diaphragmatic-breathing",
+  "warmupStep": 5,
+  "sources": [
+   "su-video-breathe-brace",
+   "su-breathing"
+  ],
+  "videoID": "TRmayQcweUc",
+  "videoNote": "Squat University breathe-and-brace video."
+ },
+ {
+  "id": "supine-brace",
+  "name": "Supine brace hold",
+  "area": "trunk",
+  "category": "stability",
+  "dose": "3 × 10 holds of 10–20 s",
+  "sets": 3,
+  "reps": "10",
+  "holdSeconds": 10,
+  "minutes": 6,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Lie on your back with the knees bent.",
+   "Breathe into the stomach and sides, then brace the whole trunk 360° as if wearing a tight corset.",
+   "Hold 10–20 s while taking small breaths behind the brace.",
+   "Relax fully, then repeat."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-core-stability",
+   "su-breathing"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "cat-camel",
+  "name": "Cat–camel",
+  "area": "trunk",
+  "category": "mobilise",
+  "dose": "5–6 slow cycles",
+  "sets": 1,
+  "reps": "5–6",
+  "holdSeconds": null,
+  "minutes": 1,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Get onto hands and knees.",
+   "Round the back up slowly, then let it sag down slowly, moving through the whole spine.",
+   "Stay in the pain-free part of the range: a light stretch, never pain.",
+   "Do 5–6 cycles, then go straight into the Big 3."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 2,
+  "sources": [
+   "su-mcgill-big3"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "mcgill-curl-up",
+  "name": "McGill curl-up",
+  "area": "trunk",
+  "category": "stability",
+  "dose": "10-s holds in a descending pyramid: 5-3-1 (or 6-4-2) reps, 20–30 s rest between sets",
+  "sets": 3,
+  "reps": "5-3-1",
+  "holdSeconds": 10,
+  "minutes": 3,
+  "perSide": false,
+  "frequency": "Daily in rehab, not right after waking; weekly for prevention",
+  "steps": [
+   "Lie on your back with one knee bent and the other leg straight; slide the hands under the lower back to keep its small arch.",
+   "Brace, then lift the head and shoulders 2.5–5 cm (1–2 in) off the floor as one unit, chin not tucked.",
+   "Hold 10 s with small breaths, then lower.",
+   "Progress by adding reps, never longer holds; then pre-brace or lift the elbows off the floor."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": "curl-up",
+  "warmupStep": 5,
+  "sources": [
+   "su-mcgill-big3",
+   "su-back-pain-steps"
+  ],
+  "videoID": "2_e4I-brfqs",
+  "videoNote": "Squat University Big 3 / core video."
+ },
+ {
+  "id": "mcgill-side-bridge",
+  "name": "McGill side bridge",
+  "area": "trunk",
+  "category": "stability",
+  "dose": "10-s holds in a descending pyramid: 5-3-1 (or 6-4-2) reps, 20–30 s rest between sets, each side",
+  "sets": 3,
+  "reps": "5-3-1",
+  "holdSeconds": 10,
+  "minutes": 4,
+  "perSide": true,
+  "frequency": "Daily in rehab, not right after waking; weekly for prevention",
+  "steps": [
+   "Lie on your side on one elbow, knees bent, shoulder over the elbow.",
+   "Lift the hips so shoulder, hip and knee form a straight line; hold 10 s.",
+   "Ladder: knees bent → hand on hip → straight legs on the feet → rolling from one side to the other.",
+   "Regression: side-lying leg lift held 8–10 s."
+  ],
+  "cautions": [
+   "If pressing on a painful outer hip hurts, stay on the knee version on that side and stop if pain climbs."
+  ],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 5,
+  "sources": [
+   "su-mcgill-big3"
+  ],
+  "videoID": "fAxabPIkAro",
+  "videoNote": "Squat University daily core routine."
+ },
+ {
+  "id": "mcgill-bird-dog",
+  "name": "McGill bird dog",
+  "area": "trunk",
+  "category": "stability",
+  "dose": "10-s holds in a descending pyramid: 5-3-1 (or 6-4-2) reps, 20–30 s rest between sets, each side",
+  "sets": 3,
+  "reps": "5-3-1",
+  "holdSeconds": 10,
+  "minutes": 4,
+  "perSide": true,
+  "frequency": "Daily in rehab, not right after waking; weekly for prevention",
+  "steps": [
+   "Get onto hands and knees with the spine neutral; brace.",
+   "Reach one arm forward and the opposite leg back; kick the heel back and make a fist.",
+   "Hold 10 s, then sweep the hand and knee under the body without touching down, and repeat.",
+   "A stick laid along the spine should keep contact with the head, upper back and tailbone.",
+   "Regress to leg only or hands on a bench; progress by drawing small squares with the hand and foot."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [
+   "Stick or PVC pipe (optional)"
+  ],
+  "exerciseID": "bird-dog",
+  "warmupStep": 5,
+  "sources": [
+   "su-mcgill-big3",
+   "su-core-stability"
+  ],
+  "videoID": "Woz8RYQnbhU",
+  "videoNote": "Squat University Big 3 technique video."
+ },
+ {
+  "id": "zombie-front-squat",
+  "name": "Zombie front squat",
+  "area": "trunk",
+  "category": "stability",
+  "dose": "Empty bar 2–3 × 5 while learning; later 1–3 reps per set with light load",
+  "sets": 2,
+  "reps": "5",
+  "holdSeconds": null,
+  "minutes": 4,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Take an empty bar in the front rack, then let go and hold the arms straight out in front.",
+   "Breathe in, brace and squat to depth with the chest up; the bar must stay on the shoulders.",
+   "If the arms drop or the bar rolls, the trunk gave way: lighten the bar or rebrace.",
+   "Control the lowering (1–3 s), lift as fast as form allows."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "barbell",
+   "power-rack"
+  ],
+  "equipmentOptions": [
+   [
+    "barbell",
+    "power-rack"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "front-squat",
+  "warmupStep": null,
+  "sources": [
+   "su-core-stability",
+   "su-core-rehab-performance"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "pallof-press",
+  "name": "Pallof press",
+  "area": "trunk",
+  "category": "stability",
+  "dose": "2–3 × 10 per side with a 5-s hold",
+  "sets": 2,
+  "reps": "10",
+  "holdSeconds": 5,
+  "minutes": 4,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Anchor a band or cable at chest height to one side; stand side-on with the feet shoulder-width apart.",
+   "Brace and hold the handle at the chest.",
+   "Press the hands straight out and hold 5 s without the trunk turning towards the anchor.",
+   "Bring the hands back; repeat 10, then face the other way."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ],
+   [
+    "cable"
+   ],
+   [
+    "single-cable"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "band-pallof-press",
+  "warmupStep": 5,
+  "sources": [
+   "su-core-rehab-performance"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "suitcase-carry",
+  "name": "Suitcase carry",
+  "area": "trunk",
+  "category": "stability",
+  "dose": "Start with 4.5–9 kg (10–20 lb) in one hand; walk until posture slips, then switch hands (no distance is published)",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": null,
+  "minutes": 3,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Hold a kettlebell or dumbbell in one hand at your side.",
+   "Stand tall, brace and walk without leaning towards or away from the weight.",
+   "Stop when you start to lean, rest, then carry in the other hand.",
+   "Keep the wrist straight; this is also the early grip option for outer-elbow pain."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "kettlebells"
+  ],
+  "equipmentOptions": [
+   [
+    "kettlebells"
+   ],
+   [
+    "dumbbells"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-core-rehab-performance",
+   "su-elbow"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "one-arm-row-anti-rotation",
+  "name": "One-arm anti-rotation row",
+  "area": "trunk",
+  "category": "stability",
+  "dose": "2–3 × 10 per side with a 2-s hold",
+  "sets": 2,
+  "reps": "10",
+  "holdSeconds": 2,
+  "minutes": 3,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Stand facing a band or cable at chest height, holding it in one hand.",
+   "Brace and row the elbow back without the trunk turning.",
+   "Hold 2 s, then control the lowering (1–3 s)."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ],
+   [
+    "single-cable"
+   ],
+   [
+    "cable"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "single-arm-cable-row",
+  "warmupStep": null,
+  "sources": [
+   "su-core-rehab-performance"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "hip-dominant-squat-drill",
+  "name": "Hip-dominant squat drill (short-stop squat)",
+  "area": "low-back",
+  "category": "stability",
+  "dose": "10–20 reps a day",
+  "sets": 1,
+  "reps": "10–20",
+  "holdSeconds": null,
+  "minutes": 2,
+  "perSide": false,
+  "frequency": "Daily",
+  "steps": [
+   "Stand with the feet shoulder-width apart and the hands on the fronts of the thighs.",
+   "Push the hips back and slide the hands down to the knees, keeping the back flat.",
+   "Stand back up by driving the hips forward.",
+   "Add load only when every rep looks clean and is pain-free."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-back-pain-steps"
+  ],
+  "videoID": "q4BV_xNYbsY",
+  "videoNote": "Squat University topic video (7 steps for back pain); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "walking-intervals",
+  "name": "Brisk walking",
+  "area": "general",
+  "category": "load",
+  "dose": "2–3 walks of 10–15 min a day with an arm swing; if pain starts at 5 min, walk 3 min every hour instead",
+  "sets": 2,
+  "reps": null,
+  "holdSeconds": null,
+  "minutes": 10,
+  "perSide": false,
+  "frequency": "Daily",
+  "steps": [
+   "Walk at a brisk pace with a full arm swing.",
+   "Stop before the point where pain usually starts.",
+   "Build towards 2–3 walks of 10–15 min a day."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   [],
+   [
+    "treadmill"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-back-pain-steps",
+   "su-mcgill-big3",
+   "su-dont-ice"
+  ],
+  "videoID": "q4BV_xNYbsY",
+  "videoNote": "Squat University topic video (7 steps for back pain); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "paused-deadlift",
+  "name": "Paused deadlift",
+  "area": "low-back",
+  "category": "load",
+  "dose": "Up to 3 reps per set with a 2–5-s pause at mid-shin, just below the knee or just above it",
+  "sets": 1,
+  "reps": "1–3",
+  "holdSeconds": 2,
+  "minutes": 6,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Set up: bar over mid-foot and touching the shins, rear delts over the bar.",
+   "Get tight before the bar moves: lock the elbows, squeeze the lats, pull the slack out of the bar.",
+   "Lift to the pause point, hold 2–5 s with the back flat, then finish the lift.",
+   "Lower as an RDL to the knee, then squat the bar to the floor; control the lowering (1–3 s)."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "barbell"
+  ],
+  "equipmentOptions": [
+   [
+    "barbell"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-core-rehab-performance",
+   "su-deadlift"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "sciatic-nerve-glide",
+  "name": "Seated sciatic nerve glide",
+  "area": "low-back",
+  "category": "mobilise",
+  "dose": "10 reps, about 5 s per cycle, a few times a day",
+  "sets": 1,
+  "reps": "10",
+  "holdSeconds": null,
+  "minutes": 1,
+  "perSide": true,
+  "frequency": "A few times a day, not right after waking",
+  "steps": [
+   "Sit tall on the edge of a bed or chair.",
+   "Straighten the knee and pull the toes up while you look up.",
+   "Then bend the knee and point the toes while you look down.",
+   "Move slowly, about 5 s per cycle; stop if the leg symptoms build."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-back-pain-steps"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "isometric-wrist-extension",
+  "name": "Isometric wrist extension hold",
+  "area": "elbow",
+  "category": "isometric",
+  "dose": "4–5 holds of 30–45 s",
+  "sets": 4,
+  "reps": null,
+  "holdSeconds": 30,
+  "minutes": 5,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Rest the forearm on your thigh or a bench, palm down, wrist just past the edge, holding a light dumbbell.",
+   "Hold the wrist level for 30–45 s.",
+   "Check that pain settles by the second or third hold; if it does not, use a lighter dumbbell.",
+   "Raise the weight over the sessions until 45 s is hard but still pain-free."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ],
+  "equipmentOptions": [
+   [
+    "dumbbells",
+    "bench"
+   ],
+   [
+    "dumbbells",
+    "flat-bench"
+   ],
+   [
+    "dumbbells"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "reverse-wrist-curl",
+  "warmupStep": 5,
+  "sources": [
+   "su-elbow"
+  ],
+  "videoID": "4Cb6JK3-co4",
+  "videoNote": "Squat University topic video (tennis elbow); it covers this drill family, not necessarily this exact drill."
+ },
+ {
+  "id": "wrist-curl-slow",
+  "name": "Slow wrist curl (extension or flexion)",
+  "area": "elbow",
+  "category": "load",
+  "dose": "3–4 × 10–15 at 3 s up, 3 s down",
+  "sets": 3,
+  "reps": "10–15",
+  "holdSeconds": null,
+  "minutes": 5,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Support the forearm on a bench with the wrist over the edge.",
+   "Palm down trains wrist extension (outer-elbow pain); palm up trains wrist flexion (inner-elbow pain).",
+   "Lift over 3 s, lower over 3 s."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ],
+  "equipmentOptions": [
+   [
+    "dumbbells",
+    "bench"
+   ],
+   [
+    "dumbbells",
+    "flat-bench"
+   ]
+  ],
+  "props": [],
+  "exerciseID": "reverse-wrist-curl",
+  "warmupStep": null,
+  "sources": [
+   "su-elbow"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "rack-hold",
+  "name": "Rack hold",
+  "area": "elbow",
+  "category": "isometric",
+  "dose": "10 × 10-s holds",
+  "sets": 1,
+  "reps": "10",
+  "holdSeconds": 10,
+  "minutes": 4,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Set a barbell in the rack at hip height.",
+   "Grip it with a straight wrist, stand up with it and hold 10 s.",
+   "Set it down and repeat 10 times."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "barbell",
+   "power-rack"
+  ],
+  "equipmentOptions": [
+   [
+    "barbell",
+    "power-rack"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-elbow"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "banded-elbow-mobilisation",
+  "name": "Banded elbow mobilisation",
+  "area": "elbow",
+  "category": "mobilise",
+  "dose": "10–20 fist clench-and-relax reps; stop if it gives no immediate relief",
+  "sets": 1,
+  "reps": "10–20",
+  "holdSeconds": null,
+  "minutes": 1.5,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Anchor a thick band and loop it around the forearm just below the elbow crease.",
+   "Step away so the band pulls the forearm sideways, away from the body.",
+   "Clench a fist and relax, 10–20 times.",
+   "Keep it only if the elbow feels better straight away."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [
+   "bands"
+  ],
+  "equipmentOptions": [
+   [
+    "bands"
+   ],
+   [
+    "bands",
+    "power-rack"
+   ]
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": 2,
+  "sources": [
+   "su-elbow"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "forearm-soft-tissue",
+  "name": "Forearm ball release",
+  "area": "elbow",
+  "category": "roll",
+  "dose": "About 1 min per forearm, then retest the prayer wrist test",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": null,
+  "minutes": 1,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Rest the forearm on a bench and press a lacrosse ball (or a barbell) into the forearm muscles.",
+   "Roll slowly from wrist to elbow, pausing on tender spots.",
+   "Retest the prayer position."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [
+   "Lacrosse ball"
+  ],
+  "exerciseID": null,
+  "warmupStep": 3,
+  "sources": [
+   "su-elbow"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "arm-nerve-slider",
+  "name": "Arm nerve slider",
+  "area": "elbow",
+  "category": "mobilise",
+  "dose": "A few slow reps every few hours, kept only if symptoms ease (no fixed count is published)",
+  "sets": 1,
+  "reps": null,
+  "holdSeconds": null,
+  "minutes": 1,
+  "perSide": true,
+  "frequency": "Every few hours, only if it helps",
+  "steps": [
+   "Move the arm and head together so the nerve slides rather than stretches: as the arm straightens, tilt the head towards it; as it bends, tilt the head away.",
+   "Keep each rep slow and symptom-free.",
+   "Stop if tingling increases."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-elbow"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "single-leg-balance-hinge",
+  "name": "Single-leg balance with mini hinge",
+  "area": "hamstring",
+  "category": "stability",
+  "dose": "2 × 10 holds of 10–20 s per side, eyes open, then eyes closed",
+  "sets": 2,
+  "reps": "10",
+  "holdSeconds": 10,
+  "minutes": 7,
+  "perSide": true,
+  "frequency": null,
+  "steps": [
+   "Stand barefoot on the injured leg with the tripod foot set.",
+   "Hinge a few degrees forward with a slight knee bend.",
+   "Hold 10–20 s, return; repeat 10 times.",
+   "Progress to eyes closed."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-hamstring-strain"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "high-knee-agility",
+  "name": "High-knee agility",
+  "area": "hamstring",
+  "category": "load",
+  "dose": "2–3 × 20 s",
+  "sets": 2,
+  "reps": null,
+  "holdSeconds": 20,
+  "minutes": 2,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Start with a high-knee march on the spot.",
+   "Move to quick high-knee running on the spot once the march is pain-free.",
+   "Build speed over the sessions while it stays pain-free."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   []
+  ],
+  "props": [],
+  "exerciseID": null,
+  "warmupStep": null,
+  "sources": [
+   "su-hamstring-strain"
+  ],
+  "videoID": null,
+  "videoNote": null
+ },
+ {
+  "id": "nordic-curl-eccentric",
+  "name": "Nordic curl lowering",
+  "area": "hamstring",
+  "category": "load",
+  "dose": "2–3 × 5 reps with a 5-s lowering",
+  "sets": 2,
+  "reps": "5",
+  "holdSeconds": 5,
+  "minutes": 4,
+  "perSide": false,
+  "frequency": null,
+  "steps": [
+   "Kneel on a pad with the ankles pinned by a partner or a Nordic bench.",
+   "Keep the hips straight and lower the body forward over 5 s.",
+   "Catch yourself with the hands and push back up."
+  ],
+  "cautions": [],
+  "progression": null,
+  "ladder": null,
+  "equipment": [],
+  "equipmentOptions": [
+   [],
+   [
+    "nordic-bench"
+   ]
+  ],
+  "props": [
+   "Partner or anchor for the ankles",
+   "Knee pad"
+  ],
+  "exerciseID": "nordic-curl",
+  "warmupStep": null,
+  "sources": [
+   "su-hamstring-strain"
+  ],
+  "videoID": null,
+  "videoNote": null
+ }
+]
