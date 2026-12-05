@@ -2,6 +2,10 @@
 
 Already track your workouts somewhere else? Enter one workout to see the next weight and reps, read the reason, then change the input to see what the planner does. HermesCore is a standalone Swift library with a bundled exercise catalog and source references. The demos run locally with Swift 6+ on macOS 14+ and need no account, API key, history import or iPhone app.
 
+![Hermes Coach simulator screenshot showing a 120 kg squat top set, eight reps last time and a target of nine.](docs/images/squat-set-card.png)
+
+*The set card is from the companion iPhone app using sample training data. The commands below run the Swift engine locally.*
+
 ## Try the next-workout demo
 
 ```sh
@@ -11,6 +15,9 @@ swift run hermes-next
 ```
 
 The example logs three goblet-squat sets with one 8 kg dumbbell, 12 reps per set and two reps in reserve. It makes both decisions from the same `WorkoutRecord`. The available weight increment is the only input that changes.
+
+<details>
+<summary>See the demo output, decision rules and research links</summary>
 
 ```text
 Goblet squat · range 8–12 reps · one dumbbell
@@ -32,10 +39,21 @@ Step 2 kg · next available 10 kg
 
 The terminal output above is excerpted from a run. The small-step decision prints additional sources.
 
+</details>
+
 Try a different workout. `--weight` and `--step` take kilograms with a decimal point. `--reps` accepts one count for all three sets or three comma-separated counts. Omit `--step` to compare both default increments again. Displayed weights follow your system locale.
 
 ```sh
 swift run hermes-next --weight 10 --reps 12,11,10 --step 2
+```
+
+![Two runs of the same three sets of 12 at 40 kg. With 2 kg steps the target is three sets of 10 at 42 kg. With 8 kg steps the target is three sets of 13 at 40 kg.](docs/images/dumbbell-steps.png)
+
+Reproduce the two targets in the figure:
+
+```sh
+swift run hermes-next --weight 40 --reps 12 --step 2
+swift run hermes-next --weight 40 --reps 12 --step 8
 ```
 
 The CLI keeps the exercise, three working sets, normal readiness and two logged reps in reserve fixed. It assumes a regular dumbbell weight grid. The library uses the most recent comparable work on the same setup and can hold a target after incomplete work, a long break, or other readiness and technique signals.
